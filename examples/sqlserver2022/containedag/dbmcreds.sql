@@ -1,0 +1,6 @@
+USE master;
+GO
+CREATE LOGIN dbm_login WITH PASSWORD = '<REDACTED-DEMO-CREDENTIAL>';
+GO
+CREATE USER dbm_user FOR LOGIN dbm_login;
+GO
