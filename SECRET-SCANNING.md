@@ -24,7 +24,8 @@ different configured hooks directory.
 * Missing Gitleaks, scan errors, or detected secrets block the operation.
   Pushes also require available base commits and refs that resolve to commits;
   fetch the destination remote when requested.
-* Findings are redacted. Rules include SQL and container credentials.
+* Findings are redacted. Rules include SQL, `ostress`, and container credentials,
+  including literal dollar-prefixed passwords in Windows batch and SQL files.
   Inline `gitleaks:allow` comments do not bypass the hooks.
 
 To check staged changes without committing (Git Bash):
@@ -40,7 +41,8 @@ To run the guard and credential-handling tests (PowerShell):
 & .\scripts\test-demo-credentials.ps1
 ```
 
-Tests use temporary fixtures; credential tests mock SQL, Docker, and Kubernetes.
+Tests use temporary fixtures; credential tests mock SQL, Docker, Kubernetes,
+and `ostress` without running workloads.
 
 To scan the examples directory, including untracked files:
 
@@ -56,13 +58,38 @@ The local container example has rule-specific exceptions for reviewed runtime
 credential extraction, a cryptographically generated password expression, and
 fixed unit-test values. Each exception combines an exact expression or value
 with specific file paths; it does not exclude the example from scanning.
+These exact-line exceptions accept both LF and CRLF line endings.
+
+## GitHub checks and publication safeguards
+
+The [Secret scanning workflow](.github/workflows/secret-scanning.yml) runs on
+pushes, pull requests, and manual dispatch. It uses a pinned Gitleaks release
+with SHA-256 verification, checks out full history without retaining Git
+credentials, and scans all fetched refs with redacted findings. A finding or
+scanner failure fails the `Gitleaks` check. The workflow does not replace local
+hooks or GitHub push protection.
+
+Before publication, review bundled datasets, binaries, images, and redistribution
+terms independently. Preserve existing copyright and license notices.
+
+Enable Dependabot alerts and, where supported, secret scanning and push
+protection in the repository settings. Protect `main` and require the `Gitleaks`
+check after the workflow has run. Some safeguards are unavailable for private
+repositories on the current GitHub plan; enable and verify them at public launch.
+Enable private vulnerability reporting when the repository becomes public and
+verify the reporting link in [the security policy](SECURITY.md).
 
 ## Supplying demo credentials
 
 Use disposable lab credentials. Keep them out of tracked scripts, notebook
 cells, command history, screenshots, and chat.
 
-For SQL authentication, populate `SQLCMDPASSWORD` in the same shell that runs
+For `ostress` SQL authentication, supply `-U` without `-P`: the tool prompts
+for the password. The log-governance launchers use this mode. Do not add a
+literal password or expand a password environment variable into `-P`.
+`SQLCMDPASSWORD` below is for `sqlcmd`, not an `ostress` password input.
+
+For `sqlcmd` SQL authentication, populate `SQLCMDPASSWORD` in the same shell that runs
 the demo. In PowerShell, prompt without echoing the value:
 
 ```powershell
@@ -112,6 +139,15 @@ Reconnect if an interrupted setup script leaves `NOEXEC` enabled.
 * **Elastic Jobs:** SQL-escape `MasterCredentialSecret` and `JobCredentialSecret`
   to match the separately created `mastercred` and `jobcred` login passwords.
   Use the appropriate `SqlLoginPassword` for each login-creation script.
+* **Contained AG (examples and book copies):** run credential setup in SQLCMD
+  mode. Set `SqlLoginPassword` for each login script and `MasterKeyPassword`
+  for master-key creation. Set the same `CertificatePrivateKeyPassword` when
+  exporting and importing the certificate's private key. SQL-escape these
+  values as shown above; the export/import password is separate from the
+  database master-key password.
+* **MI Link, SQL Server 2025 CES, and tempdb Resource Governor:** scripts that
+  create keys or logins require the named `MasterKeyPassword` or
+  `SqlLoginPassword` SQLCMD input before any changes occur.
 * **SQL on Linux book:** `createwwi` accepts only the server name. Set raw
   `SQLCMDPASSWORD` and `SQLLINUXPASSWORD`; Windows also requires the matching
   SQL-escaped `SqlLoginPassword` (Bash derives it).

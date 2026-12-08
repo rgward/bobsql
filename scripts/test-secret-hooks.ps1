@@ -85,6 +85,28 @@ try {
         git add sample.txt
         Assert-Exit 'Runtime credential references pass commit' 0 { git commit --quiet -m 'Safe runtime inputs' }
 
+        $windowsSamples = @{
+            'Ostress dollar-prefixed literal' = ('ostress -S localhost -Udemo -' + 'P$synthetic-password-only')
+            'Quoted ostress executable' = ('"C:\Program Files\RMLUtils\ostress.exe" -Udemo -' + 'P"synthetic-password-only"')
+            'Commented ostress password' = ('rem ostress -Udemo -' + 'Ptest')
+            'Windows sqlcmd dollar-prefixed literal' = ('sqlcmd -S localhost -Usa -' + 'P$synthetic-password-only')
+        }
+        foreach ($sample in $windowsSamples.GetEnumerator()) {
+            Write-Fixture 'sample.cmd' $sample.Value
+            git add sample.cmd
+            Assert-Exit "$($sample.Key) blocks commit" 1 { git commit --quiet -m 'Must be blocked' }
+        }
+        Write-Fixture 'sample.cmd' 'ostress -S localhost -Udemo -p4096'
+        git add sample.cmd
+        Write-Fixture 'sample.sql' ('CREATE LOGIN demo WITH PASS' + 'WORD = ''$synthetic-password-only'';')
+        git add sample.sql
+        Assert-Exit 'SQL dollar-prefixed literal blocks commit' 1 { git commit --quiet -m 'Must be blocked' }
+        Write-Fixture 'sample.sql' 'CREATE LOGIN demo WITH PASSWORD = ''$(SqlLoginPassword)'';'
+        git add sample.sql
+        Assert-Exit 'Prompted ostress, packet-size option, and SQLCMD substitution pass' 0 {
+            git commit --quiet -m 'Safe prompted and substituted inputs'
+        }
+
         $credential = ('Pass' + 'word') + '=synthetic-test-value-only'
         Write-Fixture 'sample.txt' $credential
         git add sample.txt

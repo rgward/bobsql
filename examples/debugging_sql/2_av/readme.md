@@ -4,7 +4,7 @@
 
 - Show the basics of the code
 - Hit Play
-- Show the console window with exit code. The number in hex is **C0000005**. Show **winnt.h** for what C0000005 means which is STATUS_ACCESS_VIOLATION
+- Show the console window with exit code. The number in hex is **C0000005**. Open **winnt.h** from the installed Windows SDK to find STATUS_ACCESS_VIOLATION; see the [SDK download and header-location instructions](crash/readme.md#obtain-the-windows-headers).
 - Now uncomment the code for SEH and show the behavior. That is what SQL Server tries to do for many AVs.
 
 2. Show an AV with SQL Server
