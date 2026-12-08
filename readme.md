@@ -35,8 +35,7 @@ See [corpus attribution](examples/THIRD-PARTY-NOTICES.md) for the evidence-searc
 
 - [Azure SQL Database container](examples/sqldbcontainer/README.md): run the
   public preview Azure SQL Database engine locally with a Customer Service Desk
-  app demonstrating JSON, dynamic data masking, and vector search, plus a
-  separate approval-gated SQL Migration Studio.
+  app demonstrating JSON, dynamic data masking, and vector search.
 
 Read the example's README for prerequisites, image license terms, and cleanup.
 

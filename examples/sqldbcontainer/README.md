@@ -12,9 +12,7 @@ for image documentation and license terms.
 - **Container scripts:** preflight, pull, start, and SQL readiness checks.
 - **Customer Service Desk:** a .NET Razor Pages application with SQL-backed
   cases, masked contact information, JSON filtering, and semantic search.
-- **SQL Migration Studio:** a separate, approval-gated local application for
-  exploring migration to Azure SQL. See its [README](migration-studio/README.md).
-- **Tests:** container lifecycle, application, and migration workflows.
+- **Tests:** container lifecycle and Customer Service Desk application.
 
 The database contains synthetic data. This is a local development demo, not a
 production deployment; validate behavior independently in Azure SQL Database.
@@ -168,7 +166,7 @@ extension. Azure SQL requires separate connections for different databases;
 follow each script's database directives. The index check uses synthetic
 fixtures and requires appropriate administrator and plan-cache permissions.
 
-The numbered SQL files, PowerShell scripts, `app`, `tests`, and
-`migration-studio` are the project source. [PROPOSAL.md](PROPOSAL.md) records
+The numbered SQL files, PowerShell scripts, `app`, and `tests`
+are the project source. [PROPOSAL.md](PROPOSAL.md) records
 the original design and may describe future work rather than current behavior.
 Keep credentials and generated build output out of source control.
