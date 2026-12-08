@@ -1,1 +1,3 @@
-ostress -Sbwazuresqlserver.database.windows.net -iselinto.sql -dbwazuresqldb -q -Uthewandog -P<REDACTED-DEMO-CREDENTIAL>
+@echo off
+ostress -Sbwazuresqlserver.database.windows.net -iselinto.sql -dbwazuresqldb -q -Uthewandog
+exit /b %errorlevel%

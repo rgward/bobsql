@@ -14,14 +14,14 @@ description = "Local source password is read into a SecureString, not hard-coded
 condition = "AND"
 paths = ['''^examples/sqldbcontainer/migration-studio/scripts/Studio\.Engine\.psm1$''']
 regexTarget = "line"
-regexes = ['''^\s*\$source\.password = \[Net\.NetworkCredential\]::new\('', \$settings\[0\]\.Substring\('MSSQL_SA_PASSWORD='\.Length\)\)\.SecurePassword$''']
+regexes = ['''^\s*\$source\.password = \[Net\.NetworkCredential\]::new\('', \$settings\[0\]\.Substring\('MSSQL_SA_PASSWORD='\.Length\)\)\.SecurePassword\r?$''']
 
 [[rules.allowlists]]
 description = "Migration tests use fixed non-credential fixtures and SecureString construction"
 condition = "AND"
 paths = ['''^examples/sqldbcontainer/migration-studio/tests/powershell/Studio\.Migration\.Tests\.ps1$''']
 regexTarget = "line"
-regexes = ['''^\s*Mock Get-StudioSource \{ @\{password=ConvertTo-SecureString '(?:never-logged|not-output)' -AsPlainText -Force\} \}$''']
+regexes = ['''^\s*Mock Get-StudioSource \{ @\{password=ConvertTo-SecureString '(?:never-logged|not-output)' -AsPlainText -Force\} \}\r?$''']
 
 [[rules.allowlists]]
 description = "Exact dummy connection and exception text used to test rejection and redaction"
@@ -29,8 +29,8 @@ condition = "AND"
 paths = ['''^examples/sqldbcontainer/migration-studio/tests/powershell/Studio\.Engine\.Tests\.ps1$''']
 regexTarget = "line"
 regexes = [
-    '''^\s*\$config\.connectionString='Server=elsewhere;Password=secret'$''',
-    '''^\s*try \{ throw 'Password=hidden; SELECT PrivateRow; bearer token' \} catch \{ \$safe=Get-StudioSafeError \$_ \}$''',
+    '''^\s*\$config\.connectionString='Server=elsewhere;Password=secret'\r?$''',
+    '''^\s*try \{ throw 'Password=hidden; SELECT PrivateRow; bearer token' \} catch \{ \$safe=Get-StudioSafeError \$_ \}\r?$''',
 ]
 
 [[rules]]
@@ -46,6 +46,20 @@ regex = '''(?i)\bsqlcmd(?:\.exe)?\b[^\r\n]*?\s['"]?-P\s*['"]?([^\s'"<>${}%]{4,})
 secretGroup = 1
 
 [[rules]]
+id = "windows-sql-client-password"
+description = "Hard-coded Windows SQL client password, including literal dollar prefixes"
+path = '''(?i)\.(?:cmd|bat|bak)$'''
+regex = '''(?i:\b(?:sqlcmd|ostress)(?:\.exe)?)["']?[^\r\n]*?\s["']?-P\s*["']?([^\s'"<>%]{4,})'''
+secretGroup = 1
+
+[[rules]]
+id = "sql-dollar-password"
+description = "Dollar-prefixed SQL password or credential literal, not a SQLCMD substitution"
+path = '''(?i)\.(?:sql|ipynb|bak)$'''
+regex = '''(?i)\b(?:password|secret|pwd)\s*=\s*N?'(\$[^('\r\n][^'\r\n]*)[']'''
+secretGroup = 1
+
+[[rules]]
 id = "sql-password-variable"
 description = "Hard-coded SQL password variable"
 regex = '''(?i)[@$][a-z_]*password\s*=\s*N?['"]([^'"\r\n<>${}]{4,})['"]'''
@@ -56,7 +70,7 @@ description = "App password combines a complexity prefix with 24 cryptographical
 condition = "AND"
 paths = ['''^examples/sqldbcontainer/setup-app\.ps1$''']
 regexTarget = "line"
-regexes = ['''^\s*\$appPassword = 'Aa1!' \+ \[Convert\]::ToHexString\(\[Security\.Cryptography\.RandomNumberGenerator\]::GetBytes\(24\)\)$''']
+regexes = ['''^\s*\$appPassword = 'Aa1!' \+ \[Convert\]::ToHexString\(\[Security\.Cryptography\.RandomNumberGenerator\]::GetBytes\(24\)\)\r?$''']
 
 [[rules]]
 id = "container-password"

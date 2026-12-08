@@ -1,3 +1,2 @@
 del /f ".\ostress_connectme\*.out" > NUL
-rem ostress.exe -Utest  -Slpc:. -iConnectionDelay.rml -n2000 -q -dlockhashme -l120
 ostress.exe -E -Slpc:. -iConnectionDelay.rml -n2000 -q -dlockhashme -l120 -oostress_connectme

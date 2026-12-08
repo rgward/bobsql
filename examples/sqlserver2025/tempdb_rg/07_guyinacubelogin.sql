@@ -1,3 +1,10 @@
+-- Runtime credentials: SQLCMD variables; never save supplied values in source.
+IF N'$(SqlLoginPassword)' = N'$' + N'(SqlLoginPassword)' OR LEN(N'$(SqlLoginPassword)') = 0
+BEGIN
+    RAISERROR('Supply SqlLoginPassword using SQLCMD mode. See SECRET-SCANNING.md. Nothing was changed.', 16, 1);
+    SET NOEXEC ON;
+END;
+GO
 -- Create a login with a strong password
 IF EXISTS (SELECT * FROM sys.server_principals WHERE NAME = 'guyinacube')
 BEGIN
@@ -7,7 +14,7 @@ GO
 
 -- Create a login with a strong password
 CREATE LOGIN guyinacube
-WITH PASSWORD = '<REDACTED-DEMO-CREDENTIAL>'
+WITH PASSWORD = '$(SqlLoginPassword)'
 GO
 
 -- Create a user in the guyinacubedb database for the login

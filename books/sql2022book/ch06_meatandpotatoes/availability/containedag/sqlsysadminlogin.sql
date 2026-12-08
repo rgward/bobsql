@@ -1,6 +1,13 @@
+-- Runtime credentials: SQLCMD variables; never save supplied values in source.
+IF N'$(SqlLoginPassword)' = N'$' + N'(SqlLoginPassword)' OR LEN(N'$(SqlLoginPassword)') = 0
+BEGIN
+    RAISERROR('Supply SqlLoginPassword using SQLCMD mode. See SECRET-SCANNING.md. Nothing was changed.', 16, 1);
+    SET NOEXEC ON;
+END;
+GO
 USE master;
 GO
-CREATE LOGIN sqladmin WITH PASSWORD = '<REDACTED-DEMO-CREDENTIAL>';
+CREATE LOGIN sqladmin WITH PASSWORD = '$(SqlLoginPassword)';
 GO
 EXEC sp_addsrvrolemember 'sqladmin', 'sysadmin';  
 GO

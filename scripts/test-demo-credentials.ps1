@@ -164,6 +164,37 @@ exec sh "$fixture/subject.sh"
         if ($LASTEXITCODE -ne 1) { throw "Windows launcher accepted missing input: $relative" }
         Write-Output "PASS: Windows launcher rejects missing input: $relative"
     }
+
+    $ostressMock = @'
+@echo off
+> "%MOCK_LOG%" echo %*
+exit /b %MOCK_EXIT%
+'@
+    [IO.File]::WriteAllText((Join-Path $fixture 'ostress.cmd'), $ostressMock.Replace("`n", "`r`n"))
+    $ostressFiles = @{
+        'filluptable.cmd' = '-Sbwazuresqlserver.database.windows.net -ifilluptable.sql -dbwazuresqlhyper80 -n10 -q -Uthewandog'
+        'selinto.cmd' = '-Sbwazuresqlserver.database.windows.net -iselinto.sql -dbwazuresqldb -q -Uthewandog'
+        'selinto80.cmd' = '-Sbwazuresqlserver.database.windows.net -iselinto*.sql -dbwazuresqlhyper80 -q -Uthewandog'
+        'selintobc.cmd' = '-Sbwazuresqlserver.database.windows.net -iselinto.sql -dbwazuresqldbbc -q -Uthewandog'
+    }
+    Push-Location $fixture
+    try {
+        foreach ($file in $ostressFiles.GetEnumerator()) {
+            $path = Join-Path $root ('examples\insidewaitslatchesspinlocks\loggovernance\' + $file.Key)
+            foreach ($code in @(0, 23)) {
+                $env:MOCK_EXIT = "$code"
+                $output = & $env:ComSpec /d /c ('call "' + $path + '"') 2>&1
+                if ($LASTEXITCODE -ne $code) { throw "Ostress launcher did not propagate exit ${code}: $($file.Key)" }
+                $arguments = [IO.File]::ReadAllText($env:MOCK_LOG).Trim()
+                if ($arguments -cne $file.Value) { throw "Ostress workload options changed or a password argument was retained: $($file.Key)" }
+                if (($output -join "`n").Contains($sample)) { throw 'Ostress launcher exposed a credential.' }
+            }
+            Write-Output "PASS: ostress prompt arguments, workload options, and failures: $($file.Key)"
+        }
+    }
+    finally {
+        Pop-Location
+    }
 }
 finally {
     foreach ($name in $names) { [Environment]::SetEnvironmentVariable($name, $saved[$name], 'Process') }
