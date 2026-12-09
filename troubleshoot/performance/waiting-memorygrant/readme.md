@@ -1,6 +1,6 @@
 # Waiting: concurrent wide-row sort memory grants
 
-Read [common safety, execution and cost](../readme.md). Use only
+Read [common safety, execution and cost](../reproduce.md). Use only
 **`perf_lab_memorygrant`**, isolated provisioned GP 2-vCore baseline.
 Setup creates 1M rows with a padded `char(500)` field (~0.5 GiB heap plus index,
 log, sort/tempdb and remediation headroom; allow several GiB). `@rows` may be

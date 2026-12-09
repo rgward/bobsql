@@ -1,6 +1,6 @@
 # Waiting: head blocker and three blocked writers
 
-Read [common safety and execution](../readme.md). Exact target:
+Read [common safety and execution](../reproduce.md). Exact target:
 **`perf_lab_blocking`**, isolated GP 2-vCore baseline. This tiny three-row lab is
 not capacity dependent. Setup resets the table and enables Query Store.
 

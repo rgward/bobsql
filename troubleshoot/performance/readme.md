@@ -7,7 +7,7 @@ experience, not a claim that every possible cause is covered.
 
 ## Learn with Fix SQL with Bob
 
-The [standalone Azure SQL Database labs](labs/readme.md) let you reproduce these
+The [standalone Azure SQL Database labs](reproduce.md) let you reproduce these
 nine scenarios in disposable databases, diagnose the cause, evaluate a suggested
 solution, compare the same workload, and clean up. They are adapted from
 database-agent testing scenarios but require no database agent or monitoring
@@ -25,15 +25,15 @@ specific change is separately approved.
 
 | Incident guide | Diagnostic skill | Separate disposable lab |
 | --- | --- | --- |
-| [High CPU: missing index](#high-cpu-missing-index) | `perf-cpu-missing-index` | [Missing index](labs/highcpu-missing-index/readme.md) |
-| [High CPU: query antipattern](#high-cpu-query-antipattern) | `perf-cpu-antipattern` | [Parameter type mismatch](labs/highcpu-antipattern/readme.md) |
-| [High CPU: compute capacity](#high-cpu-compute-capacity) | `perf-cpu-capacity` | [Compute capacity](labs/highcpu-lackofresources/readme.md) |
-| [Blocking](#blocking) | `perf-blocking` | [Lead blocker](labs/waiting-blocking/readme.md) |
-| [Deadlocks](#deadlocks) | `perf-deadlocks` | [Transaction access order](labs/waiting-deadlocks/readme.md) |
-| [Memory grants](#memory-grants) | `perf-memory-grants` | [Concurrent sorts](labs/waiting-memorygrant/readme.md) |
-| [Physical read IO](#physical-read-io) | `perf-read-io` | [Random reads](labs/highio-reads/readme.md) |
-| [Buffer pool churn](#buffer-pool-churn) | `perf-buffer-churn` | [Working-set pressure](labs/memory-pressure/readme.md) |
-| [Full but healthy cache](#full-but-healthy-cache) | `perf-healthy-cache` | [Healthy-cache control](labs/high-bpool/readme.md) |
+| [High CPU: missing index](#high-cpu-missing-index) | `perf-cpu-missing-index` | [Missing index](highcpu-missing-index/readme.md) |
+| [High CPU: query antipattern](#high-cpu-query-antipattern) | `perf-cpu-antipattern` | [Parameter type mismatch](highcpu-antipattern/readme.md) |
+| [High CPU: compute capacity](#high-cpu-compute-capacity) | `perf-cpu-capacity` | [Compute capacity](highcpu-lackofresources/readme.md) |
+| [Blocking](#blocking) | `perf-blocking` | [Lead blocker](waiting-blocking/readme.md) |
+| [Deadlocks](#deadlocks) | `perf-deadlocks` | [Transaction access order](waiting-deadlocks/readme.md) |
+| [Memory grants](#memory-grants) | `perf-memory-grants` | [Concurrent sorts](waiting-memorygrant/readme.md) |
+| [Physical read IO](#physical-read-io) | `perf-read-io` | [Random reads](highio-reads/readme.md) |
+| [Buffer pool churn](#buffer-pool-churn) | `perf-buffer-churn` | [Working-set pressure](memory-pressure/readme.md) |
+| [Full but healthy cache](#full-but-healthy-cache) | `perf-healthy-cache` | [Healthy-cache control](high-bpool/readme.md) |
 
 ## Common procedure and safety
 

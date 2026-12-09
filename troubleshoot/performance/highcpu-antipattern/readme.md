@@ -1,6 +1,6 @@
 # High CPU: parameter-type antipattern
 
-Read [common safety and execution](../readme.md). Use only
+Read [common safety and execution](../reproduce.md). Use only
 **`perf_lab_antipattern`**, GP 2-vCore baseline, 1M customers (~tens of MiB plus
 two indexes/log). `@rows` in setup can be reduced, not increased beyond 1M with
 this generator. Setup destructively resets the table and enables Query Store.

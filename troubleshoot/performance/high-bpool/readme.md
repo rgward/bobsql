@@ -1,6 +1,6 @@
 # Healthy control: full buffer pool, then idle
 
-Read [common safety/cost/approval](../readme.md). Use only
+Read [common safety/cost/approval](../reproduce.md). Use only
 **`perf_lab_healthy_cache`**, provisioned GP 2-vCore baseline and **at least 32 GiB
 data limit plus log/headroom**. This control allocates **~8.85 GiB (~8.9 GiB)**:
 1,160,000 rows, one 7,000-byte payload per ~8-KiB leaf page.

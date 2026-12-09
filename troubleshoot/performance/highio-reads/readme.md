@@ -1,6 +1,6 @@
 # High physical read IO: oversized random working set
 
-Read [common safety/cost/approval](../readme.md) first. Use
+Read [common safety/cost/approval](../reproduce.md) first. Use
 **`perf_lab_read_io`**, provisioned GP 2-vCore baseline, **at least 32 GiB data
 limit plus log/headroom**. This is a large allocation: 2,600,000 rows of `char(7000)`,
 roughly one row per 8-KiB leaf page, **~19.84 GiB (~20 GiB)** before overhead.

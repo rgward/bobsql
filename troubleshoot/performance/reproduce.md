@@ -82,7 +82,7 @@ For a single file with sqlcmd, prepend the approval to the file contents in
 **one batch/connection** (ordinary `-Q` and `-i` are not combined):
 
 ```powershell
-# Run from C:\bobsql\troubleshoot\performance\labs after approving this lab target.
+# Run from the troubleshoot\performance directory after approving this lab target.
 $server = 'YOUR-LAB-SERVER.database.windows.net'
 $db = 'perf_lab_missing_index'
 $approval = "EXEC sys.sp_set_session_context @key=N'performance_lab', @value=N'$db';"

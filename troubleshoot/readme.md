@@ -6,7 +6,7 @@ approved change against a comparable baseline.
 | Area | Starting point |
 | --- | --- |
 | CPU, blocking, deadlocks, query memory, read IO, and buffer pool behavior | [Performance scenarios and skills](performance/readme.md) |
-| Learn by reproducing performance problems in disposable Azure SQL databases | [Fix SQL with Bob standalone labs](performance/labs/readme.md) |
+| Learn by reproducing performance problems in disposable Azure SQL databases | [Fix SQL with Bob standalone labs](performance/reproduce.md) |
 | Unexpected tempdb data-file or transaction-log growth | [tempdb diagnostics](tempdb/readme.md) |
 
 Incident guides are diagnostic, not autonomous remediation agents. Reproduction

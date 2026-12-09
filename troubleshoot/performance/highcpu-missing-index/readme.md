@@ -1,6 +1,6 @@
 # High CPU: missing index
 
-Read [common safety, approval and execution](../readme.md) first.
+Read [common safety, approval and execution](../reproduce.md) first.
 Target **`perf_lab_missing_index`**, provisioned GP 2-vCore baseline. Setup creates
 1,000,000 customers in a heap (~tens of MiB, plus log/headroom); `@rows` may be
 reduced from 1,000,000 (maximum supported by this generator). Lower counts may not

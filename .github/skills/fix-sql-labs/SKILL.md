@@ -1,11 +1,11 @@
 ---
 name: fix-sql-labs
-description: "Reproduce and fix deliberate Azure SQL performance problems in standalone disposable labs: missing indexes, parameter conversions, CPU capacity, blocking, deadlocks, memory grants, read IO, buffer churn, and a healthy-cache control. Use for troubleshoot/performance/labs, not production incidents."
+description: "Reproduce and fix deliberate Azure SQL performance problems in standalone disposable labs: missing indexes, parameter conversions, CPU capacity, blocking, deadlocks, memory grants, read IO, buffer churn, and a healthy-cache control. Use for reproductions under troubleshoot/performance, not production incidents."
 ---
 
 # Standalone SQL reproduction labs
 
-1. Read [lab safety and execution](../../../troubleshoot/performance/labs/readme.md).
+1. Read [lab safety and execution](../../../troubleshoot/performance/reproduce.md).
    This skill is for **deliberate reproductions**, not incident diagnosis; use the
    existing `perf-*` incident skills for production investigations.
 2. Select exactly one guide below and read it **in full**, including its SQL files.
@@ -29,12 +29,12 @@ description: "Reproduce and fix deliberate Azure SQL performance problems in sta
 
 | Scenario guide | Exact lab database | Incident skill (not a reproduction runner) |
 |---|---|---|
-| [highcpu-missing-index](../../../troubleshoot/performance/labs/highcpu-missing-index/readme.md) | `perf_lab_missing_index` | `perf-cpu-missing-index` |
-| [highcpu-antipattern](../../../troubleshoot/performance/labs/highcpu-antipattern/readme.md) | `perf_lab_antipattern` | `perf-cpu-antipattern` |
-| [highcpu-lackofresources](../../../troubleshoot/performance/labs/highcpu-lackofresources/readme.md) | `perf_lab_cpu_capacity` | `perf-cpu-capacity` |
-| [waiting-blocking](../../../troubleshoot/performance/labs/waiting-blocking/readme.md) | `perf_lab_blocking` | `perf-blocking` |
-| [waiting-deadlocks](../../../troubleshoot/performance/labs/waiting-deadlocks/readme.md) | `perf_lab_deadlocks` | `perf-deadlocks` |
-| [waiting-memorygrant](../../../troubleshoot/performance/labs/waiting-memorygrant/readme.md) | `perf_lab_memorygrant` | `perf-memory-grants` |
-| [highio-reads](../../../troubleshoot/performance/labs/highio-reads/readme.md) | `perf_lab_read_io` | `perf-read-io` |
-| [memory-pressure](../../../troubleshoot/performance/labs/memory-pressure/readme.md) | `perf_lab_memory_pressure` | `perf-buffer-churn` |
-| [high-bpool](../../../troubleshoot/performance/labs/high-bpool/readme.md) | `perf_lab_healthy_cache` | `perf-healthy-cache` |
+| [highcpu-missing-index](../../../troubleshoot/performance/highcpu-missing-index/readme.md) | `perf_lab_missing_index` | `perf-cpu-missing-index` |
+| [highcpu-antipattern](../../../troubleshoot/performance/highcpu-antipattern/readme.md) | `perf_lab_antipattern` | `perf-cpu-antipattern` |
+| [highcpu-lackofresources](../../../troubleshoot/performance/highcpu-lackofresources/readme.md) | `perf_lab_cpu_capacity` | `perf-cpu-capacity` |
+| [waiting-blocking](../../../troubleshoot/performance/waiting-blocking/readme.md) | `perf_lab_blocking` | `perf-blocking` |
+| [waiting-deadlocks](../../../troubleshoot/performance/waiting-deadlocks/readme.md) | `perf_lab_deadlocks` | `perf-deadlocks` |
+| [waiting-memorygrant](../../../troubleshoot/performance/waiting-memorygrant/readme.md) | `perf_lab_memorygrant` | `perf-memory-grants` |
+| [highio-reads](../../../troubleshoot/performance/highio-reads/readme.md) | `perf_lab_read_io` | `perf-read-io` |
+| [memory-pressure](../../../troubleshoot/performance/memory-pressure/readme.md) | `perf_lab_memory_pressure` | `perf-buffer-churn` |
+| [high-bpool](../../../troubleshoot/performance/high-bpool/readme.md) | `perf_lab_healthy_cache` | `perf-healthy-cache` |

@@ -1,6 +1,6 @@
 # High CPU: concurrent demand exceeds capacity
 
-Read [common safety, scale and cost](../readme.md). Target
+Read [common safety, scale and cost](../reproduce.md). Target
 **`perf_lab_cpu_capacity`**, isolated provisioned GP 2-vCore baseline.
 Setup is destructive, enables Query Store, and creates 1M customers plus two
 indexes (~tens of MiB plus log). `@rows` may be reduced (generator maximum 1M).

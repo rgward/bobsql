@@ -1,6 +1,6 @@
 # Waiting: deadlocks from opposite access order
 
-Read [common safety and execution](../readme.md). Exact target:
+Read [common safety and execution](../reproduce.md). Exact target:
 **`perf_lab_deadlocks`**, isolated GP 2-vCore baseline. Setup creates two tiny
 stand-ins for the workshop's Address/Customer tables; no AdventureWorks dependency.
 It destructively resets those tables and enables Query Store.

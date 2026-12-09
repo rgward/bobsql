@@ -1,6 +1,6 @@
 # Buffer pool churn: paced rereads
 
-Read [common safety and execution](../readme.md). Use only
+Read [common safety and execution](../reproduce.md). Use only
 **`perf_lab_memory_pressure`**, provisioned GP 2-vCore baseline, **at least 32 GiB
 data limit plus log/headroom**. Setup defaults to 1,769,000 page-sized rows:
 **~13.50 GiB**, approximately `10.38 GiB engine memory * 1.3`.
