@@ -5,19 +5,35 @@ guides do not call database agents, deploy resources, generate load, or apply
 fixes. They are an initial framework to extend with Bob's troubleshooting
 experience, not a claim that every possible cause is covered.
 
+## Learn with Fix SQL with Bob
+
+The [standalone Azure SQL Database labs](labs/readme.md) let you reproduce these
+nine scenarios in disposable databases, diagnose the cause, evaluate a suggested
+solution, compare the same workload, and clean up. They are adapted from
+database-agent testing scenarios but require no database agent or monitoring
+preview. The [fix-sql-labs skill](../../.github/skills/fix-sql-labs/SKILL.md)
+guides lab execution separately from the incident-diagnosis skills below.
+
+Lab setup can destroy lab objects; workloads deliberately create resource
+pressure, blocking, or deadlocks. Large memory/IO labs need substantial space,
+and Azure provisioning/scaling is billable. Read the lab prerequisites and
+approve the target and operations first. **Never run reproduction scripts in a
+production database.** The incident procedure below remains read-only unless a
+specific change is separately approved.
+
 ## Choose a symptom
 
-| Scenario | Workspace skill |
-| --- | --- |
-| [High CPU: missing index](#high-cpu-missing-index) | `perf-cpu-missing-index` |
-| [High CPU: query antipattern](#high-cpu-query-antipattern) | `perf-cpu-antipattern` |
-| [High CPU: compute capacity](#high-cpu-compute-capacity) | `perf-cpu-capacity` |
-| [Blocking](#blocking) | `perf-blocking` |
-| [Deadlocks](#deadlocks) | `perf-deadlocks` |
-| [Memory grants](#memory-grants) | `perf-memory-grants` |
-| [Physical read IO](#physical-read-io) | `perf-read-io` |
-| [Buffer pool churn](#buffer-pool-churn) | `perf-buffer-churn` |
-| [Full but healthy cache](#full-but-healthy-cache) | `perf-healthy-cache` |
+| Incident guide | Diagnostic skill | Separate disposable lab |
+| --- | --- | --- |
+| [High CPU: missing index](#high-cpu-missing-index) | `perf-cpu-missing-index` | [Missing index](labs/highcpu-missing-index/readme.md) |
+| [High CPU: query antipattern](#high-cpu-query-antipattern) | `perf-cpu-antipattern` | [Parameter type mismatch](labs/highcpu-antipattern/readme.md) |
+| [High CPU: compute capacity](#high-cpu-compute-capacity) | `perf-cpu-capacity` | [Compute capacity](labs/highcpu-lackofresources/readme.md) |
+| [Blocking](#blocking) | `perf-blocking` | [Lead blocker](labs/waiting-blocking/readme.md) |
+| [Deadlocks](#deadlocks) | `perf-deadlocks` | [Transaction access order](labs/waiting-deadlocks/readme.md) |
+| [Memory grants](#memory-grants) | `perf-memory-grants` | [Concurrent sorts](labs/waiting-memorygrant/readme.md) |
+| [Physical read IO](#physical-read-io) | `perf-read-io` | [Random reads](labs/highio-reads/readme.md) |
+| [Buffer pool churn](#buffer-pool-churn) | `perf-buffer-churn` | [Working-set pressure](labs/memory-pressure/readme.md) |
+| [Full but healthy cache](#full-but-healthy-cache) | `perf-healthy-cache` | [Healthy-cache control](labs/high-bpool/readme.md) |
 
 ## Common procedure and safety
 

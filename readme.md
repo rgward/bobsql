@@ -50,6 +50,13 @@ cover high CPU, blocking, deadlocks, memory grants, read IO, buffer pool churn,
 and healthy cache occupancy. They guide evidence collection and require approval
 for changes; they do not run remediation agents.
 
+For hands-on learning, [Fix SQL with Bob](troubleshoot/performance/labs/readme.md)
+provides nine standalone Azure SQL Database labs with reproduction scripts,
+diagnosis, suggested solutions, verification, and cleanup. Use the
+[fix-sql-labs skill](.github/skills/fix-sql-labs/SKILL.md) for a guided walkthrough.
+These deliberately disruptive labs require disposable databases and explicit
+approval; no database agent or monitoring preview is required.
+
 ## Contributing and security
 
 Suggest examples and troubleshooting topics, or support existing ideas, in
