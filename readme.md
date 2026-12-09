@@ -9,7 +9,7 @@ troubleshooting guides.
 | --- | --- |
 | Examples | [Demo catalog](examples/readme.md) |
 | Book companion material | [Chapter scripts](books/) |
-| Troubleshooting | [tempdb diagnostics](troubleshoot/tempdb/readme.md) |
+| Troubleshooting | [Performance and tempdb diagnostics](troubleshoot/readme.md) |
 
 Read the selected collection's README for prerequisites, execution order, and
 cleanup. There is no shared build or deployment command. Use disposable labs for
@@ -45,7 +45,17 @@ Open this repository in VS Code to use the
 [workspace skills](.github/skills/) for demos and troubleshooting. Ask for a
 scenario or invoke its skill from the chat slash-command menu.
 
+The [performance troubleshooting skills](troubleshoot/performance/readme.md)
+cover high CPU, blocking, deadlocks, memory grants, read IO, buffer pool churn,
+and healthy cache occupancy. They guide evidence collection and require approval
+for changes; they do not run remediation agents.
+
 ## Contributing and security
+
+Suggest examples and troubleshooting topics, or support existing ideas, in
+[Ideas Discussions](https://github.com/rgward/bobsql/discussions/categories/ideas).
+Use [Issues](https://github.com/rgward/bobsql/issues/new/choose) for bugs and
+documentation corrections. Do not include secrets or production captures.
 
 Include a local README with prerequisites and cleanup when adding a demo, and
 update its catalog entry and skill.

@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a problem with an example, script, guide, or the website.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include passwords, connection strings, production data, or unredacted query text.
+  - type: input
+    id: example
+    attributes:
+      label: Affected example or page
+      description: Link to the script, guide, example folder, or website page.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: SQL product/version, operating system, and relevant tools. Omit private server names.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include expected behavior, actual behavior, and redacted errors.
+    validations:
+      required: true

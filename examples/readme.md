@@ -3,6 +3,10 @@
 Choose a collection below before installing dependencies or running scripts.
 There is no shared application or universal setup command.
 
+For a cross-collection view, use the [Cloud & Fabric category](cloud-fabric/readme.md).
+It links to the original Azure SQL, Hyperscale, hybrid, and Fabric examples
+without moving or duplicating their files.
+
 | Collection | Start here for |
 | --- | --- |
 | [adventureworks](adventureworks/readme.md) | AdventureWorksLT sample database import |

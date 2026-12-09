@@ -1,0 +1,19 @@
+name: Documentation correction
+description: Report unclear, missing, or outdated instructions.
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Affected page
+      description: Link to the instructions that need correcting.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs to change?
+      description: Explain what is unclear or outdated and suggest a correction. Do not include sensitive data.
+    validations:
+      required: true
