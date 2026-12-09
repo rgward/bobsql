@@ -1,7 +1,8 @@
 # BobSQL
 
 SQL Server and Azure SQL examples, book companion scripts, and hands-on
-troubleshooting guides.
+troubleshooting guides. Browse and search them on the
+[BobSQL website](https://rgward.github.io/bobsql/).
 
 ## Start here
 
