@@ -1,15 +1,16 @@
-# SQL troubleshooting
+# Fix SQL with Bob
 
-Start with the symptom, establish the cause from measurements, and verify any
-approved change against a comparable baseline.
+## [Performance](performance/readme.md)
 
-| Area | Starting point |
-| --- | --- |
-| CPU, blocking, deadlocks, query memory, read IO, and buffer pool behavior | [Performance scenarios and skills](performance/readme.md) |
-| Learn by reproducing performance problems in disposable Azure SQL databases | [Fix SQL with Bob standalone labs](performance/reproduce.md) |
-| Unexpected tempdb data-file or transaction-log growth | [tempdb diagnostics](tempdb/readme.md) |
+Choose the symptom you see: high CPU, blocked queries, deadlocks, memory waits,
+or slow reads. Each scenario explains what to check and how to tell whether a
+change helped.
 
-Incident guides are diagnostic, not autonomous remediation agents. Reproduction
-labs are a separate, explicitly approved learning workflow, never production
-diagnostics. Read platform, permission, and safety requirements before executing
-scripts. Keep production captures and credentials out of this public repository.
+Want to try one? [Reproduce high CPU from a missing index](performance/highcpu-missing-index/readme.md),
+add the index, and compare the reads before and after. Run reproduction scripts
+only in a disposable Azure SQL database, never in production.
+
+## [tempdb growth](tempdb/readme.md)
+
+If tempdb data files or the transaction log keep growing, start here to find
+what is using the space and why it hasn't been released.
