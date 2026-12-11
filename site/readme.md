@@ -13,7 +13,9 @@ The homepage is a compact launcher, not the full example catalog:
 
 The separate catalog preserves all example records, search, topic/area/platform
 filters, status notes, and direct source links. Each example is a compact,
-name-only button opening its source immediately, without expanding a description.
+name-only, equal-sized grid button opening its source immediately, without
+expanding a description. Selecting a platform clears search, area, and topic
+filters so an earlier category selection cannot hide that platform's examples.
 Compatibility notes appear below the buttons; descriptions and tags still
 contribute to search.
 It has no duplicate Cloud &
