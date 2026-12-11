@@ -128,9 +128,8 @@
       document.getElementById("empty").hidden = matches.length > 0;
     }
     function createExampleRow(example) {
-        const article = document.createElement("details");
+        const article = document.createElement("a");
         article.className = "example";
-        const summary = document.createElement("summary");
         const title = document.createElement("span");
         title.className = "example-title";
         title.textContent = example.title;
@@ -140,36 +139,16 @@
         const label = document.createElement("span");
         label.className = "example-platform";
         label.textContent = example.platform;
-        summary.append(title, tag, label);
-        const content = document.createElement("div");
-        content.className = "example-content";
-        const description = document.createElement("p");
-        description.textContent = example.description;
-        const link = document.createElement("a");
-        link.textContent = "Open example \u2197";
         const repositoryPath = example.repositoryPath || "examples/" + example.path;
         const route = repositoryPath.endsWith("/") ? "tree" : "blob";
-        link.href = "https://github.com/rgward/bobsql/" + route + "/bw/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
-        link.setAttribute("aria-label", "Open " + example.title + " on GitHub");
-        const tags = document.createElement("p");
-        tags.textContent = "Tags: " + example.tags.join(", ");
-        content.append(description, tags);
-        const areaLabel = document.createElement("p");
-        areaLabel.textContent = "Areas: " + Object.keys(areaPaths).filter(name =>
-          areaPaths[name].includes(example.repositoryPath || example.path)).join("; ");
-        content.append(areaLabel);
+        article.href = "https://github.com/rgward/bobsql/" + route + "/bw/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
+        article.append(title, tag, label);
         if (example.status) {
-          const status = document.createElement("p");
+          const status = document.createElement("span");
+          status.className = "example-status";
           status.textContent = example.status;
-          content.append(status);
+          article.append(status);
         }
-        if (example.related && example.related.length > 0) {
-          const related = document.createElement("p");
-          related.textContent = "Also covers: " + example.related.join("; ");
-          content.append(related);
-        }
-        content.append(link);
-        article.append(summary, content);
         return article;
     }
     search.addEventListener("input", render);

@@ -12,7 +12,10 @@ The homepage is a compact launcher, not the full example catalog:
   companion material.
 
 The separate catalog preserves all example records, search, topic/area/platform
-filters, status notes, and direct source links. It has no duplicate Cloud &
+filters, status notes, and direct source links. Clicking an example row opens
+its source immediately, without expanding a description. Compatibility warnings
+remain visible in the row; descriptions and tags still contribute to search.
+It has no duplicate Cloud &
 Fabric listing. [site.css](site.css) and [theme.js](theme.js) are shared by both
 pages; light mode is the default and internal navigation carries the chosen
 theme. Dark mode remains available through the toggle or `scoutTheme=dark`.
