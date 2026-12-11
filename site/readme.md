@@ -12,6 +12,9 @@ The homepage is a compact launcher, not the full example catalog:
   query parameter preselected. Browse all examples opens the unfiltered catalog.
 - **Books** links directly to the SQL Hyperscale book site and repository
   companion material.
+- **Presentations** sits across from Books, completing four quadrants on
+  desktop. It opens the presentation catalog or submits a deck/slide keyword
+  search directly. All four sections stack on mobile.
 
 The separate catalog preserves all example records, search, topic/area/platform
 filters, status notes, and direct source links. Each example is a compact,
@@ -24,7 +27,9 @@ It has no duplicate Cloud &
 Fabric listing. [site.css](site.css) and [theme.js](theme.js) are shared by both
 pages; light mode is the default and internal navigation carries the chosen
 theme. Dark mode remains available through the toggle or `scoutTheme=dark`.
-No build is required.
+The homepage and example catalog require no build. The presentation portal is
+built separately with MkDocs Material; see
+[presentation setup and source boundaries](../presentations/readme.md).
 
 Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens a separate
 repository catalog, [Labs](../troubleshoot/labs.md) or
@@ -42,11 +47,14 @@ Live site: <https://rgward.github.io/bobsql/>
 Open [index.html](index.html) in a browser for the Cowboys-themed homepage,
 or [examples.html](examples.html) for the searchable catalog.
 The [previous design](previous-design.html) is retained for comparison.
-The site remains dependency-free static HTML, CSS, and JavaScript.
+The published output remains static HTML, CSS, and JavaScript.
 
-GitHub Pages publishes this folder as-is from `bw` through
+GitHub Pages publishes this folder from `bw` through
 [pages.yml](../.github/workflows/pages.yml). The workflow runs when `site/**`
-changes on `bw`, or manually. Change its branch filter when the site moves to `main`.
+or the presentation sources/build scripts change on `bw`, or manually. It
+builds the reviewed presentation catalog into `site/presentations/`, then
+uploads the complete site as one Pages artifact. Change its branch filter when
+the site moves to `main`.
 
 The site separates troubleshooting, example browsing, and book material.
 The repository catalog links to nine standalone Azure SQL Database reproduction

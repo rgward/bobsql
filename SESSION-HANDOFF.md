@@ -11,12 +11,13 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   search/filter behavior, and bevelled clickable controls.
 - The homepage is a compact launcher: one top bar (BobSQL, GitHub,
   **File a bug**, **Vote on an idea**, theme), then Fix SQL with Bob, Explore
-  examples, and Books. No duplicate navigation or full catalog on the homepage.
+  examples, Books, and Presentations in a two-by-two desktop grid.
+  No duplicate navigation or full catalog on the homepage.
 - Four example-area cards open `site/examples.html?area=...`, prefiltered.
   The separate catalog preserves all records and search/topic/platform filters.
   Cloud & Fabric uses that same catalog, not a second detailed listing.
   Shared `site.css` and `theme.js` preserve the Cowboys styling and theme across
-  pages. No build or dependencies are required.
+  pages. Those pages require no build; the presentation portal uses MkDocs.
 - Fix SQL with Bob now has two compact buttons: **Labs** and **Skills**.
   They open separate `troubleshoot/labs.md` and `troubleshoot/skills.md`
   catalogs, without fragments because GitHub section jumps were unreliable.
@@ -37,14 +38,16 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   widths, local destination checks, JavaScript syntax, CSS parsing, and
   whitespace checks during this chat.
 
-## Deferred effort: searchable presentation library
+## Active effort: searchable presentation library
 
-Finish the website and troubleshooting refinements before starting presentation
-work. The standalone versioning spotlight has been removed from below Fix SQL
+The user approved starting this effort after approving the homepage. The
+standalone versioning spotlight has been removed from below Fix SQL
 with Bob; SQL Versioning remains in the searchable example catalog.
 
-**Planning only. No portal or index has been implemented. Review the plan
-before modifying files for this effort.**
+The MkDocs Material portal, public collection inventory, visible-slide keyword
+index, four-quadrant homepage, and reviewed-refresh/build workflows are
+implemented. See `presentations/readme.md` for current setup, scope, and
+limitations. Semantic search/chat are not implemented.
 
 The existing deck library is <https://aka.ms/bobwardms>.
 The user explicitly confirmed:
@@ -53,9 +56,13 @@ The user explicitly confirmed:
 
 Treat that shared collection as the approved source, not the broader OneDrive.
 The short link redirects to OneDrive. An unauthenticated automated HTTP probe
-returned 403 at the final destination; enumeration and anonymous deck downloads
-still need technical verification. Do not mistake that response for a claim
-that the collection is private.
+returned 403 at the final destination, but a fresh signed-out Chrome profile
+successfully enumerated 326 PPTX files. Anonymous original download and
+slide-XML byte-range retrieval were verified. Do not mistake direct HTTP
+failures for a claim that the collection is private. Direct file links reset
+to the shared collection or request sign-in, so the portal honestly links to
+the public collection with exact folder/file instructions rather than claiming
+one-click downloads. Stable anonymous per-file links remain unresolved.
 
 ### User requirements
 
@@ -76,7 +83,7 @@ that the collection is private.
   credentials and model calls must stay off GitHub Pages.
 - Preserve existing repository functionality.
 
-### Proposed architecture, not yet approved or built
+### Approved architecture and later phases
 
 1. Keep the current homepage and add a Presentations entry.
 2. Build an additive MkDocs Material portal at `/bobsql/presentations/`.

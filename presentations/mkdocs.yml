@@ -1,0 +1,36 @@
+site_name: BobSQL Presentations
+site_url: https://rgward.github.io/bobsql/presentations/
+docs_dir: generated
+site_dir: ../site/presentations
+use_directory_urls: true
+theme:
+  name: material
+  font: false
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+  features:
+    - navigation.top
+    - search.highlight
+    - search.suggest
+plugins:
+  - search
+markdown_extensions:
+  - attr_list
+extra_css:
+  - assets/catalog.css
+extra_javascript:
+  - assets/catalog.js
+nav:
+  - Presentations: index.md
+  - BobSQL home: https://rgward.github.io/bobsql/

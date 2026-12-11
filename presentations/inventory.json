@@ -1,0 +1,2613 @@
+{
+  "collectionUrl": "https://aka.ms/bobwardms",
+  "presentations": [
+    {
+      "id": "013350b2-012a-4f21-a28b-100aa669caab",
+      "filename": "Knowledge is the key The path for AI applications.pptx",
+      "folder": "SQL Saturday Houston Nov 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Houston+Nov+2025%2FKnowledge+is+the+key+The+path+for+AI+applications.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{013350B2-012A-4F21-A28B-100AA669CAAB},2\"",
+      "size": 729805116
+    },
+    {
+      "id": "04c3865a-e5fc-496b-a04f-3833f17f6cc1",
+      "filename": "Leveraging the power of Microsoft Fabric with SQL.pptx",
+      "folder": "Leveraging the power of Microsoft Fabric with SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FLeveraging+the+power+of+Microsoft+Fabric+with+SQL%2FLeveraging+the+power+of+Microsoft+Fabric+with+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{04C3865A-E5FC-496B-A04F-3833F17F6CC1},4\"",
+      "size": 305977881
+    },
+    {
+      "id": "070f8180-7507-4a01-aa13-fc88b6378968",
+      "filename": "Inside SQL Server Memory - The Sequel.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Memory+-+The+Sequel.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{070F8180-7507-4A01-AA13-FC88B6378968},1\"",
+      "size": 1850378
+    },
+    {
+      "id": "0d8e49e6-4485-4ae4-8167-c7d30d8f9669",
+      "filename": "Maximizing Hybrid SQL Server 2025 on Azure with Everpure Cloud - Nocentino Ward Revised.pptx",
+      "folder": "Pure Accelerate 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPure+Accelerate+2026%2FMaximizing+Hybrid+SQL+Server+2025+on+Azure+with+Everpure+Cloud+-+Nocentino+Ward+Revised.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{0D8E49E6-4485-4AE4-8167-C7D30D8F9669},4\"",
+      "size": 55907677
+    },
+    {
+      "id": "105a9883-0953-4881-92bc-67aab80f274d",
+      "filename": "DBA-501-M Debugging SQL 2005 Toughest Problems Final.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FDBA-501-M+Debugging+SQL+2005+Toughest+Problems+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{105A9883-0953-4881-92BC-67AAB80F274D},1\"",
+      "size": 1203355
+    },
+    {
+      "id": "10db5fce-5a56-48ef-85b5-5ae45d1b28fb",
+      "filename": "Accelerate AI applications with an integrated data estate.pptx",
+      "folder": "Gartner March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGartner+March+2025%2FAccelerate+AI+applications+with+an+integrated+data+estate.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{10DB5FCE-5A56-48EF-85B5-5AE45D1B28FB},5\"",
+      "size": 305746652
+    },
+    {
+      "id": "12ba9de7-22ec-4e0b-80bb-494135768477",
+      "filename": "Getting started with SQL and AI.pptx",
+      "folder": "Getting started with SQL and AI",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGetting+started+with+SQL+and+AI%2FGetting+started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{12BA9DE7-22EC-4E0B-80BB-494135768477},2\"",
+      "size": 421261404
+    },
+    {
+      "id": "16384a84-1b9b-4906-a1d3-ea029be9b1b1",
+      "filename": "Developing AI applications with SQL AI - Ground to Cloud to Fabric.pptx",
+      "folder": "VS Live MSFT HQ 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2025%2FDeveloping+AI+applications+with+SQL+AI+-+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{16384A84-1B9B-4906-A1D3-EA029BE9B1B1},2\"",
+      "size": 433473303
+    },
+    {
+      "id": "167b9928-4f9c-4744-924e-a4d2e1831f14",
+      "filename": "The Developers Guide to Azure SQL Hyperscale Final.pptx",
+      "folder": "VS Live San Diego 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+San+Diego+2026%2FThe+Developers+Guide+to+Azure+SQL+Hyperscale+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{167B9928-4F9C-4744-924E-A4D2E1831F14},2\"",
+      "size": 29307962
+    },
+    {
+      "id": "168e0be5-8daa-40c9-a652-c727bc119d31",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "SQL Saturday Austin 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{168E0BE5-8DAA-40C9-A652-C727BC119D31},2\"",
+      "size": 318332258
+    },
+    {
+      "id": "1a8c6834-eeb3-4dd4-9563-867063b24957",
+      "filename": "Microsoft SQL and AMD in the Era of AI SQLSat 2026 bw.pptx",
+      "folder": "SQL Saturday Austin 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+2026%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+SQLSat+2026+bw.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{1A8C6834-EEB3-4DD4-9563-867063B24957},2\"",
+      "size": 369362925
+    },
+    {
+      "id": "1ce606cb-d780-4e7f-82f9-4ccab111f2ae",
+      "filename": "Inside SQL Server Wait Types.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Wait+Types.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{1CE606CB-D780-4E7F-82F9-4CCAB111F2AE},1\"",
+      "size": 2391267
+    },
+    {
+      "id": "1e233fdd-7407-4666-a1b7-ef9908443f2c",
+      "filename": "Microsoft SQL and AMD in the Era of AI V2.pptx",
+      "folder": "SQL Saturday Atlanta 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Atlanta+2026%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{1E233FDD-7407-4666-A1B7-EF9908443F2C},3\"",
+      "size": 412636410
+    },
+    {
+      "id": "1ea7ecf2-c330-4cc0-951c-87aa59d69ef0",
+      "filename": "SQL Server 2025 the AI-ready enterprise database (1).pptx",
+      "folder": "Fabric Europe Community Conference 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabric+Europe+Community+Conference+2025%2FSQL+Server+2025+the+AI-ready+enterprise+database+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{1EA7ECF2-C330-4CC0-951C-87AA59D69EF0},2\"",
+      "size": 382796335
+    },
+    {
+      "id": "1f8e5e41-a048-4c6f-ac2b-265f2633a49d",
+      "filename": "LTG1292_Final.pptx",
+      "folder": "Microsoft Ignite 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Ignite+2026%2FLTG1292_Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{1F8E5E41-A048-4C6F-AC2B-265F2633A49D},1\"",
+      "size": 7691950
+    },
+    {
+      "id": "20d9e7f3-cf86-42cf-9398-bfb874de9ea5",
+      "filename": "Inside SQL Server Latches.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Latches.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{20D9E7F3-CF86-42CF-9398-BFB874DE9EA5},1\"",
+      "size": 2279369
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-034701000000",
+      "filename": "Extended Events.pptx",
+      "folder": "SQL Days Poland 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Days+Poland+2014%2FExtended+Events.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-034701000000},2\"",
+      "size": 2023827
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-03ec03000000",
+      "filename": "What you should know about Always On availability groups.pptx",
+      "folder": "PASS Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2023%2FWhat+you+should+know+about+Always+On+availability+groups.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-03EC03000000},8\"",
+      "size": 241100336
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-04db03000000",
+      "filename": "SQL Server 2019 Modern Data Platfrom CTP 2.5.pptx",
+      "folder": "Azure Data Days",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Data+Days%2FSQL+Server+2019+Modern+Data+Platfrom+CTP+2.5.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-04DB03000000},2\"",
+      "size": 7389740
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-04e903000000",
+      "filename": "Introducing SQL Server 2022 GA.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FIntroducing+SQL+Server+2022+GA.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-04E903000000},5\"",
+      "size": 41679140
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-04ec03000000",
+      "filename": "From Startups to the Enterprie Beyond RDBMS with Azure SQL.pptx",
+      "folder": "PASS Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2023%2FFrom+Startups+to+the+Enterprie+Beyond+RDBMS+with+Azure+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-04EC03000000},2\"",
+      "size": 180594238
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-05db03000000",
+      "filename": "SQL DB on Azure Single, Elastic, Managed, Hyperscale.pptx",
+      "folder": "Azure Data Days",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Data+Days%2FSQL+DB+on+Azure+Single%2C+Elastic%2C+Managed%2C+Hyperscale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-05DB03000000},2\"",
+      "size": 14211339
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-068a03000000",
+      "filename": "SSGAS_2016_Inside_SQL_Query_Store_sqlsat_okc_2016_edition.pptx",
+      "folder": "SQL Saturday OKC 2016/Inside SQL Server Query Store",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+OKC+2016%2FInside+SQL+Server+Query+Store%2FSSGAS_2016_Inside_SQL_Query_Store_sqlsat_okc_2016_edition.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-068A03000000},4\"",
+      "size": 1267042
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-06e903000000",
+      "filename": "Debugging SQL Server.pptx",
+      "folder": "PASS Summit 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2022%2FDebugging+SQL+Server.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-06E903000000},2\"",
+      "size": 11255427
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-06ec03000000",
+      "filename": "SQL Server 2022 Hidden Gems.pptx",
+      "folder": "PASS Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2023%2FSQL+Server+2022+Hidden+Gems.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-06EC03000000},4\"",
+      "size": 151163244
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-07e903000000",
+      "filename": "Introducing SQL Server 2022 GA.pptx",
+      "folder": "PASS Summit 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2022%2FIntroducing+SQL+Server+2022+GA.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-07E903000000},2\"",
+      "size": 41622570
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-07ec03000000",
+      "filename": "From Startups to the Enterprie Beyond RDBMS with Azure SQL (3).pptx",
+      "folder": "PASS Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2023%2FFrom+Startups+to+the+Enterprie+Beyond+RDBMS+with+Azure+SQL+%283%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-07EC03000000},4\"",
+      "size": 218607703
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-07f103000000",
+      "filename": "Experience the Microsoft Fabric and SQL together.pptx",
+      "folder": "SQL Saturday Atlanta April 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Atlanta+April+2024%2FExperience+the+Microsoft+Fabric+and+SQL+together.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-07F103000000},5\"",
+      "size": 203803232
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-08d703000000",
+      "filename": "The Roadmap for SQL Server 2019 Redgate.pptx",
+      "folder": "RedGate SQL in the City",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRedGate+SQL+in+the+City%2FThe+Roadmap+for+SQL+Server+2019+Redgate.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-08D703000000},2\"",
+      "size": 5480976
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-08db03000000",
+      "filename": "SQL Server 2019 Modern Data Platform CTP 3.0.pptx",
+      "folder": "SQL Saturday Dallas 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Dallas+2019%2FSQL+Server+2019+Modern+Data+Platform+CTP+3.0.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-08DB03000000},2\"",
+      "size": 1865155
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-08e903000000",
+      "filename": "SQL Server 2022 Narrated Demos.pptx",
+      "folder": "PASS Summit 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2022%2FSQL+Server+2022+Narrated+Demos.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-08E903000000},2\"",
+      "size": 287690926
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-08f103000000",
+      "filename": "Come see the future of monitoring and AI for Azure SQL.pptx",
+      "folder": "SQL Saturday Atlanta April 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Atlanta+April+2024%2FCome+see+the+future+of+monitoring+and+AI+for+Azure+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-08F103000000},4\"",
+      "size": 321521240
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-09e903000000",
+      "filename": "Built-in Query Intelligence in SQL Server 2022.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FBuilt-in+Query+Intelligence+in+SQL+Server+2022.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-09E903000000},6\"",
+      "size": 201638346
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0a7803000000",
+      "filename": "SSGAS_2016_Inside_SQL_Query_Store.pptx",
+      "folder": "SSGAS_2016/Inside SQL Server Query Store",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSSGAS_2016%2FInside+SQL+Server+Query+Store%2FSSGAS_2016_Inside_SQL_Query_Store.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0A7803000000},2\"",
+      "size": 1255361
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0ae903000000",
+      "filename": "Built-in Query Intelligence in SQL Server 2022.pptx",
+      "folder": "PASS Summit 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2022%2FBuilt-in+Query+Intelligence+in+SQL+Server+2022.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0AE903000000},2\"",
+      "size": 171183687
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0bdb03000000",
+      "filename": "SQL Server 2019 Modern Data Platform SQL Intersection June 2019.pptx",
+      "folder": "SQL Intersection June 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+June+2019%2FSQL+Server+2019+Modern+Data+Platform+SQL+Intersection+June+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0BDB03000000},2\"",
+      "size": 113618197
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0be403000000",
+      "filename": "MigrateSQLServertoAzureWorkshop.pptx",
+      "folder": "Migrate SQL Server to Azure Workshop",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMigrate+SQL+Server+to+Azure+Workshop%2FMigrateSQLServertoAzureWorkshop.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0BE403000000},3\"",
+      "size": 9462569
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0cdb03000000",
+      "filename": "Inside SQL Server Containers.pptx",
+      "folder": "SQL Intersection June 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+June+2019%2FInside+SQL+Server+Containers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0CDB03000000},2\"",
+      "size": 2796386
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0cf403000000",
+      "filename": "AI-Assisted SQL Server Transforming Database Management_final.pptx",
+      "folder": "PASS Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2024%2FAI-Assisted+SQL+Server+Transforming+Database+Management_final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0CF403000000},4\"",
+      "size": 329349621
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0ddb03000000",
+      "filename": "The Mechanics of SQL Server.pptx",
+      "folder": "SQL Intersection June 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+June+2019%2FThe+Mechanics+of+SQL+Server.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0DDB03000000},2\"",
+      "size": 129011409
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-0edb03000000",
+      "filename": "Polybase   in SQL Server 2019.pptx",
+      "folder": "SQL Intersection June 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+June+2019%2FPolybase+++in+SQL+Server+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-0EDB03000000},2\"",
+      "size": 1523685
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-10e903000000",
+      "filename": "SQL Server 2022 Deep Dive Bob Ward.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Deep+Dive+Bob+Ward.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-10E903000000},2\"",
+      "size": 64348476
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-12e903000000",
+      "filename": "SQL Server 2022 Deep Dive Bob Ward.pptx",
+      "folder": "Azure Data Conference Dec 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Data+Conference+Dec+2022%2FSQL+Server+2022+Deep+Dive+Bob+Ward.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-12E903000000},2\"",
+      "size": 64343699
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-13e903000000",
+      "filename": "Introducing SQL Server 2022 GA Azure Data Conference.pptx",
+      "folder": "Azure Data Conference Dec 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Data+Conference+Dec+2022%2FIntroducing+SQL+Server+2022+GA+Azure+Data+Conference.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-13E903000000},2\"",
+      "size": 94091225
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-14e903000000",
+      "filename": "The Azure Powered SQL Server Azure Data Conference.pptx",
+      "folder": "Azure Data Conference Dec 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Data+Conference+Dec+2022%2FThe+Azure+Powered+SQL+Server+Azure+Data+Conference.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-14E903000000},2\"",
+      "size": 153740665
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-14ec03000000",
+      "filename": "Latest Innovations in Azure SQL December 2023.pptx",
+      "folder": "Latest Innovations in Azure SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FLatest+Innovations+in+Azure+SQL%2FLatest+Innovations+in+Azure+SQL+December+2023.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-14EC03000000},8\"",
+      "size": 163256072
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-15ea03000000",
+      "filename": "Take control of your data using Microsoft Azure Hybrid.pptx",
+      "folder": "Dell Technologies World 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+Technologies+World+2023%2FTake+control+of+your+data+using+Microsoft+Azure+Hybrid.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-15EA03000000},2\"",
+      "size": 121719748
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-17dc03000000",
+      "filename": "Inside SQL Server Machine Learning Services Database Intelligence at Scale..pptx",
+      "folder": "SQL2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL2017%2FInside+SQL+Server+Machine+Learning+Services+Database+Intelligence+at+Scale..pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-17DC03000000},2\"",
+      "size": 5151406
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-195000000000",
+      "filename": "SQLBits_Training_Day_InsideSQL.pptx",
+      "folder": "SQLBits_2015/Training_Day_Inside_SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits_2015%2FTraining_Day_Inside_SQL%2FSQLBits_Training_Day_InsideSQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-195000000000},2\"",
+      "size": 4669763
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-19e903000000",
+      "filename": "Latest Innovations in Azure SQL January 2023.pptx",
+      "folder": "Latest Innovations in Azure SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FLatest+Innovations+in+Azure+SQL%2FLatest+Innovations+in+Azure+SQL+January+2023.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-19E903000000},2\"",
+      "size": 147625062
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-19ec03000000",
+      "filename": "PASS Summit and Microsoft Ignite 2023 Highlights for Azure Data.pptx",
+      "folder": "NTSSUG Nov 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FNTSSUG+Nov+2023%2FPASS+Summit+and+Microsoft+Ignite+2023+Highlights+for+Azure+Data.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-19EC03000000},4\"",
+      "size": 259747015
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-1bcf03000000",
+      "filename": "Inside Wait Types.pptx",
+      "folder": "SQL Days Poland 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Days+Poland+2014%2FInside+Wait+Types.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-1BCF03000000},2\"",
+      "size": 1652226
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-1ecf03000000",
+      "filename": "Inside SQL Server Latches.pptx",
+      "folder": "SQL Days Poland 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Days+Poland+2014%2FInside+SQL+Server+Latches.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-1ECF03000000},2\"",
+      "size": 1906094
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-1fcf03000000",
+      "filename": "The Top Customer Problems.pptx",
+      "folder": "SQL Days Poland 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Days+Poland+2014%2FThe+Top+Customer+Problems.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-1FCF03000000},2\"",
+      "size": 1619200
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-1fe103000000",
+      "filename": "Build 2020 SQL Server on Linux and Containers.pptx",
+      "folder": "build2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2Fbuild2020%2FBuild+2020+SQL+Server+on+Linux+and+Containers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-1FE103000000},2\"",
+      "size": 8879001
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-23e103000000",
+      "filename": "Inside SQL Server on Kubernetes.pptx",
+      "folder": "Inside SQL on k8s",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+SQL+on+k8s%2FInside+SQL+Server+on+Kubernetes.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-23E103000000},2\"",
+      "size": 8274670
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-23f303000000",
+      "filename": "Experience the power of SQL and Microsoft Fabric.pptx",
+      "folder": "Data Saturday Dallas 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FData+Saturday+Dallas+2024%2FExperience+the+power+of+SQL+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-23F303000000},2\"",
+      "size": 151215457
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-24f303000000",
+      "filename": "Welcome to the World of SQL and AI.pptx",
+      "folder": "Data Saturday Dallas 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FData+Saturday+Dallas+2024%2FWelcome+to+the+World+of+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-24F303000000},3\"",
+      "size": 566610481
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-25e103000000",
+      "filename": "Understanding Memory with SQL Server and Azure SQL.pptx",
+      "folder": "EightKb 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FEightKb+2020%2FUnderstanding+Memory+with+SQL+Server+and+Azure+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-25E103000000},2\"",
+      "size": 1764677
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-25e903000000",
+      "filename": "SQLSecruity-TM.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQLSecruity-TM.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-25E903000000},2\"",
+      "size": 16641214
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-28f003000000",
+      "filename": "How to Build Secure and Scalable Applications with Microsoft SQL.pptx",
+      "folder": "VS Live Vegas March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Vegas+March+2024%2FHow+to+Build+Secure+and+Scalable+Applications+with+Microsoft+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-28F003000000},2\"",
+      "size": 122750643
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2ce103000000",
+      "filename": "Performance Toolset Workshop.pptx",
+      "folder": "PASS Summit 2007",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2007%2FPerformance+Toolset+Workshop.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2CE103000000},2\"",
+      "size": 2624652
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2cf403000000",
+      "filename": "Secure and Scalable Apps with SQL.pptx",
+      "folder": "Live 360 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FLive+360+2024%2FSecure+and+Scalable+Apps+with+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2CF403000000},2\"",
+      "size": 286867012
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2de103000000",
+      "filename": "DBA-501-M Debugging SQL 2005 Toughest Problems Final.pptx",
+      "folder": "PASS Summit 2007",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2007%2FDBA-501-M+Debugging+SQL+2005+Toughest+Problems+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2DE103000000},2\"",
+      "size": 1203355
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2ee003000000",
+      "filename": "2_PASS Marathon Performance Monitoring_Bob Ward.pptx",
+      "folder": "PASS Marathon March 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Marathon+March+2020%2F2_PASS+Marathon+Performance+Monitoring_Bob+Ward.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2EE003000000},2\"",
+      "size": 5169038
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2ee103000000",
+      "filename": "Performance Toolset Workshop_bw.pptx",
+      "folder": "PASS Summit 2007",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2007%2FPerformance+Toolset+Workshop_bw.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2EE103000000},2\"",
+      "size": 1988756
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-2ef303000000",
+      "filename": "Getting Started with SQL and AI.pptx",
+      "folder": "NextGen AI Sept 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FNextGen+AI+Sept+2024%2FGetting+Started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-2EF303000000},2\"",
+      "size": 607206438
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-30f003000000",
+      "filename": "Developing Modern Data Applications Using the Power of AI with Azure Databases.pptx",
+      "folder": "VS Live Vegas March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Vegas+March+2024%2FDeveloping+Modern+Data+Applications+Using+the+Power+of+AI+with+Azure+Databases.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-30F003000000},3\"",
+      "size": 151918728
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-31ec03000000",
+      "filename": "The SQL Dev Experience Beyond RDBMS and AI.pptx",
+      "folder": "DevIntersection 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDevIntersection+2023%2FThe+SQL+Dev+Experience+Beyond+RDBMS+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-31EC03000000},6\"",
+      "size": 202341566
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-31f003000000",
+      "filename": "Developing Microsoft SQL Applications with AI.pptx",
+      "folder": "VS Live Vegas March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Vegas+March+2024%2FDeveloping+Microsoft+SQL+Applications+with+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-31F003000000},2\"",
+      "size": 138100865
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-35e103000000",
+      "filename": "SQL BITS 2020 - Inside SQL Server on Kubernetes.pptx",
+      "folder": "SQL Bits 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2020%2FSQL+BITS+2020+-+Inside+SQL+Server+on+Kubernetes.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-35E103000000},2\"",
+      "size": 9645508
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-36e103000000",
+      "filename": "SQL BITS 2020 - SQL Server 2019.pptx",
+      "folder": "SQL Bits 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2020%2FSQL+BITS+2020+-+SQL+Server+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-36E103000000},2\"",
+      "size": 5997363
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-37e103000000",
+      "filename": "SQL Server 2019 Workshop - SQLBits 2020.pptx",
+      "folder": "SQL Bits 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2020%2FSQL+Server+2019+Workshop+-+SQLBits+2020.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-37E103000000},2\"",
+      "size": 10858099
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3ade03000000",
+      "filename": "Inside SQL Server Containers.pptx",
+      "folder": "SQL Intersection Nov 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2019%2FInside+SQL+Server+Containers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3ADE03000000},3\"",
+      "size": 4892556
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3adf03000000",
+      "filename": "SQL Server 2019 Modern Data Platform GA.pptx",
+      "folder": "Azure SQL Carolina 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+SQL+Carolina+2020%2FSQL+Server+2019+Modern+Data+Platform+GA.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3ADF03000000},2\"",
+      "size": 4627136
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3bdf03000000",
+      "filename": "SQLServerAndAzureDataWhatToUseWhen_Charlotte_Feb_2020.pptx",
+      "folder": "Azure SQL Carolina 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+SQL+Carolina+2020%2FSQLServerAndAzureDataWhatToUseWhen_Charlotte_Feb_2020.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3BDF03000000},2\"",
+      "size": 37467018
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3be903000000",
+      "filename": "Debugging SQL Server.pptx",
+      "folder": "SQLBits 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2023%2FDebugging+SQL+Server.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3BE903000000},2\"",
+      "size": 11290744
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3bec03000000",
+      "filename": "How Build Applications on the World’s Postgres Database Platform.pptx",
+      "folder": "DevIntersection 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDevIntersection+2023%2FHow+Build+Applications+on+the+World%E2%80%99s+Postgres+Database+Platform.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3BEC03000000},4\"",
+      "size": 55899927
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3bf003000000",
+      "filename": "Beyond RDBMS Azure SQL Database, AI, and the Fabric.pptx",
+      "folder": "SQL Saturday Austin March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+March+2024%2FBeyond+RDBMS+Azure+SQL+Database%2C+AI%2C+and+the+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3BF003000000},2\"",
+      "size": 236896003
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3ce903000000",
+      "filename": "SQL Server 2022 Wheel of Power.pptx",
+      "folder": "SQLBits 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2023%2FSQL+Server+2022+Wheel+of+Power.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3CE903000000},4\"",
+      "size": 50988805
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3cf003000000",
+      "filename": "What you should know about Always On availability groups SQL Sat Austin March 2024.pptx",
+      "folder": "SQL Saturday Austin March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+March+2024%2FWhat+you+should+know+about+Always+On+availability+groups+SQL+Sat+Austin+March+2024.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3CF003000000},2\"",
+      "size": 249449459
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3cf103000000",
+      "filename": "Modernize your data through Red Hat Enterprise Linux 9 and SQL Server 2022 with Microsoft Azure and Fabric.pptx",
+      "folder": "Red Hat Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRed+Hat+Summit+2024%2FModernize+your+data+through+Red+Hat+Enterprise+Linux+9+and+SQL+Server+2022+with+Microsoft+Azure+and+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3CF103000000},5\"",
+      "size": 349425788
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3de903000000",
+      "filename": "SQL Server 2022 Hidden Gems.pptx",
+      "folder": "SQLBits 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2023%2FSQL+Server+2022+Hidden+Gems.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3DE903000000},4\"",
+      "size": 114155609
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3ee903000000",
+      "filename": "SQL Server 2022 Wheel of Power.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Wheel+of+Power.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3EE903000000},2\"",
+      "size": 50988704
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3ef103000000",
+      "filename": "Secure and Scalable Apps with SQL.pptx",
+      "folder": "VS Live Chicago May 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Chicago+May+2024%2FSecure+and+Scalable+Apps+with+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3EF103000000},2\"",
+      "size": 281061392
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-3fde03000000",
+      "filename": "SQL Server 2019 Modern Data Platform GA.pptx",
+      "folder": "SQL2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL2019%2FSQL+Server+2019+Modern+Data+Platform+GA.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-3FDE03000000},3\"",
+      "size": 4627175
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-40cf03000000",
+      "filename": "SQL Server 2016 It Just Runs Faster - GroupBy Jan 2017..pptx",
+      "folder": "GroupBy Org Jan 2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGroupBy+Org+Jan+2017%2FSQL+Server+2016+It+Just+Runs+Faster+-+GroupBy+Jan+2017..pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-40CF03000000},2\"",
+      "size": 5951565
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-40de03000000",
+      "filename": "SQL Server 2019 Big Data Clusters.pptx",
+      "folder": "SQL Intersection Nov 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2019%2FSQL+Server+2019+Big+Data+Clusters.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-40DE03000000},3\"",
+      "size": 5324308
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-40e903000000",
+      "filename": "VS Live Vegas 2023 DevOps and SQLContainers.pptx",
+      "folder": "VS Live Las Vegas March 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Las+Vegas+March+2023%2FVS+Live+Vegas+2023+DevOps+and+SQLContainers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-40E903000000},2\"",
+      "size": 15024772
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-41cf03000000",
+      "filename": "SQL Server 2016 It Just Runs Faster.pptx",
+      "folder": "SQL Server 2016 It Just Runs Faster",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2016+It+Just+Runs+Faster%2FSQL+Server+2016+It+Just+Runs+Faster.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-41CF03000000},2\"",
+      "size": 1803062
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-41de03000000",
+      "filename": "SQLServerAndAzureDataWhatToUseWhen_ShortVersion.pptx",
+      "folder": "SQL Intersection Nov 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2019%2FSQLServerAndAzureDataWhatToUseWhen_ShortVersion.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-41DE03000000},2\"",
+      "size": 31109190
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-42dd03000000",
+      "filename": "Inside SQL Server Containers SQL Saturday Munich 2019.pptx",
+      "folder": "SQL Saturday Munich 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Munich+2019%2FInside+SQL+Server+Containers+SQL+Saturday+Munich+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-42DD03000000},2\"",
+      "size": 3437191
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-42de03000000",
+      "filename": "Polybase   in SQL Server 2019.pptx",
+      "folder": "SQL Intersection Nov 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2019%2FPolybase+++in+SQL+Server+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-42DE03000000},2\"",
+      "size": 4482571
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-42e903000000",
+      "filename": "VS Live Vegas 2023 startup to enterprise with azure sql.pptx",
+      "folder": "VS Live Las Vegas March 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Las+Vegas+March+2023%2FVS+Live+Vegas+2023+startup+to+enterprise+with+azure+sql.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-42E903000000},2\"",
+      "size": 227519373
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-43de03000000",
+      "filename": "The Mechanics of SQL Server.pptx",
+      "folder": "SQL Intersection Nov 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2019%2FThe+Mechanics+of+SQL+Server.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-43DE03000000},2\"",
+      "size": 2888856
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-45ea03000000",
+      "filename": "SQL Server 2022 Hidden Gems.pptx",
+      "folder": "SQL Server 2022 Hidden Gems",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022+Hidden+Gems%2FSQL+Server+2022+Hidden+Gems.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-45EA03000000},4\"",
+      "size": 151163184
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-46d503000000",
+      "filename": "SQL Server 2017 The Fast and the Furious.pptx",
+      "folder": "SQL 2017 Fast and Furious",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+2017+Fast+and+Furious%2FSQL+Server+2017+The+Fast+and+the+Furious.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-46D503000000},2\"",
+      "size": 12861463
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-47de03000000",
+      "filename": "SQLServerAndAzureDataWhatToUseWhen_long.pptx",
+      "folder": "Azure SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+SQL%2FSQLServerAndAzureDataWhatToUseWhen_long.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-47DE03000000},2\"",
+      "size": 37575988
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-4db502000000",
+      "filename": "Query Store in SQL Server 2016 and Azure SQL Database.pptx",
+      "folder": "SQLIntersection April 2016",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLIntersection+April+2016%2FQuery+Store+in+SQL+Server+2016+and+Azure+SQL+Database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-4DB502000000},2\"",
+      "size": 3744050
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-4eb502000000",
+      "filename": "Inside the SQL Server Query Store.pptx",
+      "folder": "SQLIntersection April 2016",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLIntersection+April+2016%2FInside+the+SQL+Server+Query+Store.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-4EB502000000},2\"",
+      "size": 1746186
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-4ec403000000",
+      "filename": "SQL Server R Services What Every SQL Server Professional Should Know.pptx",
+      "folder": "SQL Server R Services What Every SQL Professional Should Know",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+R+Services+What+Every+SQL+Professional+Should+Know%2FSQL+Server+R+Services+What+Every+SQL+Server+Professional+Should+Know.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-4EC403000000},2\"",
+      "size": 1472627
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-50f103000000",
+      "filename": "Developing Modern Data Applications Using the Power of AI with Azure Databases.pptx",
+      "folder": "VS Live Chicago May 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Chicago+May+2024%2FDeveloping+Modern+Data+Applications+Using+the+Power+of+AI+with+Azure+Databases.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-50F103000000},2\"",
+      "size": 353562989
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-53d503000000",
+      "filename": "Experience SQL Server 2017 The Fast and the Furious PASS 2017 V2.pptx",
+      "folder": "SentryOne Roadshow Dallas 2018",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSentryOne+Roadshow+Dallas+2018%2FExperience+SQL+Server+2017+The+Fast+and+the+Furious+PASS+2017+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-53D503000000},2\"",
+      "size": 8016251
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-54f303000000",
+      "filename": "Welcome to the age of SQL Copilots.pptx",
+      "folder": "Fabcon Europe 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+Europe+2024%2FWelcome+to+the+age+of+SQL+Copilots.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-54F303000000},4\"",
+      "size": 59421427
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-55d503000000",
+      "filename": "SQL Server on Linux HPE Discover.pptx",
+      "folder": "HPE Discover June 2018",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+June+2018%2FSQL+Server+on+Linux+HPE+Discover.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-55D503000000},2\"",
+      "size": 5470951
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-56d503000000",
+      "filename": "Experience SQL Server on LInux and Docker V2.pptx",
+      "folder": "SQLLinux",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLLinux%2FExperience+SQL+Server+on+LInux+and+Docker+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-56D503000000},2\"",
+      "size": 18111269
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-56f303000000",
+      "filename": "The future is now for SQL with AI and Microsoft Fabric.pptx",
+      "folder": "Fabcon Europe 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+Europe+2024%2FThe+future+is+now+for+SQL+with+AI+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-56F303000000},6\"",
+      "size": 297108946
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-57f303000000",
+      "filename": "Getting Started with SQL and AI.pptx",
+      "folder": "Future Data Driven Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFuture+Data+Driven+Summit+2024%2FGetting+Started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-57F303000000},4\"",
+      "size": 529969956
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-59f003000000",
+      "filename": "Bob Ward - Gartner Data Analytics.pptx",
+      "folder": "Gartner Data & Analytics Summit",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGartner+Data+%26+Analytics+Summit%2FBob+Ward+-+Gartner+Data+Analytics.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-59F003000000},4\"",
+      "size": 187295526
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-59f103000000",
+      "filename": "Deliver performance, scale, and security with Microsoft SQL Server and Red Hat in the era of AI.pptx",
+      "folder": "Red Hat Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRed+Hat+Summit+2024%2FDeliver+performance%2C+scale%2C+and+security+with+Microsoft+SQL+Server+and+Red+Hat+in+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-59F103000000},4\"",
+      "size": 354085557
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-5dea03000000",
+      "filename": "Take control of your data using Microsoft Azure Hybrid and HPE GreenLake V2.pptx",
+      "folder": "HPE Discover 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2023%2FTake+control+of+your+data+using+Microsoft+Azure+Hybrid+and+HPE+GreenLake+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-5DEA03000000},3\"",
+      "size": 139561161
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-5eea03000000",
+      "filename": "See the hybrid data story of Microsoft Azure and HPE V2.pptx",
+      "folder": "HPE Discover 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2023%2FSee+the+hybrid+data+story+of+Microsoft+Azure+and+HPE+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-5EEA03000000},3\"",
+      "size": 150770920
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-5ef303000000",
+      "filename": "Unlocking Azure SQL Insights with Microsoft Fabric - Beyond Traditional ETL.pptx",
+      "folder": "Fabcon Europe 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+Europe+2024%2FUnlocking+Azure+SQL+Insights+with+Microsoft+Fabric+-+Beyond+Traditional+ETL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-5EF303000000},2\"",
+      "size": 226938843
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-5ff003000000",
+      "filename": "T13 - Schema Management and Evolution.pptx",
+      "folder": "VS Live Vegas March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Vegas+March+2024%2FT13+-+Schema+Management+and+Evolution.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-5FF003000000},2\"",
+      "size": 19016762
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-5ff303000000",
+      "filename": "BobWardAnnaHoffman-SQLToolsFabricAI.pptx",
+      "folder": "Fabcon Europe 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+Europe+2024%2FBobWardAnnaHoffman-SQLToolsFabricAI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-5FF303000000},2\"",
+      "size": 468136364
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-60f003000000",
+      "filename": "W20 - Database Concurrency for Developers.pptx",
+      "folder": "VS Live Vegas March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Vegas+March+2024%2FW20+-+Database+Concurrency+for+Developers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-60F003000000},4\"",
+      "size": 22489448
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-61e803000000",
+      "filename": "Inside the Memory of SQL - SQL Live Nov 2021.pptx",
+      "folder": "SQL Server Live Nov 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Live+Nov+2021%2FInside+the+Memory+of+SQL+-+SQL+Live+Nov+2021.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-61E803000000},2\"",
+      "size": 5259147
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-62e803000000",
+      "filename": "SQL Edge to Cloud Keynote SQL Server Live Nov 2021 - Copy.pptx",
+      "folder": "SQL Server Live Nov 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Live+Nov+2021%2FSQL+Edge+to+Cloud+Keynote+SQL+Server+Live+Nov+2021+-+Copy.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-62E803000000},2\"",
+      "size": 6154195
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-63e803000000",
+      "filename": "Introducing SQL Server 2022 - SQL Live Nov 2021.pptx",
+      "folder": "SQL Server Live Nov 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Live+Nov+2021%2FIntroducing+SQL+Server+2022+-+SQL+Live+Nov+2021.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-63E803000000},2\"",
+      "size": 24290203
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-63f103000000",
+      "filename": "SQL Server 2022 and Fabric.pptx",
+      "folder": "sqlfabricdemo",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2Fsqlfabricdemo%2FSQL+Server+2022+and+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-63F103000000},2\"",
+      "size": 49718296
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-71f003000000",
+      "filename": "What you should know about Always On availability groups SQL Bits 2024.pptx",
+      "folder": "SQL Bits 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2024%2FWhat+you+should+know+about+Always+On+availability+groups+SQL+Bits+2024.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-71F003000000},4\"",
+      "size": 300204523
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-72e803000000",
+      "filename": "Introduction to Azure Arc-enabled SQL Managed Instance.pptx",
+      "folder": "Azure Arc",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Arc%2FIntroduction+to+Azure+Arc-enabled+SQL+Managed+Instance.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-72E803000000},2\"",
+      "size": 2825452
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-74e803000000",
+      "filename": "Inside SQL Server on Azure Virtual Machine.pptx",
+      "folder": "Inside SQL Server on Azure Virtual Machine",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+SQL+Server+on+Azure+Virtual+Machine%2FInside+SQL+Server+on+Azure+Virtual+Machine.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-74E803000000},2\"",
+      "size": 19623278
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-75e103000000",
+      "filename": "AzureSQLAvailPerf.pptx",
+      "folder": "AzureSQLAvailPerf",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzureSQLAvailPerf%2FAzureSQLAvailPerf.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-75E103000000},2\"",
+      "size": 13753319
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-79e003000000",
+      "filename": "SQL Server By Example.pptx",
+      "folder": "sqlbyexample",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2Fsqlbyexample%2FSQL+Server+By+Example.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-79E003000000},2\"",
+      "size": 3432294
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-7ae103000000",
+      "filename": "Inside Waits, Latches, and Spinlocks Returns DPS 2020.pptx",
+      "folder": "DPS 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+2020%2FInside+Waits%2C+Latches%2C+and+Spinlocks+Returns+DPS+2020.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-7AE103000000},2\"",
+      "size": 5291003
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-7be103000000",
+      "filename": "DPS 2020 - Inside SQL Server on Kubernetes.pptx",
+      "folder": "DPS 2020",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+2020%2FDPS+2020+-+Inside+SQL+Server+on+Kubernetes.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-7BE103000000},2\"",
+      "size": 10121940
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-7ee103000000",
+      "filename": "SQL Edge to Cloud.pptx",
+      "folder": "SQLEdgetoCloud",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLEdgetoCloud%2FSQL+Edge+to+Cloud.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-7EE103000000},6\"",
+      "size": 8108729
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-80f003000000",
+      "filename": "Welcome to the world of SQL Copilots (2).pptx",
+      "folder": "SQL Bits 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2024%2FWelcome+to+the+world+of+SQL+Copilots+%282%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-80F003000000},4\"",
+      "size": 51972290
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-81eb03000000",
+      "filename": "Latest Innovations in Azure SQL September 2023.pptx",
+      "folder": "SQL Konferenz 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Konferenz+2023%2FLatest+Innovations+in+Azure+SQL+September+2023.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-81EB03000000},2\"",
+      "size": 174364512
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-81f003000000",
+      "filename": "Come see your SQL Perfmon in the cloud .pptx",
+      "folder": "SQL Bits 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2024%2FCome+see+your+SQL+Perfmon+in+the+cloud+.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-81F003000000},2\"",
+      "size": 773539554
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-82a800000000",
+      "filename": "Inside SQL Server Latches.pptx",
+      "folder": "SQLIntersection Oct 2013",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLIntersection+Oct+2013%2FInside+SQL+Server+Latches.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-82A800000000},2\"",
+      "size": 1445586
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-82eb03000000",
+      "filename": "SQL Server 2022 Hidden Gems.pptx",
+      "folder": "SQL Konferenz 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Konferenz+2023%2FSQL+Server+2022+Hidden+Gems.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-82EB03000000},2\"",
+      "size": 151163244
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-82f003000000",
+      "filename": "SQL Server and Windows Server Better together on Azure SQL Bits 2024.pptx",
+      "folder": "SQL Bits 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Bits+2024%2FSQL+Server+and+Windows+Server+Better+together+on+Azure+SQL+Bits+2024.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-82F003000000},2\"",
+      "size": 175086210
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-85f103000000",
+      "filename": "SQL, ECS, and Fabric.pptx",
+      "folder": "Dell Technologies World 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+Technologies+World+2024%2FSQL%2C+ECS%2C+and+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-85F103000000},2\"",
+      "size": 93272923
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-866b00000000",
+      "filename": "SQL intersection - Ward - Troubleshooting SQL Memory Part I.pptx",
+      "folder": "SQL Intersection Nov 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2014%2FSQL+intersection+-+Ward+-+Troubleshooting+SQL+Memory+Part+I.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-866B00000000},2\"",
+      "size": 772100
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-876b00000000",
+      "filename": "SQL intersection - Ward - Troubleshooting SQL Memory Part II.pptx",
+      "folder": "SQL Intersection Nov 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Nov+2014%2FSQL+intersection+-+Ward+-+Troubleshooting+SQL+Memory+Part+II.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-876B00000000},2\"",
+      "size": 891536
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-87f303000000",
+      "filename": "Welcome to the age of SQL Copilots.pptx",
+      "folder": "SQL Konferenz 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Konferenz+2024%2FWelcome+to+the+age+of+SQL+Copilots.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-87F303000000},4\"",
+      "size": 228516184
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-88d003000000",
+      "filename": "Experience SQL Server 2017 The Modern Data Platform.pptx",
+      "folder": "SQL Server 2017 The Modern Data Platform",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2017+The+Modern+Data+Platform%2FExperience+SQL+Server+2017+The+Modern+Data+Platform.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-88D003000000},2\"",
+      "size": 14422823
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-8a6b00000000",
+      "filename": "Bob_Ward_Inside_SQL_Server_IO_1162014.pptx",
+      "folder": "SQL PASS 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+PASS+2014%2FBob_Ward_Inside_SQL_Server_IO_1162014.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-8A6B00000000},2\"",
+      "size": 2645801
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-8aa800000000",
+      "filename": "Inside SQL Server Wait Types.pptx.pptx",
+      "folder": "SQL Intersection Oct 2015/Inside SQL Server Wait Types",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Oct+2015%2FInside+SQL+Server+Wait+Types%2FInside+SQL+Server+Wait+Types.pptx.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-8AA800000000},2\"",
+      "size": 778310
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-8ca800000000",
+      "filename": "Do you know Data in the Microsoft Cloud.pptx",
+      "folder": "SQL Intersection Oct 2015/Do you know Data in the Microsoft Cloud",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Intersection+Oct+2015%2FDo+you+know+Data+in+the+Microsoft+Cloud%2FDo+you+know+Data+in+the+Microsoft+Cloud.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-8CA800000000},3\"",
+      "size": 1770793
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-8cef03000000",
+      "filename": "SQL from edge to cloud single slide.pptx",
+      "folder": "SQLEdgetoCloud",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLEdgetoCloud%2FSQL+from+edge+to+cloud+single+slide.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-8CEF03000000},2\"",
+      "size": 9057535
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-8f6a00000000",
+      "filename": "PRE16_Ward_SQL_Performance_Troubleshooting.pptx",
+      "folder": "SQLBits_2015",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits_2015%2FPRE16_Ward_SQL_Performance_Troubleshooting.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-8F6A00000000},2\"",
+      "size": 3018452
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-906a00000000",
+      "filename": "PRE16_Ward_SQL_Performance_Troubleshooting.pptx",
+      "folder": "Ignite_2015",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FIgnite_2015%2FPRE16_Ward_SQL_Performance_Troubleshooting.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-906A00000000},2\"",
+      "size": 3018452
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-91f003000000",
+      "filename": "Bob Ward and Anna Hoffman and Idris Motiwala - Experience the Microsoft Fabric and SQL together.pptx",
+      "folder": "Microsoft Fabric Community Conference March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Fabric+Community+Conference+March+2024%2FBob+Ward+and+Anna+Hoffman+and+Idris+Motiwala+-+Experience+the+Microsoft+Fabric+and+SQL+together.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-91F003000000},4\"",
+      "size": 193340804
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-92e903000000",
+      "filename": "SQL Server 2022 Hidden Gems MVP Summit 2023.pptx",
+      "folder": "MVP Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMVP+Summit+2023%2FSQL+Server+2022+Hidden+Gems+MVP+Summit+2023.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-92E903000000},2\"",
+      "size": 123710360
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-92f003000000",
+      "filename": "The SQL Experience is Beyond RDBMS with AI for Startups to the Enterprise Asad Khan).pptx",
+      "folder": "Microsoft Fabric Community Conference March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Fabric+Community+Conference+March+2024%2FThe+SQL+Experience+is+Beyond+RDBMS+with+AI+for+Startups+to+the+Enterprise+Asad+Khan%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-92F003000000},2\"",
+      "size": 397325812
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-93e903000000",
+      "filename": "SQL Server 2022 Data Virtualization Demos.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Data+Virtualization+Demos.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-93E903000000},2\"",
+      "size": 27374902
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-97e803000000",
+      "filename": "Azure SQL Managed Instance.pptx",
+      "folder": "MSSQLCONF_April2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMSSQLCONF_April2022%2FAzure+SQL+Managed+Instance.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-97E803000000},2\"",
+      "size": 12730681
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-97e903000000",
+      "filename": "SQL Server 2022 Engine Demos Part 2.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Engine+Demos+Part+2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-97E903000000},2\"",
+      "size": 66946810
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-98e803000000",
+      "filename": "How to build secure, scalable, and highly available apps with Azure SQL Database.pptx",
+      "folder": "MSSQLCONF_April2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMSSQLCONF_April2022%2FHow+to+build+secure%2C+scalable%2C+and+highly+available+apps+with+Azure+SQL+Database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-98E803000000},2\"",
+      "size": 6503714
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-98e903000000",
+      "filename": "SQL Server 2022 IQP Demos Part 1.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+IQP+Demos+Part+1.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-98E903000000},2\"",
+      "size": 70052423
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-99e903000000",
+      "filename": "SQL Server 2022 IQP Demos Part 2.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+IQP+Demos+Part+2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-99E903000000},2\"",
+      "size": 69762016
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9ae903000000",
+      "filename": "SQL Server 2022 Engine Demos Part 1.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Engine+Demos+Part+1.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9AE903000000},2\"",
+      "size": 78581619
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9b6b00000000",
+      "filename": "Inside SQL OS and Memory Precon.pptx",
+      "folder": "SQL Days Poland 2014",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Days+Poland+2014%2FInside+SQL+OS+and+Memory+Precon.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9B6B00000000},2\"",
+      "size": 3850334
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9be903000000",
+      "filename": "SQL Server 2022 Cloud Connected Demos Part 1.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Cloud+Connected+Demos+Part+1.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9BE903000000},2\"",
+      "size": 111101204
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9beb03000000",
+      "filename": "Perspectives on Career, Leadership and  Microsoft Data.pptx",
+      "folder": "Perspectives on Career, Leadership, and Microsoft Data",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPerspectives+on+Career%2C+Leadership%2C+and+Microsoft+Data%2FPerspectives+on+Career%2C+Leadership+and++Microsoft+Data.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9BEB03000000},4\"",
+      "size": 150023477
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9ce903000000",
+      "filename": "SQL Server 2022 Cloud Connected Demos Part 2.pptx",
+      "folder": "SQL Server 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2022%2FSQL+Server+2022+Cloud+Connected+Demos+Part+2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9CE903000000},2\"",
+      "size": 43998002
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9da800000000",
+      "filename": "Inside Wait Types, Latches, and Spinlocks.pptx",
+      "folder": "SQL PASS 2015",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+PASS+2015%2FInside+Wait+Types%2C+Latches%2C+and+Spinlocks.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9DA800000000},2\"",
+      "size": 1611106
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9df303000000",
+      "filename": "Experience the story of SQL and Microsoft Fabric.pptx",
+      "folder": "SQL Saturday Boston 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Boston+2024%2FExperience+the+story+of+SQL+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9DF303000000},2\"",
+      "size": 149284686
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9ef303000000",
+      "filename": "SQL Server in the era of AI - Final.pptx",
+      "folder": "SQL Saturday Boston 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Boston+2024%2FSQL+Server+in+the+era+of+AI+-+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9EF303000000},2\"",
+      "size": 164873170
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9fe903000000",
+      "filename": "Administer and Manage an Enterprise Data Platform on Red Hat Enterprise Linux 9.pptx",
+      "folder": "Red Hat Summit 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRed+Hat+Summit+2023%2FAdminister+and+Manage+an+Enterprise+Data+Platform+on+Red+Hat+Enterprise+Linux+9.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9FE903000000},2\"",
+      "size": 30903434
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-9ff303000000",
+      "filename": "Modernize in place with SQL Server 2022 and AMD - Final.pptx",
+      "folder": "SQL Saturday Boston 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Boston+2024%2FModernize+in+place+with+SQL+Server+2022+and+AMD+-+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-9FF303000000},4\"",
+      "size": 67404896
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a0f303000000",
+      "filename": "Getting Started with SQL and AI.pptx",
+      "folder": "SQL Saturday Boston 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Boston+2024%2FGetting+Started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A0F303000000},2\"",
+      "size": 449714268
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a1f103000000",
+      "filename": "Innovate in a hybrid world using the power of Azure, AI, and Microsoft Fabric.pptx",
+      "folder": "Dell Technologies World 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+Technologies+World+2024%2FInnovate+in+a+hybrid+world+using+the+power+of+Azure%2C+AI%2C+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A1F103000000},3\"",
+      "size": 406664085
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a2e803000000",
+      "filename": "Microsoft Modernize Data Estate Intel Vision 2022.pptx",
+      "folder": "Intel Vision 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FIntel+Vision+2022%2FMicrosoft+Modernize+Data+Estate+Intel+Vision+2022.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A2E803000000},3\"",
+      "size": 56856284
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a37703000000",
+      "filename": "SSGAS_2016_SQLServer_R_Services.pptx",
+      "folder": "SSGAS_2016/SQL Server R Services",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSSGAS_2016%2FSQL+Server+R+Services%2FSSGAS_2016_SQLServer_R_Services.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A37703000000},4\"",
+      "size": 1878473
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a4f103000000",
+      "filename": "Microsoft Build 2024 BRK160 SQL DB Mirroring.pptx",
+      "folder": "Microsoft Build 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Build+2024%2FMicrosoft+Build+2024+BRK160+SQL+DB+Mirroring.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A4F103000000},2\"",
+      "size": 221086499
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a5e803000000",
+      "filename": "Microsoft Modernize Data Estate Dell World 2022_novideos.pptx",
+      "folder": "Dell Technologies World 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+Technologies+World+2022%2FMicrosoft+Modernize+Data+Estate+Dell+World+2022_novideos.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A5E803000000},4\"",
+      "size": 1921818
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a6e803000000",
+      "filename": "DTW 2022 WOOLSEY WARD HIRANI 15min Dell and Microsoft Hybrid Innovation.pptx",
+      "folder": "Dell Technologies World 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+Technologies+World+2022%2FDTW+2022+WOOLSEY+WARD+HIRANI+15min+Dell+and+Microsoft+Hybrid+Innovation.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A6E803000000},2\"",
+      "size": 14213803
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a7eb03000000",
+      "filename": "Latest Innovations in Azure SQL September 2023 Future Data Driven.pptx",
+      "folder": "Future Data Driven 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFuture+Data+Driven+2023%2FLatest+Innovations+in+Azure+SQL+September+2023+Future+Data+Driven.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A7EB03000000},4\"",
+      "size": 119232197
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a8e303000000",
+      "filename": "Inside the Memory of SQL.pptx",
+      "folder": "Inside the Memory of SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+the+Memory+of+SQL%2FInside+the+Memory+of+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A8E303000000},2\"",
+      "size": 3238344
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a8f003000000",
+      "filename": "Modernize your SQL Server to the Cloud with AI and Monitoring Bob Ward.pptx",
+      "folder": "Microsoft Fabric Community Conference March 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Fabric+Community+Conference+March+2024%2FModernize+your+SQL+Server+to+the+Cloud+with+AI+and+Monitoring+Bob+Ward.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A8F003000000},3\"",
+      "size": 306309136
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a9eb03000000",
+      "filename": "Building Power Apps with the World's Database.pptx",
+      "folder": "Power Platform Conference 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPower+Platform+Conference+2023%2FBuilding+Power+Apps+with+the+World%27s+Database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A9EB03000000},5\"",
+      "size": 127437274
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-a9f103000000",
+      "filename": "BRK166_Microsoft Build 2024.pptx",
+      "folder": "Microsoft Build 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Build+2024%2FBRK166_Microsoft+Build+2024.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-A9F103000000},2\"",
+      "size": 280360113
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-aae103000000",
+      "filename": "SQL Server Containers.pptx",
+      "folder": "SQL Server Containers",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Containers%2FSQL+Server+Containers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-AAE103000000},2\"",
+      "size": 4918841
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-aaef03000000",
+      "filename": "SQL Server Modernization with HPE.pptx",
+      "folder": "HPE Discover 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2023%2FSQL+Server+Modernization+with+HPE.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-AAEF03000000},2\"",
+      "size": 139620939
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-abe103000000",
+      "filename": "Inside Azure SQL Performance.pptx",
+      "folder": "Azure SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+SQL%2FInside+Azure+SQL+Performance.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ABE103000000},2\"",
+      "size": 1789566
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-abea03000000",
+      "filename": "VS MSFT HQ July 2023 DevOps and SQLContainers.pptx",
+      "folder": "VS Live MSFT HQ 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2023%2FVS+MSFT+HQ+July+2023+DevOps+and+SQLContainers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ABEA03000000},2\"",
+      "size": 27797332
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-abf103000000",
+      "filename": "Getting Started with SQL and AI.pptx",
+      "folder": "Redgate Summit Chicago 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRedgate+Summit+Chicago+2024%2FGetting+Started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ABF103000000},4\"",
+      "size": 712349817
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-acac03000000",
+      "filename": "SQL Server R Services What Every SQL Server Professional Should Know.pptx",
+      "folder": "PASS VC October 2016",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+VC+October+2016%2FSQL+Server+R+Services+What+Every+SQL+Server+Professional+Should+Know.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ACAC03000000},3\"",
+      "size": 1472625
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-ace303000000",
+      "filename": "Inside Azure SQL Managed Instance.pptx",
+      "folder": "Inside Azure SQL Managed Instance",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+Azure+SQL+Managed+Instance%2FInside+Azure+SQL+Managed+Instance.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ACE303000000},9\"",
+      "size": 12792278
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-acea03000000",
+      "filename": "VS Live MSFT HQ July 2023 startup to enterprise with azure sql.pptx",
+      "folder": "VS Live MSFT HQ 2023",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2023%2FVS+Live+MSFT+HQ+July+2023+startup+to+enterprise+with+azure+sql.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ACEA03000000},2\"",
+      "size": 199368378
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-afcf03000000",
+      "filename": "SQL Server 2016 It Just Runs Faster Latest.pptx",
+      "folder": "SQL Server 2016 It Just Runs Faster",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2016+It+Just+Runs+Faster%2FSQL+Server+2016+It+Just+Runs+Faster+Latest.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-AFCF03000000},2\"",
+      "size": 2335202
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-b3e303000000",
+      "filename": "Inside Tempdb.pptx",
+      "folder": "Inside Tempdb",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+Tempdb%2FInside+Tempdb.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-B3E303000000},2\"",
+      "size": 1601810
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-b5e803000000",
+      "filename": "SQL Server 2022 Pure Webinar June 2022.pptx",
+      "folder": "Pure Webinar June 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPure+Webinar+June+2022%2FSQL+Server+2022+Pure+Webinar+June+2022.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-B5E803000000},2\"",
+      "size": 43927830
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-baa902000000",
+      "filename": "Do you know Data in the Microsoft Cloud.pptx",
+      "folder": "SQLIntersection April 2016",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLIntersection+April+2016%2FDo+you+know+Data+in+the+Microsoft+Cloud.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BAA902000000},2\"",
+      "size": 3119884
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bae803000000",
+      "filename": "How to build secure, scalable, and highly available apps with Azure SQL Database VS Live Austin 2022.pptx",
+      "folder": "VS Live Austin 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Austin+2022%2FHow+to+build+secure%2C+scalable%2C+and+highly+available+apps+with+Azure+SQL+Database+VS+Live+Austin+2022.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BAE803000000},2\"",
+      "size": 54546998
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bbe803000000",
+      "filename": "ModernAppsPrecon.pptx",
+      "folder": "VS Live Austin 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Austin+2022%2FModernAppsPrecon.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BBE803000000},2\"",
+      "size": 22349400
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bce803000000",
+      "filename": "VS Live Austin 2022 keynote (1) (1).pptx",
+      "folder": "VS Live Austin 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Austin+2022%2FVS+Live+Austin+2022+keynote+%281%29+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BCE803000000},2\"",
+      "size": 93063485
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bcf203000000",
+      "filename": "Building Applications with the Modern SQL Using AI and Microsoft Fabric.pptx",
+      "folder": "VS Live MSFT HQ 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2024%2FBuilding+Applications+with+the+Modern+SQL+Using+AI+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BCF203000000},4\"",
+      "size": 544506020
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bde803000000",
+      "filename": "Customers Building Cool Applications on Azure SQL Database (1).pptx",
+      "folder": "VS Live Austin 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Austin+2022%2FCustomers+Building+Cool+Applications+on+Azure+SQL+Database+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BDE803000000},2\"",
+      "size": 50540384
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bdf203000000",
+      "filename": "Secure and Scalable Apps with SQL.pptx",
+      "folder": "VS Live MSFT HQ 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2024%2FSecure+and+Scalable+Apps+with+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BDF203000000},3\"",
+      "size": 385121684
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-bea603000000",
+      "filename": "BRK3043_SQL Server 2016 Faster.pptx",
+      "folder": "Ignite_2016",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FIgnite_2016%2FBRK3043_SQL+Server+2016+Faster.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-BEA603000000},2\"",
+      "size": 2028590
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-c0d803000000",
+      "filename": "Inside SQL Server In-Memory OLTP.pptx",
+      "folder": "Inside In-Memory OLTP",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+In-Memory+OLTP%2FInside+SQL+Server+In-Memory+OLTP.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-C0D803000000},2\"",
+      "size": 2275389
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-c1d803000000",
+      "filename": "Introduction to SQL Server on Linux and Docker.pptx",
+      "folder": "SQLLinux",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLLinux%2FIntroduction+to+SQL+Server+on+Linux+and+Docker.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-C1D803000000},2\"",
+      "size": 36492073
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-c2e803000000",
+      "filename": "BB5405 - Modernize with Hybrid SQL HPE Discover 2022 - Bob Ward  V3.pptx",
+      "folder": "HPE Discover 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2022%2FBB5405+-+Modernize+with+Hybrid+SQL+HPE+Discover+2022+-+Bob+Ward++V3.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-C2E803000000},2\"",
+      "size": 78648019
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-c3d303000000",
+      "filename": "Experience SQL Server on LInux and Docker.pptx",
+      "folder": "SQLLinux",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLLinux%2FExperience+SQL+Server+on+LInux+and+Docker.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-C3D303000000},10\"",
+      "size": 18446324
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-c3e803000000",
+      "filename": "BB5405 - Modernize with Hybrid SQL HPE Discover 2022 - Bob Ward  V2.pptx",
+      "folder": "HPE Discover 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2022%2FBB5405+-+Modernize+with+Hybrid+SQL+HPE+Discover+2022+-+Bob+Ward++V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-C3E803000000},2\"",
+      "size": 78650207
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-cae803000000",
+      "filename": "BB5405 - Modernize with Hybrid SQL HPE Discover 2022 - Bob Ward  V4.pptx",
+      "folder": "HPE Discover 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2022%2FBB5405+-+Modernize+with+Hybrid+SQL+HPE+Discover+2022+-+Bob+Ward++V4.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-CAE803000000},2\"",
+      "size": 102139804
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-cde303000000",
+      "filename": "Inside SQL Server Waits, Latches, and Spinlock.pptx",
+      "folder": "Inside SQL Server Waits, Latches, and Spinlocks",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+SQL+Server+Waits%2C+Latches%2C+and+Spinlocks%2FInside+SQL+Server+Waits%2C+Latches%2C+and+Spinlock.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-CDE303000000},2\"",
+      "size": 3660632
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-cee303000000",
+      "filename": "Inside SQL Server Waits, Latches, and Spinlock - Long.pptx",
+      "folder": "Inside SQL Server Waits, Latches, and Spinlocks",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FInside+SQL+Server+Waits%2C+Latches%2C+and+Spinlocks%2FInside+SQL+Server+Waits%2C+Latches%2C+and+Spinlock+-+Long.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-CEE303000000},2\"",
+      "size": 4807725
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d1f203000000",
+      "filename": "Thurs_Aug_15_Getting Started with SQL, AI, and Microsoft Fabric.pptx",
+      "folder": "TechCon 365 DC 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FTechCon+365+DC+2024%2FThurs_Aug_15_Getting+Started+with+SQL%2C+AI%2C+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D1F203000000},3\"",
+      "size": 551368556
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d2d603000000",
+      "filename": "SQL Server on Linux for We Speak Linux.pptx",
+      "folder": "SQLLinux",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLLinux%2FSQL+Server+on+Linux+for+We+Speak+Linux.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D2D603000000},2\"",
+      "size": 23695457
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d6e303000000",
+      "filename": "DPS 2021- Inside Serverless SQL pools in Azure Synapse Analytics (1).pptx",
+      "folder": "DPS 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+2021%2FDPS+2021-+Inside+Serverless+SQL+pools+in+Azure+Synapse+Analytics+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D6E303000000},2\"",
+      "size": 21123812
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d7e303000000",
+      "filename": "DPS 2021 - Inside the Memory of SQL.pptx",
+      "folder": "DPS 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+2021%2FDPS+2021+-+Inside+the+Memory+of+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D7E303000000},2\"",
+      "size": 3321793
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d7e803000000",
+      "filename": "Inside SQL Server Memory - The Sequel.pptx",
+      "folder": "SQL PASS 2013",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+PASS+2013%2FInside+SQL+Server+Memory+-+The+Sequel.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D7E803000000},2\"",
+      "size": 1850378
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d8e303000000",
+      "filename": "Inside Azure SQL Managed Instance DPS 2021.pptx",
+      "folder": "DPS 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+2021%2FInside+Azure+SQL+Managed+Instance+DPS+2021.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D8E303000000},2\"",
+      "size": 12664496
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-d9e803000000",
+      "filename": "PASS 2013_Speaker Template - Copy.pptx",
+      "folder": "SQL PASS 2013",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+PASS+2013%2FPASS+2013_Speaker+Template+-+Copy.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-D9E803000000},2\"",
+      "size": 1682550
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-dad703000000",
+      "filename": "The Roadmap for SQL Server 2019 DPS Webinar.pptx",
+      "folder": "DPS Webinar Nov 2018",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDPS+Webinar+Nov+2018%2FThe+Roadmap+for+SQL+Server+2019+DPS+Webinar.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-DAD703000000},2\"",
+      "size": 6169661
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-dbe803000000",
+      "filename": "PASS 2013_Speaker Template.pptx",
+      "folder": "SQL PASS 2013",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+PASS+2013%2FPASS+2013_Speaker+Template.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-DBE803000000},4\"",
+      "size": 1682550
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-dfd303000000",
+      "filename": "Experience SQL Server 2017 The Modern Data Platform Long.pptx",
+      "folder": "SQL2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL2017%2FExperience+SQL+Server+2017+The+Modern+Data+Platform+Long.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-DFD303000000},2\"",
+      "size": 13217056
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-dfe303000000",
+      "filename": "Migrating to Azure SQL Managed Instance.pptx",
+      "folder": "Cloud Summit 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FCloud+Summit+2021%2FMigrating+to+Azure+SQL+Managed+Instance.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-DFE303000000},2\"",
+      "size": 58907039
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e05100000000",
+      "filename": "SQL intersection - Ward - Troubleshooting SQL Memory Part I.pptx",
+      "folder": "SQLBits_2015/Troubleshooting_Memory",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits_2015%2FTroubleshooting_Memory%2FSQL+intersection+-+Ward+-+Troubleshooting+SQL+Memory+Part+I.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E05100000000},2\"",
+      "size": 777638
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e0d303000000",
+      "filename": "Experience SQL Server 2017 The Modern Data Platform Keynote.pptx",
+      "folder": "SQL2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL2017%2FExperience+SQL+Server+2017+The+Modern+Data+Platform+Keynote.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E0D303000000},2\"",
+      "size": 11775705
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e15100000000",
+      "filename": "SQL intersection - Ward - Troubleshooting SQL Memory Part II.pptx",
+      "folder": "SQLBits_2015/Troubleshooting_Memory",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits_2015%2FTroubleshooting_Memory%2FSQL+intersection+-+Ward+-+Troubleshooting+SQL+Memory+Part+II.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E15100000000},2\"",
+      "size": 911343
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e1d303000000",
+      "filename": "Experience SQL Server on LInux and Docker.pptx",
+      "folder": "SQL2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL2017%2FExperience+SQL+Server+on+LInux+and+Docker.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E1D303000000},2\"",
+      "size": 18446324
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e1e303000000",
+      "filename": "SQL Edge to Cloud Future Data Driven.pptx",
+      "folder": "Future Data Driven 2021",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFuture+Data+Driven+2021%2FSQL+Edge+to+Cloud+Future+Data+Driven.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E1E303000000},2\"",
+      "size": 6785885
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e35100000000",
+      "filename": "SQL intersection - Ward - SQL Azure VM .pptx",
+      "folder": "SQLBits_2015/Deploying_Azure_VM_SQL",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits_2015%2FDeploying_Azure_VM_SQL%2FSQL+intersection+-+Ward+-+SQL+Azure+VM+.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E35100000000},3\"",
+      "size": 1161743
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e3d903000000",
+      "filename": "Experience SQL Server 2019 on Linux and Containers .pptx",
+      "folder": "PASS Marathon Webinar 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Marathon+Webinar+2019%2FExperience+SQL+Server+2019+on+Linux+and+Containers+.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E3D903000000},2\"",
+      "size": 9552831
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e3e303000000",
+      "filename": "Introduction to Azure Arc-enable data services.pptx",
+      "folder": "Azure Arc",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAzure+Arc%2FIntroduction+to+Azure+Arc-enable+data+services.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E3E303000000},2\"",
+      "size": 2717186
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e5cf03000000",
+      "filename": "Experience SQL Server 2017 The Fast and the Furious.pptx",
+      "folder": "Ignite 2017",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FIgnite+2017%2FExperience+SQL+Server+2017+The+Fast+and+the+Furious.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E5CF03000000},2\"",
+      "size": 1082101
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e6e803000000",
+      "filename": "Choose Azure SQL Database and Learn What Every Developer Should Know VS Live HQ Aug 2022 - With Demos.pptx",
+      "folder": "VS Live Microsoft HQ 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+Microsoft+HQ+2022%2FChoose+Azure+SQL+Database+and+Learn+What+Every+Developer+Should+Know+VS+Live+HQ+Aug+2022+-+With+Demos.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E6E803000000},2\"",
+      "size": 56347315
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e6f203000000",
+      "filename": "Getting Started with SQL and AI.pptx",
+      "folder": "Redgate Summit NYC 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRedgate+Summit+NYC+2024%2FGetting+Started+with+SQL+and+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E6F203000000},2\"",
+      "size": 622429657
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e8d903000000",
+      "filename": "FINAL Modernizing your Windows Server Workloads.pptx",
+      "folder": "Dell World 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+World+2019%2FFINAL+Modernizing+your+Windows+Server+Workloads.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E8D903000000},2\"",
+      "size": 202554681
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-e9d903000000",
+      "filename": "DTW19 MSFT SQL Sserver 2019_BJW_revised.pptx",
+      "folder": "Dell World 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDell+World+2019%2FDTW19+MSFT+SQL+Sserver+2019_BJW_revised.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-E9D903000000},2\"",
+      "size": 25647575
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-eaf003000000",
+      "filename": "Beyond RDBMS SQL, AI, and Fabric.pptx",
+      "folder": "Beyond RDBMS",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FBeyond+RDBMS%2FBeyond+RDBMS+SQL%2C+AI%2C+and+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-EAF003000000},2\"",
+      "size": 295237620
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-ebf303000000",
+      "filename": "Inside the SQL Server Transaction Log.pptx",
+      "folder": "PASS Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2024%2FInside+the+SQL+Server+Transaction+Log.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-EBF303000000},2\"",
+      "size": 14994212
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-ecf303000000",
+      "filename": "04 - Becoming Azure SQL DBA – New opportunities Copilot.pptx",
+      "folder": "PASS Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2024%2F04+-+Becoming+Azure+SQL+DBA+%E2%80%93+New+opportunities+Copilot.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-ECF303000000},5\"",
+      "size": 237561170
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-ede803000000",
+      "filename": "Latest in SQL innovations.pptx",
+      "folder": "Data Saturday Dallas 2022",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FData+Saturday+Dallas+2022%2FLatest+in+SQL+innovations.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-EDE803000000},2\"",
+      "size": 199802351
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-edf303000000",
+      "filename": "Experience the power of SQL and Microsoft Fabric (3).pptx",
+      "folder": "PASS Summit 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+2024%2FExperience+the+power+of+SQL+and+Microsoft+Fabric+%283%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-EDF303000000},2\"",
+      "size": 694005995
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-f1e803000000",
+      "filename": "The SQL Server 2022 Workshop 1.2.pptx",
+      "folder": "s22workshop",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2Fs22workshop%2FThe+SQL+Server+2022+Workshop+1.2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-F1E803000000},4\"",
+      "size": 13644191
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-f5da03000000",
+      "filename": "RH_INFRA_006174_09_rd1SQLonRHEL8_REV-04226019 (1).pptx",
+      "folder": "Red Hat Summit 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRed+Hat+Summit+2019%2FRH_INFRA_006174_09_rd1SQLonRHEL8_REV-04226019+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-F5DA03000000},2\"",
+      "size": 53035824
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-f6da03000000",
+      "filename": "SQL Server 2019 and Red Hat Enterprise Linux 8 in Action.pptx",
+      "folder": "Red Hat Summit 2019",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRed+Hat+Summit+2019%2FSQL+Server+2019+and+Red+Hat+Enterprise+Linux+8+in+Action.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-F6DA03000000},2\"",
+      "size": 73570404
+    },
+    {
+      "id": "22cbd248-b031-203b-8023-f9f103000000",
+      "filename": "BB7060 Microsoft AI and Fabric with the HPE Unified Edge.pptx",
+      "folder": "HPE Discover June 2024",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+June+2024%2FBB7060+Microsoft+AI+and+Fabric+with+the+HPE+Unified+Edge.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{22CBD248-B031-203B-8023-F9F103000000},2\"",
+      "size": 387887932
+    },
+    {
+      "id": "23ba13de-b566-44ea-8513-58a334c552eb",
+      "filename": "SQL Server 2025 Engine Deep Dive.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FSQL+Server+2025+Engine+Deep+Dive.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{23BA13DE-B566-44EA-8513-58A334C552EB},3\"",
+      "size": 186560660
+    },
+    {
+      "id": "27be4be7-f036-4d79-84ad-b09457304eaa",
+      "filename": "Architecting Data Driven AI Applications with Azure HorizonDB - Final.pptx",
+      "folder": "VS Live San Diego 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+San+Diego+2026%2FArchitecting+Data+Driven+AI+Applications+with+Azure+HorizonDB+-+Final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{27BE4BE7-F036-4D79-84AD-B09457304EAA},1\"",
+      "size": 25057229
+    },
+    {
+      "id": "2933c564-2078-4069-98c8-4846e0fa18ff",
+      "filename": "Inside Tempdb.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+Tempdb.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{2933C564-2078-4069-98C8-4846E0FA18FF},1\"",
+      "size": 1601810
+    },
+    {
+      "id": "2ad5ae07-44fe-46ca-8928-bc42864113c4",
+      "filename": "Leveraging the power of Microsoft Fabric with SQL.pptx",
+      "folder": "SQL Saturday Austin May 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+May+2025%2FLeveraging+the+power+of+Microsoft+Fabric+with+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{2AD5AE07-44FE-46CA-8928-BC42864113C4},4\"",
+      "size": 306306282
+    },
+    {
+      "id": "2b158279-bd93-479e-ae64-51713c310e93",
+      "filename": "SQL Server 2025 the AI-ready enterprise database.pptx",
+      "folder": "Datacon 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+2025%2FSQL+Server+2025+the+AI-ready+enterprise+database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{2B158279-BD93-479E-AE64-51713C310E93},3\"",
+      "size": 412512695
+    },
+    {
+      "id": "2c97d67b-0b6f-489f-8775-bf0d19d276fc",
+      "filename": "What's new in the SQL core engine.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FWhat%27s+new+in+the+SQL+core+engine.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{2C97D67B-0B6F-489F-8775-BF0D19D276FC},2\"",
+      "size": 357523160
+    },
+    {
+      "id": "2dd2893a-13c3-45b0-99df-752ad272bc31",
+      "filename": "Fabric or SQL Why Not Both.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FFabric+or+SQL+Why+Not+Both.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{2DD2893A-13C3-45B0-99DF-752AD272BC31},2\"",
+      "size": 907832303
+    },
+    {
+      "id": "396b1717-52e6-4d04-8d9e-e18a54a435af",
+      "filename": "SQL Server 2025 AI-Ready Wherever You Run It​.pptx",
+      "folder": "SQL Modernization Day 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Modernization+Day+2026%2FSQL+Server+2025+AI-Ready+Wherever+You+Run+It%E2%80%8B.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{396B1717-52E6-4D04-8D9E-E18A54A435AF},2\"",
+      "size": 214357348
+    },
+    {
+      "id": "39c42219-2574-400c-a6bb-60cb04cb73b3",
+      "filename": "The Developers Guide to Azure SQL Hyperscale.pptx",
+      "folder": "Techorama NL 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FTechorama+NL+2026%2FThe+Developers+Guide+to+Azure+SQL+Hyperscale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{39C42219-2574-400C-A6BB-60CB04CB73B3},2\"",
+      "size": 531989608
+    },
+    {
+      "id": "4693664a-ef3e-4836-ae47-c4232a7556c2",
+      "filename": "Azure is the best cloud for SQL.pptx",
+      "folder": "Datacon US 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+US+2026%2FAzure+is+the+best+cloud+for+SQL.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{4693664A-EF3E-4836-AE47-C4232A7556C2},3\"",
+      "size": 487954577
+    },
+    {
+      "id": "491f7c25-8185-4c08-be16-7e947c5099c0",
+      "filename": "A Deep Dive into SQL DB in Fabric.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FA+Deep+Dive+into+SQL+DB+in+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{491F7C25-8185-4C08-BE16-7E947C5099C0},3\"",
+      "size": 295875445
+    },
+    {
+      "id": "498df0eb-aacf-4f0e-bd6e-2363060fc3ce",
+      "filename": "Inside SQL Server In-Memory OLTP.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+In-Memory+OLTP.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{498DF0EB-AACF-4F0E-BD6E-2363060FC3CE},1\"",
+      "size": 3816601
+    },
+    {
+      "id": "4bcf71ab-6e0a-4cd9-8500-0a6d6c6b244a",
+      "filename": "Building Trustworthy AI Applications with SQL Ground to Cloud to Fabric.pptx",
+      "folder": "SQLCon March 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLCon+March+2026%2FBuilding+Trustworthy+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{4BCF71AB-6E0A-4CD9-8500-0A6D6C6B244A},4\"",
+      "size": 203407642
+    },
+    {
+      "id": "4e1ad22d-33ff-4a86-9922-44ff6d12494b",
+      "filename": "Build Secure, Scalable AI Applications with Azure SQL Database Hyperscale.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FBuild+Secure%2C+Scalable+AI+Applications+with+Azure+SQL+Database+Hyperscale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{4E1AD22D-33FF-4A86-9922-44FF6D12494B},2\"",
+      "size": 282621146
+    },
+    {
+      "id": "4edc3db6-72ca-4553-b453-d425d99e6266",
+      "filename": "Inside SQL Server on Kubernetes PASS Summit 2019.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+on+Kubernetes+PASS+Summit+2019.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{4EDC3DB6-72CA-4553-B453-D425D99E6266},1\"",
+      "size": 13788816
+    },
+    {
+      "id": "54003162-4eae-4c5b-b6ee-aae92aea3382",
+      "filename": "Microsoft Databases Architecting Cloud Native and AI Driven Applications - V2.pptx",
+      "folder": "VS Live San Diego 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+San+Diego+2026%2FMicrosoft+Databases+Architecting+Cloud+Native+and+AI+Driven+Applications+-+V2.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{54003162-4EAE-4C5B-B6EE-AAE92AEA3382},2\"",
+      "size": 49743485
+    },
+    {
+      "id": "5ad7b072-fa0f-40c9-b3e0-d44969467982",
+      "filename": "SQL MCP Server Bringing AI Agents to Your SQL Data.pptx",
+      "folder": "VS Live MSFT Campus 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+Campus+2026%2FSQL+MCP+Server+Bringing+AI+Agents+to+Your+SQL+Data.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{5AD7B072-FA0F-40C9-B3E0-D44969467982},3\"",
+      "size": 16515092
+    },
+    {
+      "id": "5cd0882e-75c9-4935-b9a1-9a1367d89ba4",
+      "filename": "SP2609-1_ Hybrid Cloud Isn't a Compromise Virtualization, Data, and AI with Microsoft on the Dell Platform__ (2).pptx",
+      "folder": "DTW 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDTW+2026%2FSP2609-1_+Hybrid+Cloud+Isn%27t+a+Compromise+Virtualization%2C+Data%2C+and+AI+with+Microsoft+on+the+Dell+Platform__+%282%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{5CD0882E-75C9-4935-B9A1-9A1367D89BA4},2\"",
+      "size": 569653273
+    },
+    {
+      "id": "623c3a1d-c3b4-47bb-80c8-e7363677112a",
+      "filename": "Building AI Applications with SQL Ground to Cloud to Fabric.pptx",
+      "folder": "Fabcon March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+March+2025%2FBuilding+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{623C3A1D-C3B4-47BB-80C8-E7363677112A},5\"",
+      "size": 815102234
+    },
+    {
+      "id": "6581ea82-df52-4d8f-8b00-01c0bc2e3a5a",
+      "filename": "What you should know about Always On availability groups.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FWhat+you+should+know+about+Always+On+availability+groups.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{6581EA82-DF52-4D8F-8B00-01C0BC2E3A5A},2\"",
+      "size": 241099998
+    },
+    {
+      "id": "6753b541-d15b-4b4e-b273-c3ba1a743b96",
+      "filename": "Getting started with SQL and AI - PASS Summit West 2026.pptx",
+      "folder": "Getting started with SQL and AI",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGetting+started+with+SQL+and+AI%2FGetting+started+with+SQL+and+AI+-+PASS+Summit+West+2026.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{6753B541-D15B-4B4E-B273-C3BA1A743B96},2\"",
+      "size": 436976683
+    },
+    {
+      "id": "69a22b00-6777-4a82-87d7-162cba91cf2c",
+      "filename": "Building AI Applications with SQL Ground to Cloud to Fabric.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FBuilding+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{69A22B00-6777-4A82-87D7-162CBA91CF2C},5\"",
+      "size": 823278893
+    },
+    {
+      "id": "69b14c8c-fccd-4643-952d-4fc82047c058",
+      "filename": "BRK369 - Ignite26_SP UPLOAD.pptx",
+      "folder": "Microsoft Ignite 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Ignite+2026%2FBRK369+-+Ignite26_SP+UPLOAD.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{69B14C8C-FCCD-4643-952D-4FC82047C058},2\"",
+      "size": 314806291
+    },
+    {
+      "id": "6b4b0f14-723f-407d-99f1-aef1538639a3",
+      "filename": "Accelerate Agentic AI with Microsoft Databases Ground to Cloud to Fabric.pptx",
+      "folder": "Gartner Data March 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FGartner+Data+March+2026%2FAccelerate+Agentic+AI+with+Microsoft+Databases+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{6B4B0F14-723F-407D-99F1-AEF1538639A3},4\"",
+      "size": 693988734
+    },
+    {
+      "id": "70e4253a-8453-4958-bfc8-0825b7bf0601",
+      "filename": "Experience the power of SQL and Microsoft Fabric.pptx",
+      "folder": "Fabcon March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+March+2025%2FExperience+the+power+of+SQL+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{70E4253A-8453-4958-BFC8-0825B7BF0601},4\"",
+      "size": 652892574
+    },
+    {
+      "id": "71fe7ef8-2648-4199-8960-592fbfe1f26d",
+      "filename": "Power AI Applications with SQL Database in Microsoft Fabric.pptx",
+      "folder": "VS Live March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+March+2025%2FPower+AI+Applications+with+SQL+Database+in+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{71FE7EF8-2648-4199-8960-592FBFE1F26D},4\"",
+      "size": 345670700
+    },
+    {
+      "id": "73ee2e15-9776-44d9-9feb-963ff7acd86b",
+      "filename": "AI Agents and Intelligent RAG with SQL and Microsoft Fabric_final.pptx",
+      "folder": "Fabric Europe Community Conference 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabric+Europe+Community+Conference+2025%2FAI+Agents+and+Intelligent+RAG+with+SQL+and+Microsoft+Fabric_final.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{73EE2E15-9776-44D9-9FEB-963FF7ACD86B},2\"",
+      "size": 679004640
+    },
+    {
+      "id": "74ecbb3e-518b-4ec8-8d7c-0603167f9c88",
+      "filename": "Microsoft SQL and AMD in the Era of AI SQLSat 2026 V3 Orlando 2026.pptx",
+      "folder": "Day of Data Orlando 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDay+of+Data+Orlando+2026%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+SQLSat+2026+V3+Orlando+2026.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{74ECBB3E-518B-4EC8-8D7C-0603167F9C88},2\"",
+      "size": 307261292
+    },
+    {
+      "id": "76a255e3-97b6-423f-8096-96fe9ce20530",
+      "filename": "Getting started with SQL database in Fabric.pptx",
+      "folder": "Datacon 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+2025%2FGetting+started+with+SQL+database+in+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{76A255E3-97B6-423F-8096-96FE9CE20530},4\"",
+      "size": 410534607
+    },
+    {
+      "id": "78c96b11-b460-4740-ba01-e6bc98c8bd56",
+      "filename": "Building AI Applications with SQL Ground to Cloud to Fabric Workshop.pptx",
+      "folder": "Datacon 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+2025%2FBuilding+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric+Workshop.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{78C96B11-B460-4740-BA01-E6BC98C8BD56},4\"",
+      "size": 823278893
+    },
+    {
+      "id": "7a7f9dce-9aa7-4957-840c-62e8153a1e33",
+      "filename": "SQL Server and AMD in the Era of AI.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FSQL+Server+and+AMD+in+the+Era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{7A7F9DCE-9AA7-4957-840C-62E8153A1E33},2\"",
+      "size": 43975591
+    },
+    {
+      "id": "7e50323f-297a-46b5-85e8-a1937cba15db",
+      "filename": "SQL and AI for the rest of us.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FSQL+and+AI+for+the+rest+of+us.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{7E50323F-297A-46B5-85E8-A1937CBA15DB},3\"",
+      "size": 475268712
+    },
+    {
+      "id": "842be0e0-4d6a-41ce-a351-ac890abb887a",
+      "filename": "SQL and AI for the rest of us.pptx",
+      "folder": "Datacon US 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+US+2026%2FSQL+and+AI+for+the+rest+of+us.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{842BE0E0-4D6A-41CE-A351-AC890ABB887A},3\"",
+      "size": 386561625
+    },
+    {
+      "id": "8439ea28-34ec-4df3-9a7e-1288200f49e5",
+      "filename": "Fabric or SQL Why Not Both.pptx",
+      "folder": "SQLCon March 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLCon+March+2026%2FFabric+or+SQL+Why+Not+Both.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{8439EA28-34EC-4DF3-9A7E-1288200F49E5},2\"",
+      "size": 723849162
+    },
+    {
+      "id": "84f64945-aace-4efa-aa1e-0cd92dea2725",
+      "filename": "2025_FabCon EU_Core_The roadmap for Microsoft SQL ground to cloud to fabric.pptx",
+      "folder": "Fabric Europe Community Conference 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabric+Europe+Community+Conference+2025%2F2025_FabCon+EU_Core_The+roadmap+for+Microsoft+SQL+ground+to+cloud+to+fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{84F64945-AACE-4EFA-AA1E-0CD92DEA2725},2\"",
+      "size": 357713070
+    },
+    {
+      "id": "85ce8d21-5343-4b83-8374-59d9475969fb",
+      "filename": "Inside SQL Server Machine Learning Services Database Intelligence at Scale..pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Machine+Learning+Services+Database+Intelligence+at+Scale..pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{85CE8D21-5343-4B83-8374-59D9475969FB},2\"",
+      "size": 5128063
+    },
+    {
+      "id": "870cf891-12d7-46ef-8877-0d49d41c2f0e",
+      "filename": "SQL Server 2025 AI-Ready Wherever You Run It​.pptx",
+      "folder": "SQL Server 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2025%2FSQL+Server+2025+AI-Ready+Wherever+You+Run+It%E2%80%8B.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{870CF891-12D7-46EF-8877-0D49D41C2F0E},2\"",
+      "size": 214357348
+    },
+    {
+      "id": "87e1a545-2f1b-4bdd-91a3-36963c428957",
+      "filename": "Pure Booth - Accelerating AI applications with your data using Microsoft SQL, NVIDIA, and Pure Storage.pptx",
+      "folder": "NVIDIA GTC 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FNVIDIA+GTC+2025%2FPure+Booth+-+Accelerating+AI+applications+with+your+data+using+Microsoft+SQL%2C+NVIDIA%2C+and+Pure+Storage.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{87E1A545-2F1B-4BDD-91A3-36963C428957},4\"",
+      "size": 197733447
+    },
+    {
+      "id": "903bc4b0-d56c-4b3c-97b0-add6de725dcd",
+      "filename": "Bob_Ward_Inside_SQL_Server_IO_1162014.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FBob_Ward_Inside_SQL_Server_IO_1162014.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{903BC4B0-D56C-4B3C-97B0-ADD6DE725DCD},1\"",
+      "size": 2634933
+    },
+    {
+      "id": "908f2f7f-d3cf-4ec6-b21c-193703c3298e",
+      "filename": "BRK207 SQL Server 2025 The Database Developer Reimagined.pptx",
+      "folder": "Microsoft Build 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Build+2025%2FBRK207+SQL+Server+2025+The+Database+Developer+Reimagined.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{908F2F7F-D3CF-4EC6-B21C-193703C3298E},4\"",
+      "size": 402769621
+    },
+    {
+      "id": "91e9af74-cf20-4490-82db-5703e0e92652",
+      "filename": "Inside the SQL Server Transaction Log.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FInside+the+SQL+Server+Transaction+Log.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{91E9AF74-CF20-4490-82DB-5703E0E92652},2\"",
+      "size": 15021044
+    },
+    {
+      "id": "922e984c-3163-4146-b663-f61c56b44942",
+      "filename": "PostgreSQL for the AI Era From Open Source to Cloud-Native Scale.pptx",
+      "folder": "All Things Open 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FAll+Things+Open+2026%2FPostgreSQL+for+the+AI+Era+From+Open+Source+to+Cloud-Native+Scale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{922E984C-3163-4146-B663-F61C56B44942},3\"",
+      "size": 27881271
+    },
+    {
+      "id": "93e50ce0-deef-4a7d-ab6b-4d3f769517aa",
+      "filename": "HPE and MS AI solutions from device to datacenter and cloud.pptx",
+      "folder": "HPE Discover 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2026%2FHPE+and+MS+AI+solutions+from+device+to+datacenter+and+cloud.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{93E50CE0-DEEF-4A7D-AB6B-4D3F769517AA},2\"",
+      "size": 723588245
+    },
+    {
+      "id": "961d60a0-5f17-40a6-8133-80ad50cc9fbe",
+      "filename": "SQL Server 2025 the AI-ready enterprise database.pptx",
+      "folder": "VS Live MSFT HQ 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+HQ+2025%2FSQL+Server+2025+the+AI-ready+enterprise+database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{961D60A0-5F17-40A6-8133-80AD50CC9FBE},2\"",
+      "size": 438512593
+    },
+    {
+      "id": "98bff72d-f471-4362-b9c7-dbc3e72a0623",
+      "filename": "2025-Jun-26 - Developing AI applications with SQL AI - Ground to Cloud to Fabric.pptx",
+      "folder": "Datacon 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+2025%2F2025-Jun-26+-+Developing+AI+applications+with+SQL+AI+-+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{98BFF72D-F471-4362-B9C7-DBC3E72A0623},5\"",
+      "size": 355513661
+    },
+    {
+      "id": "9b3f9c37-d125-4c9c-bfed-d3686b2056ba",
+      "filename": "SQL Server 2025 Enterprise AI Ready Database SQL Sat May 2025.pptx",
+      "folder": "SQL Saturday Austin May 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Austin+May+2025%2FSQL+Server+2025+Enterprise+AI+Ready+Database+SQL+Sat+May+2025.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{9B3F9C37-D125-4C9C-BFED-D3686B2056BA},4\"",
+      "size": 288737742
+    },
+    {
+      "id": "9b7a113d-77c7-43e5-82fc-e7020ee56633",
+      "filename": "Inside Azure SQL Managed Instance PASS Summit 2021.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+Azure+SQL+Managed+Instance+PASS+Summit+2021.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{9B7A113D-77C7-43E5-82FC-E7020EE56633},1\"",
+      "size": 14439445
+    },
+    {
+      "id": "9c6004a6-fdc6-4377-a2ad-49ea91d584e9",
+      "filename": "SQL and AI for Developers in Action.pptx",
+      "folder": "VS Live MSFT Campus 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+Campus+2026%2FSQL+and+AI+for+Developers+in+Action.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{9C6004A6-FDC6-4377-A2AD-49EA91D584E9},2\"",
+      "size": 227702968
+    },
+    {
+      "id": "9e65f36f-97fb-4e0f-ae5c-77c6ba711bb5",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "Hyperscale",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHyperscale%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{9E65F36F-97FB-4E0F-AE5C-77C6BA711BB5},2\"",
+      "size": 318332408
+    },
+    {
+      "id": "a2ee365a-dc21-430f-8d0d-0bbc92fca475",
+      "filename": "Debugging SQL Server.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FDebugging+SQL+Server.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A2EE365A-DC21-430F-8D0D-0BBC92FCA475},1\"",
+      "size": 11255427
+    },
+    {
+      "id": "a51d524b-873c-47ba-9e65-dfea37e116aa",
+      "filename": "Inside SQL Server 2025.pptx",
+      "folder": "SQL Server 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2025%2FInside+SQL+Server+2025.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A51D524B-873C-47BA-9E65-DFEA37E116AA},2\"",
+      "size": 1725656176
+    },
+    {
+      "id": "a61e6a26-7b0f-41a8-b6d9-97eb80f5bf60",
+      "filename": "AMD Theater session Bob Ward.pptx",
+      "folder": "HPE Discover 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2026%2FAMD+Theater+session+Bob+Ward.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A61E6A26-7B0F-41A8-B6D9-97EB80F5BF60},6\"",
+      "size": 343394022
+    },
+    {
+      "id": "a62485e5-b8b3-4a6c-8f57-86b3abff4ec1",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "Day of Data Orlando 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDay+of+Data+Orlando+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A62485E5-B8B3-4A6C-8F57-86B3ABFF4EC1},2\"",
+      "size": 349812305
+    },
+    {
+      "id": "a8b5150f-77f7-49fd-a88a-52d0010375fa",
+      "filename": "SQL Server and AMD in the Era of AI_PASS Summit.pptx",
+      "folder": "PASS Data Community Summit 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Data+Community+Summit+2025%2FSQL+Server+and+AMD+in+the+Era+of+AI_PASS+Summit.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A8B5150F-77F7-49FD-A88A-52D0010375FA},2\"",
+      "size": 189277776
+    },
+    {
+      "id": "a908e2da-278f-404d-b6b7-da2451936fb2",
+      "filename": "SQL Versioning Explained .pptx",
+      "folder": "PASS Summit Tour East 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+Tour+East+2026%2FSQL+Versioning+Explained+.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{A908E2DA-278F-404D-B6B7-DA2451936FB2},2\"",
+      "size": 47695434
+    },
+    {
+      "id": "b2131cce-3487-4392-9283-c812825f6393",
+      "filename": "Developing AI Applications with SQL AI Ground to Cloud to Fabric.pptx",
+      "folder": "VS Live March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+March+2025%2FDeveloping+AI+Applications+with+SQL+AI+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B2131CCE-3487-4392-9283-C812825F6393},5\"",
+      "size": 212696446
+    },
+    {
+      "id": "b3abbcf2-00c6-4e8b-a396-fdb9c83e46a9",
+      "filename": "Inside SQL Server Containers.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Containers.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B3ABBCF2-00C6-4E8B-A396-FDB9C83E46A9},1\"",
+      "size": 11889374
+    },
+    {
+      "id": "b3de44f3-54db-428c-8338-60b89ede687b",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "Day of Data Jacksonville 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDay+of+Data+Jacksonville+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B3DE44F3-54DB-428C-8338-60B89EDE687B},3\"",
+      "size": 337220494
+    },
+    {
+      "id": "b41337e5-ad41-427a-a6a6-90ad486cee06",
+      "filename": "Microsoft SQL and AMD in the Era of AI SQLSat Full 2026.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+SQLSat+Full+2026.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B41337E5-AD41-427A-A6A6-90AD486CEE06},2\"",
+      "size": 392389501
+    },
+    {
+      "id": "b4aef697-269b-455d-bed5-ce8414262c2f",
+      "filename": "Microsoft SQL and AMD in the Era of AI SQLSat 2026.pptx",
+      "folder": "Day of Data Jacksonville 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDay+of+Data+Jacksonville+2026%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+SQLSat+2026.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B4AEF697-269B-455D-BED5-CE8414262C2F},3\"",
+      "size": 393257819
+    },
+    {
+      "id": "b4b37995-0c4a-4b59-b1cd-b6cf657dfbfe",
+      "filename": "SQL Server 2025 the AI-ready enterprise database SQLBits 2025.pptx",
+      "folder": "SQLBits 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2025%2FSQL+Server+2025+the+AI-ready+enterprise+database+SQLBits+2025.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B4B37995-0C4A-4B59-B1CD-B6CF657DFBFE},2\"",
+      "size": 359005270
+    },
+    {
+      "id": "b5ba092b-733c-4c4c-9fd2-57e16eafa6ec",
+      "filename": "Azure SQL Hyperscale.pptx",
+      "folder": "SQL Saturday Atlanta 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Atlanta+2026%2FAzure+SQL+Hyperscale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B5BA092B-733C-4C4C-9FD2-57E16EAFA6EC},3\"",
+      "size": 444173020
+    },
+    {
+      "id": "b83b472a-86d0-4a96-8c5e-bac469182fc4",
+      "filename": "Experience the Story of SQL and Microsoft Fabric.pptx",
+      "folder": "Fabric Saturday Dallas 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabric+Saturday+Dallas+2025%2FExperience+the+Story+of+SQL+and+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B83B472A-86D0-4A96-8C5E-BAC469182FC4},2\"",
+      "size": 216572107
+    },
+    {
+      "id": "b8fdc205-5b5b-4cc8-975d-a6d7b7cbba84",
+      "filename": "The Developers Guide to Azure SQL Hyperscale.pptx",
+      "folder": "VS Live MSFT Campus 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FVS+Live+MSFT+Campus+2026%2FThe+Developers+Guide+to+Azure+SQL+Hyperscale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{B8FDC205-5B5B-4CC8-975D-A6D7B7CBBA84},2\"",
+      "size": 21595082
+    },
+    {
+      "id": "bc92526c-b258-4f0e-b9e5-9e53cdf10bb5",
+      "filename": "Inside the SQL Server Transaction Log.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+the+SQL+Server+Transaction+Log.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{BC92526C-B258-4F0E-B9E5-9E53CDF10BB5},2\"",
+      "size": 15021044
+    },
+    {
+      "id": "bdfd8e38-ec96-417d-bb42-8c5a3e49cacc",
+      "filename": "SQL Server 2025 The AI-ready enterprise database.pptx",
+      "folder": "SQL Server 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+2025%2FSQL+Server+2025+The+AI-ready+enterprise+database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{BDFD8E38-EC96-417D-BB42-8C5A3E49CACC},4\"",
+      "size": 1041218003
+    },
+    {
+      "id": "c089a3a4-fc03-4a48-a875-29b4aa63bf22",
+      "filename": "Building Trustworthy AI Applications with SQL Ground to Cloud to Fabric.pptx",
+      "folder": "Redgate Summit NYC 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRedgate+Summit+NYC+2026%2FBuilding+Trustworthy+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{C089A3A4-FC03-4A48-A875-29B4AA63BF22},3\"",
+      "size": 203407645
+    },
+    {
+      "id": "c608349f-4634-4b07-a5ad-222532b69e7b",
+      "filename": "BRK213 Enable Agentic AI Apps with a Unified Data Estate in Microsoft Fabric.pptx",
+      "folder": "Microsoft Build 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Build+2025%2FBRK213+Enable+Agentic+AI+Apps+with+a+Unified+Data+Estate+in+Microsoft+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{C608349F-4634-4B07-A5AD-222532B69E7B},4\"",
+      "size": 421281418
+    },
+    {
+      "id": "c988e3d4-f081-4706-9123-663e5dd64d8e",
+      "filename": "Ignite BRK450 SQL Local.pptx",
+      "folder": "Microsoft Ignite 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FMicrosoft+Ignite+2026%2FIgnite+BRK450+SQL+Local.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{C988E3D4-F081-4706-9123-663E5DD64D8E},2\"",
+      "size": 714409620
+    },
+    {
+      "id": "c9e323e1-abba-424a-808d-fd68ebdbc954",
+      "filename": "Inside Wait Types, Latches, and Spinlocks.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+Wait+Types%2C+Latches%2C+and+Spinlocks.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{C9E323E1-ABBA-424A-808D-FD68EBDBC954},1\"",
+      "size": 1612457
+    },
+    {
+      "id": "cf2427ef-dbf1-4863-8cca-b2198d9cd1c2",
+      "filename": "Microsoft SQL and AMD in the Era of AI SQLSat 2026.pptx",
+      "folder": "SQL AMD Presentations",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+AMD+Presentations%2FMicrosoft+SQL+and+AMD+in+the+Era+of+AI+SQLSat+2026.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{CF2427EF-DBF1-4863-8CCA-B2198D9CD1C2},2\"",
+      "size": 369361358
+    },
+    {
+      "id": "d0e2efe5-876d-4bc0-abbd-64d218e1be1a",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "SQLCon Europe 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLCon+Europe+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{D0E2EFE5-876D-4BC0-ABBD-64D218E1BE1A},2\"",
+      "size": 371097044
+    },
+    {
+      "id": "d8772bf7-beed-49b3-9f32-7f7ca4258be7",
+      "filename": "Build Secure and Scalable Gen AI Applications with Azure Databases and NVIDIA AI in Action.pptx",
+      "folder": "NVIDIA GTC 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FNVIDIA+GTC+2025%2FBuild+Secure+and+Scalable+Gen+AI+Applications+with+Azure+Databases+and+NVIDIA+AI+in+Action.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{D8772BF7-BEED-49B3-9F32-7F7CA4258BE7},4\"",
+      "size": 188372429
+    },
+    {
+      "id": "d946d2be-61b0-4acb-ac42-d766f49e04fd",
+      "filename": "DBA-502-C Debugging the Memory of SQL Server 2008.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FDBA-502-C+Debugging+the+Memory+of+SQL+Server+2008.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{D946D2BE-61B0-4ACB-AC42-D766F49E04FD},1\"",
+      "size": 2048384
+    },
+    {
+      "id": "dbe94748-8e8c-4f88-a415-a329142c7455",
+      "filename": "Using Azure and Foundry Local for Agent AI apps with your data.pptx",
+      "folder": "HPE Discover 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FHPE+Discover+2026%2FUsing+Azure+and+Foundry+Local+for+Agent+AI+apps+with+your+data.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{DBE94748-8E8C-4F88-A415-A329142C7455},4\"",
+      "size": 334362517
+    },
+    {
+      "id": "deb6c258-30f9-406b-83e7-4bfed7ec26af",
+      "filename": "SQL database in Fabric Roadmap - Fabcon March 2025.pptx",
+      "folder": "Fabcon March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+March+2025%2FSQL+database+in+Fabric+Roadmap+-+Fabcon+March+2025.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{DEB6C258-30F9-406B-83E7-4BFED7EC26AF},5\"",
+      "size": 135401755
+    },
+    {
+      "id": "debfa9fc-dc88-4c5a-bad7-2b07408ffaf5",
+      "filename": "Inside SQL Server 2025 SQLBits.pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FInside+SQL+Server+2025+SQLBits.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{DEBFA9FC-DC88-4C5A-BAD7-2B07408FFAF5},5\"",
+      "size": 1717654275
+    },
+    {
+      "id": "e11a06f9-0436-48db-96d1-bde5d5fcf51e",
+      "filename": "SQL Versioning Explained .pptx",
+      "folder": "SQLBits 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQLBits+2026%2FSQL+Versioning+Explained+.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{E11A06F9-0436-48DB-96D1-BDE5D5FCF51E},2\"",
+      "size": 47695434
+    },
+    {
+      "id": "e4d9ae64-c364-4a6f-b9c8-95410c6a2401",
+      "filename": "Database Agents The Next Evolution of Managing SQL at Scale.pptx",
+      "folder": "Datacon US 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+US+2026%2FDatabase+Agents+The+Next+Evolution+of+Managing+SQL+at+Scale.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{E4D9AE64-C364-4A6F-B9C8-95410C6A2401},5\"",
+      "size": 250102814
+    },
+    {
+      "id": "e6a280e6-6ad8-47ed-8c02-062686465190",
+      "filename": "The importance of data in the era of AI - Latest.pptx",
+      "folder": "Baylor Lecture Feb 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FBaylor+Lecture+Feb+2025%2FThe+importance+of+data+in+the+era+of+AI+-+Latest.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{E6A280E6-6AD8-47ED-8C02-062686465190},4\"",
+      "size": 115785938
+    },
+    {
+      "id": "eab9fe8c-7775-4180-b0b2-29e025a67e81",
+      "filename": "Building Trustworthy AI Applications with SQL Ground to Cloud to Fabric.pptx",
+      "folder": "Redgate Summit Chicago March 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FRedgate+Summit+Chicago+March+2026%2FBuilding+Trustworthy+AI+Applications+with+SQL+Ground+to+Cloud+to+Fabric.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{EAB9FE8C-7775-4180-B0B2-29E025A67E81},4\"",
+      "size": 567893729
+    },
+    {
+      "id": "edfc98f3-27c2-4104-a967-4457d2617055",
+      "filename": "Inside SQLOS.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQLOS.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{EDFC98F3-27C2-4104-A967-4457D2617055},1\"",
+      "size": 4048107
+    },
+    {
+      "id": "f0546b9e-7945-47a5-bc27-3fe81acd8635",
+      "filename": "Inside SQL Server 2017 on Linux.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+2017+on+Linux.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{F0546B9E-7945-47A5-BC27-3FE81ACD8635},2\"",
+      "size": 62694683
+    },
+    {
+      "id": "f540833e-f19a-4474-979e-13c75a43d57f",
+      "filename": "Building Secure and Scalable GenAI Applications with Databases and NVIDIA AI.pptx",
+      "folder": "NVIDIA GTC 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FNVIDIA+GTC+2025%2FBuilding+Secure+and+Scalable+GenAI+Applications+with+Databases+and+NVIDIA+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{F540833E-F19A-4474-979E-13C75A43D57F},5\"",
+      "size": 187722850
+    },
+    {
+      "id": "f6550eca-b5c2-485b-9f4d-74e55256504b",
+      "filename": "SQL Server 2025 The AI-ready Enterprise database.pptx",
+      "folder": "SQL Saturday Houston Nov 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Saturday+Houston+Nov+2025%2FSQL+Server+2025+The+AI-ready+Enterprise+database.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{F6550ECA-B5C2-485B-9F4D-74E55256504B},4\"",
+      "size": 140016360
+    },
+    {
+      "id": "f6f58d92-348d-4e86-94a3-5070427c93e2",
+      "filename": "Inside SQL Server Columnstore Indexes.pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+SQL+Server+Columnstore+Indexes.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{F6F58D92-348D-4E86-94A3-5070427C93E2},2\"",
+      "size": 5348726
+    },
+    {
+      "id": "f97aee4c-fa71-46cd-a114-576cd7536d6e",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the Era of AI.pptx",
+      "folder": "PASS Summit Tour East 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FPASS+Summit+Tour+East+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+Era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{F97AEE4C-FA71-46CD-A114-576CD7536D6E},3\"",
+      "size": 351890419
+    },
+    {
+      "id": "fa91f14b-3539-46e3-8fc9-133f8d0f0179",
+      "filename": "Azure SQL Hyperscale The Cloud Database for the era of AI.pptx",
+      "folder": "Datacon US 2026",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FDatacon+US+2026%2FAzure+SQL+Hyperscale+The+Cloud+Database+for+the+era+of+AI.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{FA91F14B-3539-46E3-8FC9-133F8D0F0179},3\"",
+      "size": 337380526
+    },
+    {
+      "id": "fa9ade17-83fd-485f-a926-40c0eb62c278",
+      "filename": "Inside Hyperscale PASS Summit 2020 (1).pptx",
+      "folder": "SQL Server Internals",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FSQL+Server+Internals%2FInside+Hyperscale+PASS+Summit+2020+%281%29.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{FA9ADE17-83FD-485F-A926-40C0EB62C278},1\"",
+      "size": 6674908
+    },
+    {
+      "id": "fee6f863-b4b3-47cd-a1ce-ca0bf6c04d6c",
+      "filename": "Fabric Mirroring for SQL Server - Bob Idris.pptx",
+      "folder": "Fabcon March 2025",
+      "sourceUrl": "https://onedrive.live.com/?id=%2Fpersonal%2F233bb03122cbd248%2FDocuments%2Fbobwardms%2FPresentations%2FFabcon+March+2025%2FFabric+Mirroring+for+SQL+Server+-+Bob+Idris.pptx&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBa2pTeXlJeHNEc2pnYUFYR0RoUC1fV2RsdDBOc1E",
+      "revision": "\"{FEE6F863-B4B3-47CD-A1CE-CA0BF6C04D6C},5\"",
+      "size": 186676528
+    }
+  ]
+}

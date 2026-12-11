@@ -5,6 +5,8 @@ on:
     branches: [bw]
     paths:
       - site/**
+      - presentations/**
+      - scripts/presentations/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -33,6 +35,18 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13'
+
+      - name: Build reviewed presentation portal
+        run: |
+          python -c "import subprocess; files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0'); decks=[f for f in files if f.lower().endswith('.pptx')]; assert not decks, 'Keep originals in OneDrive: '+', '.join(decks)"
+          python -m pip install -r presentations/requirements.txt
+          python -m unittest discover -s scripts/presentations -p "test_*.py"
+          python scripts/presentations/build.py
+          python -m mkdocs build --quiet --strict -f presentations/mkdocs.yml
 
       - name: Upload site folder
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
