@@ -37,6 +37,7 @@
       </div>
       <div class="results-bar"><span id="results" role="status" aria-live="polite"></span><button class="reset" id="reset" type="button">Reset filters</button></div>
       <div class="catalog" id="cards"></div>
+      <aside class="example-notes" id="example-notes" aria-label="Compatibility notes" hidden></aside>
       <div class="empty" id="empty" hidden><h3>No matching examples.</h3><p>Try a broader search or reset your filters to explore the full collection.</p></div>
       <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/bw/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
     </section>
@@ -122,6 +123,14 @@
           (topic === "all" || example.category === topic || (example.related || []).includes(topic));
       });
       cards.replaceChildren(...matches.map(createExampleRow));
+      const notes = matches.filter(example => example.status).map(example => {
+        const note = document.createElement("p");
+        note.textContent = example.title + ": " + example.status;
+        return note;
+      });
+      const notesPanel = document.getElementById("example-notes");
+      notesPanel.replaceChildren(...notes);
+      notesPanel.hidden = notes.length === 0;
       document.getElementById("results").textContent = terms.length === 0 && area.value === "all" && platform.value === "all" && topic === "all"
         ? "All examples"
         : `${matches.length} matching ${matches.length === 1 ? "collection" : "collections"}`;
@@ -130,25 +139,10 @@
     function createExampleRow(example) {
         const article = document.createElement("a");
         article.className = "example";
-        const title = document.createElement("span");
-        title.className = "example-title";
-        title.textContent = example.title;
-        const tag = document.createElement("span");
-        tag.className = "tag";
-        tag.textContent = example.category;
-        const label = document.createElement("span");
-        label.className = "example-platform";
-        label.textContent = example.platform;
+        article.textContent = example.title;
         const repositoryPath = example.repositoryPath || "examples/" + example.path;
         const route = repositoryPath.endsWith("/") ? "tree" : "blob";
         article.href = "https://github.com/rgward/bobsql/" + route + "/bw/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
-        article.append(title, tag, label);
-        if (example.status) {
-          const status = document.createElement("span");
-          status.className = "example-status";
-          status.textContent = example.status;
-          article.append(status);
-        }
         return article;
     }
     search.addEventListener("input", render);
