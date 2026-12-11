@@ -18,8 +18,9 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   Shared `site.css` and `theme.js` preserve the Cowboys styling and theme across
   pages. No build or dependencies are required.
 - Fix SQL with Bob now has two compact buttons: **Labs** and **Skills**.
-  They open `troubleshoot/readme.md#user-content-labs` and
-  `#user-content-skills`, where all categories
+  They open separate `troubleshoot/labs.md` and `troubleshoot/skills.md`
+  catalogs, without fragments because GitHub section jumps were unreliable.
+  Each starts with its main heading and lists all categories
   and direct lab/skill links are listed. Supported examples appear beside
   each button (below on mobile), not as full catalogs on the website.
   Do not reintroduce the confusing intermediate scenario/short-guide layer.

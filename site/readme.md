@@ -18,15 +18,16 @@ pages; light mode is the default and internal navigation carries the chosen
 theme. Dark mode remains available through the toggle or `scoutTheme=dark`.
 No build is required.
 
-Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens the matching
-section of the [repository troubleshooting catalog](../troubleshoot/readme.md),
-where all current categories and direct lab/skill links are listed. Short,
+Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens a separate
+repository catalog, [Labs](../troubleshoot/labs.md) or
+[Skills](../troubleshoot/skills.md), starting with its main heading.
+All current categories and direct lab/skill links are listed there. Short,
 always-visible examples sit beside each button, stacking below it on mobile.
 The website does not repeat the full catalog or add a scenario accordion.
 Skill names, an invocation prompt, platform limits, and detailed safety guidance
 live in the repository catalog.
-External section links use GitHub's rendered `user-content-labs` and
-`user-content-skills` IDs so navigation scrolls directly to the headings.
+These links deliberately have no fragment: GitHub's asynchronous rendering made
+section jumps within a combined README unreliable.
 
 Live site: <https://rgward.github.io/bobsql/>
 
