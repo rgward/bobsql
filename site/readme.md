@@ -7,6 +7,8 @@ always-visible examples sit beside each button, stacking below it on mobile.
 The website does not repeat the full catalog or add a scenario accordion.
 Skill names, an invocation prompt, platform limits, and detailed safety guidance
 live in the repository catalog.
+External section links use GitHub's rendered `user-content-labs` and
+`user-content-skills` IDs so navigation scrolls directly to the headings.
 
 Live site: <https://rgward.github.io/bobsql/>
 

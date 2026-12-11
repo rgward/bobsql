@@ -10,7 +10,8 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
 - Keep the Cowboys-themed homepage, existing examples, original demo paths,
   search/filter behavior, and bevelled clickable controls.
 - Fix SQL with Bob now has two compact buttons: **Labs** and **Skills**.
-  They open `troubleshoot/readme.md#labs` and `#skills`, where all categories
+  They open `troubleshoot/readme.md#user-content-labs` and
+  `#user-content-skills`, where all categories
   and direct lab/skill links are listed. Supported examples appear beside
   each button (below on mobile), not as full catalogs on the website.
   Do not reintroduce the confusing intermediate scenario/short-guide layer.
