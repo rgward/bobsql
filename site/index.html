@@ -188,14 +188,13 @@
     .symptom { color: var(--cp-text); background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 10px; padding: 18px; text-align: left; font-weight: 650; }
     .symptom:hover { border-color: var(--cp-accent); background: var(--cp-accent-soft); }
     .symptom small { display: block; color: var(--cp-text-muted); font-size: 12px; font-weight: 400; margin-top: 4px; }
-    .troubleshooting-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+    .troubleshooting-paths { display: grid; gap: 16px; margin: 24px 0; }
     .troubleshooting-paths .symptom { display: block; font-size: 18px; }
     .troubleshooting-paths small { font-size: 14px; }
-    .troubleshooting-path { scroll-margin-top: 90px; margin-top: 32px; }
-    .troubleshooting-path ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; padding: 0; list-style: none; }
-    .troubleshooting-path li a { display: block; height: 100%; }
-    .troubleshooting-path li small { display: block; color: var(--cp-text-muted); margin-top: 4px; }
-    @media (max-width: 650px) { .troubleshooting-paths, .troubleshooting-path ul { grid-template-columns: 1fr; } }
+    .troubleshooting-path { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr); align-items: center; gap: 24px; }
+    .path-examples { margin: 0; color: var(--cp-text-muted); font-size: 14px; }
+    .path-examples strong { color: var(--cp-text); }
+    @media (max-width: 650px) { .troubleshooting-path { grid-template-columns: 1fr; gap: 8px; } }
     .spotlight { display: grid; grid-template-columns: 1fr 2fr auto; gap: 24px; align-items: center; padding: 24px; margin-top: 32px; background: var(--cp-surface); border-left: 4px solid var(--cp-accent); }
     .spotlight h3 { margin: 0 0 8px; }
     .spotlight p { font-size: 14px; color: var(--cp-text-muted); margin: 0; }
@@ -329,62 +328,17 @@
       <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/bw/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
     </section>
     <section id="troubleshooting" aria-labelledby="troubleshooting-title">
-      <div class="section-heading"><div><div class="eyebrow">Fix SQL with Bob / start here</div><h2 id="troubleshooting-title">Learn it. Or troubleshoot it.</h2><p>Choose what you want to do.</p></div></div>
+      <div class="section-heading"><div><div class="eyebrow">Learn it. Or troubleshoot it.</div><h2 id="troubleshooting-title">Fix SQL with Bob</h2><p>Choose labs or skills to see all categories in the repository.</p></div></div>
       <nav class="troubleshooting-paths" aria-label="Choose a troubleshooting path">
-        <a class="symptom" href="#learning-labs">1. Learn with a lab<small>Reproduce a problem, understand it, fix it, and verify the result.</small></a>
-        <a class="symptom" href="#problem-skills">2. Solve an existing problem with a skill<small>Use Copilot to investigate your symptoms and find an evidence-based next step.</small></a>
+        <div class="troubleshooting-path" id="learning-labs">
+          <a class="symptom" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/readme.md#labs" aria-describedby="lab-examples">Labs &nearr;<small>Reproduce a problem, learn the fix, and verify it.</small></a>
+          <p class="path-examples" id="lab-examples"><strong>Try a lab:</strong> Missing indexes, blocking, deadlocks, memory grants, tempdb space use, log reuse during backup overlap, and SQL Server debugging.<br>Disposable environments only; check prerequisites and costs.</p>
+        </div>
+        <div class="troubleshooting-path" id="problem-skills">
+          <a class="symptom" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/readme.md#skills" aria-describedby="skill-examples">Skills &nearr;<small>Use Copilot to investigate an existing problem.</small></a>
+          <p class="path-examples" id="skill-examples"><strong>Investigate symptoms:</strong> High CPU, blocked queries, deadlocks, slow reads, memory pressure, tempdb growth, or a transaction log that will not truncate.<br>Open this repo in VS Code with Copilot; confirm platform support and approve evidence collection first.</p>
+        </div>
       </nav>
-      <section class="troubleshooting-path" id="learning-labs" aria-labelledby="learning-labs-title">
-        <h3 id="learning-labs-title">1. Learn with a lab</h3>
-        <p>Pick a lab below to open its walkthrough directly: setup, reproduction, diagnosis, fix, verification, and cleanup. No incident required.</p>
-        <p><strong>Disposable targets only.</strong> Labs deliberately create problems and can reset objects or change settings. Review prerequisites and approve operations; Azure compute and storage cost money.</p>
-        <h4>Azure SQL Database performance labs</h4>
-        <p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/reproduce.md">Check lab prerequisites</a> Larger memory and IO labs use roughly 9&ndash;20 GB. For Copilot-guided learning, ask it to use <code>fix-sql-labs</code>.</p>
-        <ul>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-missing-index/readme.md">Lab: high CPU from a missing index</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-antipattern/readme.md">Lab: high CPU from a query antipattern</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-lackofresources/readme.md">Lab: CPU demand exceeds compute capacity</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-blocking/readme.md">Lab: find the lead blocker</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-deadlocks/readme.md">Lab: fix a deadlock's access order</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-memorygrant/readme.md">Lab: memory grants, sorts, and concurrency</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highio-reads/readme.md">Lab: physical reads and IO capacity</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/memory-pressure/readme.md">Lab: buffer pool churn</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/high-bpool/readme.md">Lab: a healthy full cache needs no fix</a></li>
-        </ul>
-        <h4>SQL Server labs &amp; workshops</h4>
-        <ul>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/tempdb/growth-and-slow-workloads/demo/readme.md">Lab: tempdb space consumption and reuse<small>SQL Server 2025; uses SQLSimTools; does not force file growth or slow queries</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/backup-recovery/log-growth-during-backups/demo/readme.md">Lab: log reuse during backup overlap<small>SQL Server 2019+ standalone; tests one possible log-retention cause, not all truncation problems</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks_workshop/readme.md">Workshop: waits, blocking, and threadpool exhaustion</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks/readme.md">Explore waits, latches, and spinlocks</a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/debugging_sql/readme.md">Debugging labs: hangs and access violations</a></li>
-        </ul>
-      </section>
-      <section class="troubleshooting-path" id="problem-skills" aria-labelledby="problem-skills-title">
-        <h3 id="problem-skills-title">2. Solve an existing problem with a skill</h3>
-        <p>Open this repository in VS Code with Copilot. Choose the matching skill below, then ask Copilot to use its name and describe your symptoms. Links open the skill instructions; they do not launch Copilot or run SQL.</p>
-        <p><strong>Example prompt:</strong> <code>Use perf-blocking to help investigate blocked queries. Confirm my platform and target, then ask for approval before collecting evidence. Do not change anything without my approval.</code></p>
-        <p>Skills help collect evidence, narrow the cause, and propose a next step. Do not run learning workloads against an affected system. Keep credentials and incident evidence private.</p>
-        <h4>Performance &mdash; SQL Server / Azure SQL</h4>
-        <p>For high CPU, choose the skill matching the evidence so far; a missing index is not the only possible cause.</p>
-        <ul>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-missing-index/SKILL.md">High CPU: excessive scans or a missing index<small>Skill: perf-cpu-missing-index</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-antipattern/SKILL.md">High CPU: conversions or query antipatterns<small>Skill: perf-cpu-antipattern</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-capacity/SKILL.md">High CPU: concurrency or compute capacity<small>Skill: perf-cpu-capacity</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-blocking/SKILL.md">Queries are blocked<small>Skill: perf-blocking</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-deadlocks/SKILL.md">Transactions deadlock<small>Skill: perf-deadlocks</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-memory-grants/SKILL.md">Queries wait for memory or spill<small>Skill: perf-memory-grants</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-read-io/SKILL.md">Physical reads are slow<small>Skill: perf-read-io</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-buffer-churn/SKILL.md">Buffer pool churn and repeated rereads<small>Skill: perf-buffer-churn</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-healthy-cache/SKILL.md">Memory is full &mdash; is it healthy caching?<small>Skill: perf-healthy-cache</small></a></li>
-        </ul>
-        <h4 id="backup-recovery">tempdb &amp; transaction log</h4>
-        <ul>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/tempdb-growth/SKILL.md">tempdb keeps growing<small>Skill: tempdb-growth &middot; SQL Server 2019+ / Managed Instance</small></a></li>
-          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/log-truncation/SKILL.md">Transaction log is growing, full, or will not truncate<small>Skill: log-truncation &middot; SQL Server 2019+ user databases; standalone / AG primary only</small></a></li>
-        </ul>
-        <p>The log skill covers reuse waits with or without backups running, including backup overlap. Its collectors do not support AG secondaries, Managed Instance, Azure SQL Database, Synapse, Fabric, or system databases. The tempdb kit does not support Azure SQL Database, Synapse, or Fabric. Check each skill's platform and permission requirements first.</p>
-      </section>
     </section>
     <aside class="spotlight" id="talk-spotlight" aria-labelledby="talk-title">
       <div class="eyebrow">From a presentation<br>SQLBits 2026</div>

@@ -9,10 +9,11 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   [.github/workflows/pages.yml](.github/workflows/pages.yml).
 - Keep the Cowboys-themed homepage, existing examples, original demo paths,
   search/filter behavior, and bevelled clickable controls.
-- Fix SQL with Bob now has two paths: **Learn with a lab** and **Solve an
-  existing problem with a skill**. Labs open their walkthrough directly;
-  incident links open the corresponding Copilot skill. Do not reintroduce
-  the confusing intermediate scenario/short-guide layer.
+- Fix SQL with Bob now has two compact buttons: **Labs** and **Skills**.
+  They open `troubleshoot/readme.md#labs` and `#skills`, where all categories
+  and direct lab/skill links are listed. Supported examples appear beside
+  each button (below on mobile), not as full catalogs on the website.
+  Do not reintroduce the confusing intermediate scenario/short-guide layer.
 - The user still wants further troubleshooting refinement. The two-path
   organization is implemented, not a declaration that all UX work is finished.
 - Backup/recovery includes general log-truncation diagnostics and the
@@ -22,7 +23,7 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   instances / AG primaries. Preserve documented product guards and approvals.
 - No live SQL validation has been claimed. Do not run destructive teaching
   workloads against an incident system.
-- The two-path site passed 79 headless Chrome assertions at desktop/mobile
+- The previous two-path site passed 79 headless Chrome assertions at desktop/mobile
   widths, local destination checks, JavaScript syntax, CSS parsing, and
   whitespace checks during this chat.
 
