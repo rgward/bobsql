@@ -28,7 +28,11 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   widths, local destination checks, JavaScript syntax, CSS parsing, and
   whitespace checks during this chat.
 
-## Next effort: searchable presentation library
+## Deferred effort: searchable presentation library
+
+Finish the website and troubleshooting refinements before starting presentation
+work. The standalone versioning spotlight has been removed from below Fix SQL
+with Bob; SQL Versioning remains in the searchable example catalog.
 
 **Planning only. No portal or index has been implemented. Review the plan
 before modifying files for this effort.**
