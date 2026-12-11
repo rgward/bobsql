@@ -185,16 +185,23 @@
     .strip strong { font-size: 14px; }
     #troubleshooting { margin-top: 32px; border-top: 4px solid var(--cp-accent); padding-top: 24px; }
     #troubleshooting-title { font-size: 30px; }
-    .symptoms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
     .symptom { color: var(--cp-text); background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 10px; padding: 18px; text-align: left; font-weight: 650; }
     .symptom:hover { border-color: var(--cp-accent); background: var(--cp-accent-soft); }
     .symptom small { display: block; color: var(--cp-text-muted); font-size: 12px; font-weight: 400; margin-top: 4px; }
+    .troubleshooting-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+    .troubleshooting-paths .symptom { display: block; font-size: 18px; }
+    .troubleshooting-paths small { font-size: 14px; }
+    .troubleshooting-path { scroll-margin-top: 90px; margin-top: 32px; }
+    .troubleshooting-path ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; padding: 0; list-style: none; }
+    .troubleshooting-path li a { display: block; height: 100%; }
+    .troubleshooting-path li small { display: block; color: var(--cp-text-muted); margin-top: 4px; }
+    @media (max-width: 650px) { .troubleshooting-paths, .troubleshooting-path ul { grid-template-columns: 1fr; } }
     .spotlight { display: grid; grid-template-columns: 1fr 2fr auto; gap: 24px; align-items: center; padding: 24px; margin-top: 32px; background: var(--cp-surface); border-left: 4px solid var(--cp-accent); }
     .spotlight h3 { margin: 0 0 8px; }
     .spotlight p { font-size: 14px; color: var(--cp-text-muted); margin: 0; }
     .spotlight .eyebrow { line-height: 1.8; }
     @media (max-width: 900px) { .hero { grid-template-columns: 1fr; gap: 20px; } .hero-note { display: none; } .featured { grid-template-columns: repeat(3, minmax(0, 1fr)); } .spotlight { grid-template-columns: 1fr; gap: 12px; } }
-    @media (max-width: 650px) { .hero { padding-top: 24px; } .featured { grid-template-columns: 1fr 1fr; } .nav-tile { padding: 16px 12px; font-size: 13px; } .symptoms { grid-template-columns: 1fr 1fr; } .symptom { padding: 14px; } #troubleshooting-title { font-size: 26px; } }
+    @media (max-width: 650px) { .hero { padding-top: 24px; } .featured { grid-template-columns: 1fr 1fr; } .nav-tile { padding: 16px 12px; font-size: 13px; } .symptom { padding: 14px; } #troubleshooting-title { font-size: 26px; } }
     html[data-theme="dark"] header { background: var(--cp-cowboys-blue); border-bottom: 3px solid var(--cp-cowboys-silver); }
     html[data-theme="dark"] header a:hover { color: var(--cp-cowboys-white); text-decoration: underline; }
     html[data-theme="dark"] .brand-icon { background: var(--cp-cowboys-white); color: var(--cp-cowboys-blue); }
@@ -214,6 +221,43 @@
     html[data-theme="dark"] .spotlight p,
     html[data-theme="dark"] .spotlight .eyebrow,
     html[data-theme="dark"] .spotlight a { color: var(--cp-cowboys-white); }
+    :root {
+      --cp-bevel-light: rgba(255, 255, 255, 0.65);
+      --cp-bevel-dark: rgba(4, 30, 66, 0.35);
+      --cp-bevel-shadow: rgba(4, 30, 66, 0.22);
+    }
+    html[data-theme="dark"] {
+      --cp-bevel-light: rgba(255, 255, 255, 0.38);
+      --cp-bevel-dark: rgba(0, 0, 0, 0.55);
+      --cp-bevel-shadow: rgba(0, 0, 0, 0.4);
+    }
+    :where(a:not(.nav-tile):not(.vote-button):not(.skip):not(.brand)) {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid var(--cp-border-strong);
+      border-radius: 8px;
+      background-color: var(--cp-surface);
+      white-space: normal;
+      text-decoration: none;
+    }
+    .nav-links { gap: 12px; }
+    .example-content a, .text-link { max-width: 100%; overflow-wrap: anywhere; }
+    :is(a, button, select, .example summary) {
+      box-shadow: inset 0 2px 1px var(--cp-bevel-light),
+                  inset 0 -3px 1px var(--cp-bevel-dark),
+                  0 3px 4px var(--cp-bevel-shadow);
+    }
+    :is(a, button, select, .example summary):hover {
+      box-shadow: inset 0 3px 2px var(--cp-bevel-light),
+                  inset 0 -3px 1px var(--cp-bevel-dark),
+                  0 4px 6px var(--cp-bevel-shadow);
+    }
+    :is(a, button, select, .example summary):active,
+    .filter[aria-pressed="true"], .example[open] > summary {
+      box-shadow: inset 0 2px 3px var(--cp-bevel-dark),
+                  inset 0 -1px 1px var(--cp-bevel-light);
+    }
+    .example summary { border-radius: 8px; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
@@ -285,62 +329,62 @@
       <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/bw/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
     </section>
     <section id="troubleshooting" aria-labelledby="troubleshooting-title">
-      <div class="section-heading"><div><div class="eyebrow">Fix SQL with Bob / start here</div><h2 id="troubleshooting-title">What's happening with your SQL Server?</h2><p>Choose the symptom. Examine the evidence. Establish the cause before changing anything.</p></div></div>
-      <div class="symptoms">
-        <button class="symptom" type="button" data-symptom="High CPU from a missing index">CPU is high <small>Queries, indexes, or compute?</small></button>
-        <button class="symptom" type="button" data-symptom="Low CPU, but queries are blocked">Queries are blocked <small>Find the head of the chain</small></button>
-        <button class="symptom" type="button" data-symptom="Repeated deadlocks">Transactions deadlock <small>Understand the dependency cycle</small></button>
-        <button class="symptom" type="button" data-symptom="Queries wait for memory grants">Queries wait for memory <small>Grants, sorts, and spills</small></button>
-        <button class="symptom" type="button" data-symptom="Slow physical reads">Reads are slow <small>IO latency and workload demand</small></button>
-        <button class="symptom" type="button" data-symptom="tempdb keeps growing">tempdb keeps growing <small>Allocation and version retention</small></button>
-      </div>
-      <p class="intro">Investigating a real incident? Use the evidence-first guides and diagnostic skills below. Want to learn by reproducing a problem? Use the standalone Azure SQL Database labs, with suggested solutions and a guided Copilot skill. No database agent or monitoring preview is required.</p>
-      <details class="example">
-        <summary><span class="example-title">Reproduce, diagnose, and fix SQL in a lab</span><span class="tag">9 standalone labs + skill</span><span class="example-platform">Azure SQL Database</span></summary>
-        <div class="example-content">
-          <p>Each lab walks through setup, reproduction, diagnosis, a suggested solution, verification, and cleanup. The healthy-cache control explains when no fix is needed. Run manually or ask Copilot to guide you with the <strong>fix-sql-labs</strong> skill.</p>
-          <p><strong>Disposable databases only:</strong> setup resets lab objects, workloads intentionally create pressure, and larger memory/IO labs allocate roughly 9&ndash;20 GB. Provisioning and scaling cost money. Review the prerequisites and approve each operation; these are not production incident scripts.</p>
-          <ul>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-missing-index/readme.md">High CPU: missing index</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-antipattern/readme.md">High CPU: query antipattern</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-lackofresources/readme.md">High CPU: compute capacity</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-blocking/readme.md">Blocking: find the lead blocker</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-deadlocks/readme.md">Deadlocks: consistent transaction access order</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-memorygrant/readme.md">Memory grants: sorts and concurrency</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highio-reads/readme.md">Physical reads: IO demand and capacity</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/memory-pressure/readme.md">Buffer pool churn: working-set pressure</a></li>
-            <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/high-bpool/readme.md">Healthy full cache: no corrective action</a></li>
-          </ul>
-          <p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/reproduce.md">Start here: lab prerequisites and execution</a></p>
-          <p><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/fix-sql-labs/SKILL.md">Use the Fix SQL with Bob lab skill</a></p>
-        </div>
-      </details>
-      <p><a class="text-link" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md">Open the production-diagnosis performance guide &nearr;</a></p>
-      <h3 class="scenario-group">High CPU</h3>
-      <div class="catalog">
-        <details class="example"><summary><span class="example-title">High CPU from a missing index</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Sustained CPU usage while a frequently executed query scans a table.</p><p><strong>Investigate:</strong> Identify the CPU-heavy query, inspect its actual plan and logical reads, and determine whether an appropriate index would avoid unnecessary scanning.</p><p><strong>Validate:</strong> Compare CPU, reads, and execution time under the same workload, including the index's write and storage costs.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#high-cpu-missing-index">Guide: high CPU and missing indexes</a></div></details>
-        <details class="example"><summary><span class="example-title">High CPU from a query antipattern</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> A query consumes excessive CPU even though a useful index exists.</p><p><strong>Investigate:</strong> Check for implicit conversions caused by a stored-procedure parameter whose type does not match the column. Inspect where the conversion occurs and its effect on index access.</p><p><strong>Validate:</strong> Align the parameter and column types where appropriate, then compare the plan, reads, CPU, and returned results.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#high-cpu-query-antipattern">Guide: high CPU and query antipatterns</a></div></details>
-        <details class="example"><summary><span class="example-title">High CPU because the workload exceeds available compute</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Concurrent requests saturate CPU despite efficient indexed access and reasonable query plans.</p><p><strong>Investigate:</strong> Distinguish avoidable query work from genuine capacity pressure using CPU, concurrency, throughput, and latency measurements.</p><p><strong>Validate:</strong> Compare the same workload after an explicitly approved compute increase or a reduction in demand. Scaling is a billable decision, not an automatic fix.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#high-cpu-compute-capacity">Guide: high CPU and compute capacity</a></div></details>
-      </div>
-      <h3 class="scenario-group">Blocking, deadlocks &amp; query memory</h3>
-      <div class="catalog">
-        <details class="example"><summary><span class="example-title">Low CPU, but queries are blocked</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Inserts, updates, or deletes wait behind a long-running transaction while CPU remains low.</p><p><strong>Investigate:</strong> Follow the blocking chain to the lead blocker. Inspect its open transaction, lock ownership, and application activity rather than treating every waiting session as the cause.</p><p><strong>Validate:</strong> Confirm that the blocking chain clears after the transaction is safely completed or rolled back. Session termination requires approval and can trigger a lengthy rollback.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#blocking">Guide: blocking</a></div></details>
-        <details class="example"><summary><span class="example-title">Repeated deadlocks and transaction victims</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Concurrent transactions repeatedly receive deadlock error 1205.</p><p><strong>Investigate:</strong> Examine deadlock graphs for transactions accessing the same objects in opposite orders. Distinguish a circular dependency from ordinary blocking.</p><p><strong>Validate:</strong> Use a consistent access order where appropriate and repeat the concurrent workload. Retry handling alone does not remove the deadlock cause.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#deadlocks">Guide: deadlocks</a></div></details>
-        <details class="example"><summary><span class="example-title">Queries wait for memory grants or spill to tempdb</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Concurrent sorts queue on RESOURCE_SEMAPHORE, and some executions spill to tempdb.</p><p><strong>Investigate:</strong> Compare requested, granted, and used query memory. Check estimates, sort operations, concurrency, and indexing; distinguish grant waits from buffer pool pressure.</p><p><strong>Validate:</strong> Evaluate memory grant feedback at a supported compatibility level and whether an appropriate covering index removes the sort. Recheck waits, spills, and execution times; compatibility changes need regression testing.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#memory-grants">Guide: memory grants</a></div></details>
-      </div>
-      <h3 class="scenario-group">Read I/O &amp; buffer pool memory</h3>
-      <div class="catalog">
-        <details class="example"><summary><span class="example-title">Slow physical reads and PAGEIOLATCH waits</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Random reads produce high read latency and PAGEIOLATCH waits as demand exceeds the available data IOPS.</p><p><strong>Investigate:</strong> Correlate physical reads, latency, I/O limits, and working-set size. A PAGEIOLATCH wait alone does not establish a storage bottleneck.</p><p><strong>Validate:</strong> Reduce unnecessary reads or evaluate an approved compute increase for additional memory and I/O capacity. Compare latency and throughput under the same workload.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#physical-read-io">Guide: physical read IO</a></div></details>
-        <details class="example"><summary><span class="example-title">Memory pressure from buffer pool churn</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> A working set larger than the buffer pool causes pages to be evicted and repeatedly read again, even without severe storage latency.</p><p><strong>Investigate:</strong> Examine page life expectancy trends, page turnover, physical rereads, and workload demand together. High memory occupancy by itself is not evidence of pressure.</p><p><strong>Validate:</strong> Reduce the active working set or evaluate additional memory through an approved compute change, then measure whether churn and rereads fall.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#buffer-pool-churn">Guide: buffer pool churn</a></div></details>
-        <details class="example"><summary><span class="example-title">A full buffer pool with no actual pressure</span><span class="tag">Guide + skill</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p><strong>Symptom:</strong> Memory stays high after a scan fills the cache, but the database is idle with no sustained CPU, I/O, or page churn.</p><p><strong>Investigate:</strong> Distinguish healthy caching from active memory pressure using workload activity and page turnover, not occupancy alone.</p><p><strong>Expected outcome:</strong> No corrective action for a healthy full cache. Avoid unnecessary scaling or cache clearing based only on memory percentage.</p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/readme.md#full-but-healthy-cache">Guide: healthy cache occupancy</a></div></details>
-      </div>
-      <h3 class="scenario-group">Existing guides &amp; learning labs</h3>
-      <div class="catalog">
-        <details class="example"><summary><span class="example-title">tempdb keeps growing</span><span class="tag">Diagnostic guide</span><span class="example-platform">SQL Server / Managed Instance</span></summary><div class="example-content"><p>Investigate temporary objects, spills, version-store retention, and long-running transactions.</p><a data-path="troubleshoot/tempdb/readme.md" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/tempdb/readme.md">Open tempdb diagnostics &nearr;</a></div></details>
-        <details class="example"><summary><span class="example-title">Queries block or wait for resources</span><span class="tag">Learning labs</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p>Use the waits workshop to understand blocking, scheduler waits, and threadpool exhaustion. These are reproduction labs, not production remediation scripts.</p><a data-path="examples/insidewaitslatchesspinlocks_workshop/readme.md" href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks_workshop/readme.md">Open the waits workshop &nearr;</a></div></details>
-        <details class="example"><summary><span class="example-title">High CPU or contention</span><span class="tag">Learning labs</span><span class="example-platform">SQL Server / Azure SQL</span></summary><div class="example-content"><p>Explore scheduler yield, latches, and spinlocks to understand resource contention and its measurements.</p><a data-path="examples/insidewaitslatchesspinlocks/readme.md" href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks/readme.md">Open waits, latches, and spinlocks &nearr;</a></div></details>
-        <details class="example"><summary><span class="example-title">SQL Server hangs or hits an access violation</span><span class="tag">Debugging labs</span><span class="example-platform">SQL Server</span></summary><div class="example-content"><p>Study WinDbg investigations of access violations, hangs, scheduler deadlocks, and query aborts in an isolated lab.</p><a data-path="examples/debugging_sql/readme.md" href="https://github.com/rgward/bobsql/blob/bw/examples/debugging_sql/readme.md">Open SQL Server debugging labs &nearr;</a></div></details>
-      </div>
+      <div class="section-heading"><div><div class="eyebrow">Fix SQL with Bob / start here</div><h2 id="troubleshooting-title">Learn it. Or troubleshoot it.</h2><p>Choose what you want to do.</p></div></div>
+      <nav class="troubleshooting-paths" aria-label="Choose a troubleshooting path">
+        <a class="symptom" href="#learning-labs">1. Learn with a lab<small>Reproduce a problem, understand it, fix it, and verify the result.</small></a>
+        <a class="symptom" href="#problem-skills">2. Solve an existing problem with a skill<small>Use Copilot to investigate your symptoms and find an evidence-based next step.</small></a>
+      </nav>
+      <section class="troubleshooting-path" id="learning-labs" aria-labelledby="learning-labs-title">
+        <h3 id="learning-labs-title">1. Learn with a lab</h3>
+        <p>Pick a lab below to open its walkthrough directly: setup, reproduction, diagnosis, fix, verification, and cleanup. No incident required.</p>
+        <p><strong>Disposable targets only.</strong> Labs deliberately create problems and can reset objects or change settings. Review prerequisites and approve operations; Azure compute and storage cost money.</p>
+        <h4>Azure SQL Database performance labs</h4>
+        <p><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/reproduce.md">Check lab prerequisites</a> Larger memory and IO labs use roughly 9&ndash;20 GB. For Copilot-guided learning, ask it to use <code>fix-sql-labs</code>.</p>
+        <ul>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-missing-index/readme.md">Lab: high CPU from a missing index</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-antipattern/readme.md">Lab: high CPU from a query antipattern</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highcpu-lackofresources/readme.md">Lab: CPU demand exceeds compute capacity</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-blocking/readme.md">Lab: find the lead blocker</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-deadlocks/readme.md">Lab: fix a deadlock's access order</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/waiting-memorygrant/readme.md">Lab: memory grants, sorts, and concurrency</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/highio-reads/readme.md">Lab: physical reads and IO capacity</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/memory-pressure/readme.md">Lab: buffer pool churn</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/performance/high-bpool/readme.md">Lab: a healthy full cache needs no fix</a></li>
+        </ul>
+        <h4>SQL Server labs &amp; workshops</h4>
+        <ul>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/tempdb/growth-and-slow-workloads/demo/readme.md">Lab: tempdb space consumption and reuse<small>SQL Server 2025; uses SQLSimTools; does not force file growth or slow queries</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/backup-recovery/log-growth-during-backups/demo/readme.md">Lab: log reuse during backup overlap<small>SQL Server 2019+ standalone; tests one possible log-retention cause, not all truncation problems</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks_workshop/readme.md">Workshop: waits, blocking, and threadpool exhaustion</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/insidewaitslatchesspinlocks/readme.md">Explore waits, latches, and spinlocks</a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/examples/debugging_sql/readme.md">Debugging labs: hangs and access violations</a></li>
+        </ul>
+      </section>
+      <section class="troubleshooting-path" id="problem-skills" aria-labelledby="problem-skills-title">
+        <h3 id="problem-skills-title">2. Solve an existing problem with a skill</h3>
+        <p>Open this repository in VS Code with Copilot. Choose the matching skill below, then ask Copilot to use its name and describe your symptoms. Links open the skill instructions; they do not launch Copilot or run SQL.</p>
+        <p><strong>Example prompt:</strong> <code>Use perf-blocking to help investigate blocked queries. Confirm my platform and target, then ask for approval before collecting evidence. Do not change anything without my approval.</code></p>
+        <p>Skills help collect evidence, narrow the cause, and propose a next step. Do not run learning workloads against an affected system. Keep credentials and incident evidence private.</p>
+        <h4>Performance &mdash; SQL Server / Azure SQL</h4>
+        <p>For high CPU, choose the skill matching the evidence so far; a missing index is not the only possible cause.</p>
+        <ul>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-missing-index/SKILL.md">High CPU: excessive scans or a missing index<small>Skill: perf-cpu-missing-index</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-antipattern/SKILL.md">High CPU: conversions or query antipatterns<small>Skill: perf-cpu-antipattern</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-cpu-capacity/SKILL.md">High CPU: concurrency or compute capacity<small>Skill: perf-cpu-capacity</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-blocking/SKILL.md">Queries are blocked<small>Skill: perf-blocking</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-deadlocks/SKILL.md">Transactions deadlock<small>Skill: perf-deadlocks</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-memory-grants/SKILL.md">Queries wait for memory or spill<small>Skill: perf-memory-grants</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-read-io/SKILL.md">Physical reads are slow<small>Skill: perf-read-io</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-buffer-churn/SKILL.md">Buffer pool churn and repeated rereads<small>Skill: perf-buffer-churn</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/perf-healthy-cache/SKILL.md">Memory is full &mdash; is it healthy caching?<small>Skill: perf-healthy-cache</small></a></li>
+        </ul>
+        <h4 id="backup-recovery">tempdb &amp; transaction log</h4>
+        <ul>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/tempdb-growth/SKILL.md">tempdb keeps growing<small>Skill: tempdb-growth &middot; SQL Server 2019+ / Managed Instance</small></a></li>
+          <li><a href="https://github.com/rgward/bobsql/blob/bw/.github/skills/log-truncation/SKILL.md">Transaction log is growing, full, or will not truncate<small>Skill: log-truncation &middot; SQL Server 2019+ user databases; standalone / AG primary only</small></a></li>
+        </ul>
+        <p>The log skill covers reuse waits with or without backups running, including backup overlap. Its collectors do not support AG secondaries, Managed Instance, Azure SQL Database, Synapse, Fabric, or system databases. The tempdb kit does not support Azure SQL Database, Synapse, or Fabric. Check each skill's platform and permission requirements first.</p>
+      </section>
     </section>
     <aside class="spotlight" id="talk-spotlight" aria-labelledby="talk-title">
       <div class="eyebrow">From a presentation<br>SQLBits 2026</div>
@@ -351,7 +395,7 @@
       <div class="section-heading"><div><div class="eyebrow">Keep digging</div><h2 id="resources-title">More ways to learn.</h2></div></div>
       <div class="resources">
         <article class="resource"><span class="eyebrow">Read + run</span><h3>Books &amp; companion material</h3><p>Go from a chapter to the query window with companion material for Bob's SQL Server and Azure SQL books.</p><p>For the SQL Hyperscale book, visit its dedicated site. Companion files stay there rather than being duplicated here.</p><a class="text-link" href="https://aka.ms/sqlhyperscalebook">Explore the SQL Hyperscale book &nearr;</a><p><a class="text-link" href="https://github.com/rgward/bobsql/tree/bw/books">Other book companion scripts &nearr;</a></p></article>
-        <article class="resource"><span class="eyebrow">Investigate</span><h3>Fix SQL with Bob</h3><p>Find diagnostic guidance and engine investigation labs organized by symptom.</p><a class="text-link" href="#troubleshooting">Fix SQL with Bob &uarr;</a></article>
+        <article class="resource"><span class="eyebrow">Learn or troubleshoot</span><h3>Fix SQL with Bob</h3><p>Work through a learning lab, or use a Copilot skill to investigate an existing problem.</p><a class="text-link" href="#troubleshooting">Choose your path &uarr;</a></article>
         <article class="resource"><span class="eyebrow">Learn with Copilot</span><h3>A guide beside your scripts</h3><p>Open the repository in VS Code and use its workspace skills for scenario-specific demo and troubleshooting guidance.</p><a class="text-link" href="https://github.com/rgward/bobsql/tree/bw/.github/skills">Explore workspace skills &nearr;</a></article>
       </div>
     </section>
@@ -362,19 +406,6 @@
     const troubleshooting = document.getElementById("troubleshooting");
     const catalogSection = document.getElementById("catalog");
     catalogSection.before(troubleshooting, document.getElementById("talk-spotlight"));
-    document.querySelectorAll("[data-symptom]").forEach(button => {
-      button.addEventListener("click", () => {
-        const title = [...troubleshooting.querySelectorAll(".example-title")].find(element =>
-          element.textContent.includes(button.dataset.symptom));
-        if (!title) throw new Error("Missing troubleshooting scenario: " + button.dataset.symptom);
-        const details = title.closest("details");
-        details.open = true;
-        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        details.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "center" });
-        const summary = details.querySelector("summary");
-        summary.focus({ preventScroll: true });
-      });
-    });
     const examples = [
       { title: "AdventureWorks sample database", path: "adventureworks/readme.md", platform: "SQL Server / Azure SQL", category: "Deployment & data integration", tags: ["BACPAC", "sample data"], description: "Prepare the AdventureWorksLT2025 sample database for your next SQL experiment." },
       { title: "Automatic Index Compaction", path: "auto_index_compaction/readme.md", platform: "Azure SQL", category: "Query performance & indexing", tags: ["Hyperscale", "page density", "scan IO"], description: "Measure page density and scan IO before and after Hyperscale index compaction. Requires preview access." },

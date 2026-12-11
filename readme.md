@@ -10,7 +10,7 @@ troubleshooting guides. Browse and search them on the
 | --- | --- |
 | Examples | [Demo catalog](examples/readme.md) |
 | Book companion material | [Chapter scripts](books/) |
-| Troubleshooting | [Performance and tempdb diagnostics](troubleshoot/readme.md) |
+| Troubleshooting | [Performance, tempdb, and backup/recovery diagnostics](troubleshoot/readme.md) |
 
 Read the selected collection's README for prerequisites, execution order, and
 cleanup. There is no shared build or deployment command. Use disposable labs for
@@ -50,6 +50,13 @@ The [performance troubleshooting skills](troubleshoot/performance/readme.md)
 cover high CPU, blocking, deadlocks, memory grants, read IO, buffer pool churn,
 and healthy cache occupancy. They guide evidence collection and require approval
 for changes; they do not run remediation agents.
+
+The [backup and recovery category](troubleshoot/backup-recovery/readme.md)
+starts with general log truncation troubleshooting, whether or not backups are
+running. Use the [log-truncation skill](.github/skills/log-truncation/SKILL.md)
+for read-only SQL Server diagnosis of transactions, backup requirements,
+replicas, replication/CDC, checkpoints and VLF reuse. The separate native
+backup-overlap lab demonstrates one branch, not a vendor-specific prerequisite.
 
 For hands-on learning, [Fix SQL with Bob](troubleshoot/performance/reproduce.md)
 provides nine standalone Azure SQL Database labs with reproduction scripts,
