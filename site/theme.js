@@ -1,6 +1,6 @@
 (() => {
   const param = new URLSearchParams(window.location.search).get("scoutTheme");
-  document.documentElement.dataset.theme = param === "light" ? "light" : "dark";
+  document.documentElement.dataset.theme = param === "dark" ? "dark" : "light";
 
   document.addEventListener("DOMContentLoaded", () => {
     const button = document.getElementById("theme");

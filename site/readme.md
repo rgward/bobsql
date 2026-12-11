@@ -14,7 +14,9 @@ The homepage is a compact launcher, not the full example catalog:
 The separate catalog preserves all example records, search, topic/area/platform
 filters, status notes, and direct source links. It has no duplicate Cloud &
 Fabric listing. [site.css](site.css) and [theme.js](theme.js) are shared by both
-pages; internal navigation carries the chosen theme. No build is required.
+pages; light mode is the default and internal navigation carries the chosen
+theme. Dark mode remains available through the toggle or `scoutTheme=dark`.
+No build is required.
 
 Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens the matching
 section of the [repository troubleshooting catalog](../troubleshoot/readme.md),
