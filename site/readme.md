@@ -1,9 +1,20 @@
 # BobSQL website draft
 
-The compact intro contains BobSQL, a one-line description, and two top buttons:
-**File a bug** and **Vote on an idea**. The area cards provide navigation without
-duplicate intro links or a promotional side panel. Both action buttons remain
-visible on mobile.
+The homepage is a compact launcher, not the full example catalog:
+
+- One top bar contains BobSQL, GitHub, **File a bug**, **Vote on an idea**, and
+  the theme toggle. Controls wrap on mobile rather than disappearing.
+- **Fix SQL with Bob** offers Labs and Skills, with brief supported examples.
+- **Explore examples** has four areas: SQL + AI, Inside SQL, Build locally, and
+  Cloud & Fabric. Each opens [examples.html](examples.html) with its `area`
+  query parameter preselected. Browse all examples opens the unfiltered catalog.
+- **Books** links directly to the SQL Hyperscale book site and repository
+  companion material.
+
+The separate catalog preserves all example records, search, topic/area/platform
+filters, status notes, and direct source links. It has no duplicate Cloud &
+Fabric listing. [site.css](site.css) and [theme.js](theme.js) are shared by both
+pages; internal navigation carries the chosen theme. No build is required.
 
 Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens the matching
 section of the [repository troubleshooting catalog](../troubleshoot/readme.md),
@@ -17,16 +28,16 @@ External section links use GitHub's rendered `user-content-labs` and
 
 Live site: <https://rgward.github.io/bobsql/>
 
-Open [index.html](index.html) in a browser for the chosen Cowboys-themed design.
+Open [index.html](index.html) in a browser for the Cowboys-themed homepage,
+or [examples.html](examples.html) for the searchable catalog.
 The [previous design](previous-design.html) is retained for comparison.
-Both are dependency-free static HTML files.
+The site remains dependency-free static HTML, CSS, and JavaScript.
 
 GitHub Pages publishes this folder as-is from `bw` through
 [pages.yml](../.github/workflows/pages.yml). The workflow runs when `site/**`
 changes on `bw`, or manually. Change its branch filter when the site moves to `main`.
 
-The site includes five navigation areas, two-path troubleshooting under "Fix SQL with Bob",
-searchable examples, and links to Ideas Discussions and bug reports.
+The site separates troubleshooting, example browsing, and book material.
 The repository catalog links to nine standalone Azure SQL Database reproduction
 labs and the `fix-sql-labs` skill, separately from production-diagnosis guidance.
 Lab scripts require disposable targets and explicit approval; no database-agent

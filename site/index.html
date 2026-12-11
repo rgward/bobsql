@@ -3,316 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore SQL Server and Azure SQL demos, scripts, and hands-on labs from Bob Ward's in-person and virtual presentations around the world.">
+  <meta name="description" content="SQL demos, labs, and troubleshooting from Bob Ward. Find examples, investigate a problem, or explore book companion material.">
   <title>BobSQL | SQL Server, Azure SQL &amp; Fabric</title>
-  <script>
-    (() => {
-      const param = new URLSearchParams(window.location.search).get("scoutTheme");
-      const theme = param === "light" || param === "dark"
-        ? param
-        : "dark";
-      document.documentElement.setAttribute("data-theme", theme);
-    })();
-  </script>
-  <style>
-    :root {
-      color-scheme: light;
-      --cp-bg: #f3f5f7;
-      --cp-bg-elevated: #f8f9fb;
-      --cp-surface: #ffffff;
-      --cp-surface-soft: #e9edf2;
-      --cp-border: #c4ced4;
-      --cp-border-strong: #869397;
-      --cp-text: #041e42;
-      --cp-text-muted: #41546b;
-      --cp-text-soft: #52657a;
-      --cp-accent: #003594;
-      --cp-accent-hover: #041e42;
-      --cp-accent-soft: rgba(0, 53, 148, 0.08);
-      --cp-accent-fg: #ffffff;
-      --cp-success: #16a34a;
-      --cp-danger: #dc2626;
-      --cp-warning: #f59e0b;
-      --cp-link: #003594;
-      --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
-      --cp-overlay: rgba(255, 255, 255, 0.8);
-      --cp-panel: rgba(255, 255, 255, 0.86);
-      --cp-panel-strong: rgba(255, 255, 255, 0.96);
-      --cp-sheen: rgba(255, 255, 255, 0.55);
-      --cp-highlight: rgba(0, 53, 148, 0.12);
-      --cp-feature-bg: #c4ced4;
-      --cp-feature-text: #041e42;
-      --cp-feature-muted: #34485e;
-      --cp-feature-link: #003594;
-      --cp-feature-tag: #e9edf2;
-      --cp-feature-border: #869397;
-      --cp-cowboys-blue: #003594;
-      --cp-cowboys-silver: #c4ced4;
-      --cp-cowboys-white: #ffffff;
-      --cp-cowboys-ice: #a7d2ff;
-    }
-    html[data-theme="dark"] {
-      color-scheme: dark;
-      --cp-bg: #03152f;
-      --cp-bg-elevated: #09284f;
-      --cp-surface: #0c2d54;
-      --cp-surface-soft: #14365d;
-      --cp-border: #3d5673;
-      --cp-border-strong: #869397;
-      --cp-text: #ffffff;
-      --cp-text-muted: #c4ced4;
-      --cp-text-soft: #b0bfd0;
-      --cp-accent: #a7d2ff;
-      --cp-accent-hover: #ffffff;
-      --cp-accent-soft: rgba(0, 53, 148, 0.32);
-      --cp-accent-fg: #041e42;
-      --cp-success: #4ade80;
-      --cp-danger: #f87171;
-      --cp-warning: #fbbf24;
-      --cp-link: #a7d2ff;
-      --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
-      --cp-overlay: rgba(4, 30, 66, 0.88);
-      --cp-panel: rgba(4, 30, 66, 0.72);
-      --cp-panel-strong: rgba(4, 30, 66, 0.96);
-      --cp-sheen: rgba(255, 255, 255, 0.04);
-      --cp-highlight: rgba(196, 206, 212, 0.16);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
-    body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font: 16px/1.6 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; }
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--cp-accent); }
-    button, input, select { font: inherit; }
-    button, select { cursor: pointer; }
-    :focus-visible { outline: 3px solid var(--cp-accent); outline-offset: 4px; }
-    .wrap { max-width: 1240px; margin: auto; padding: 0 40px; }
-    .skip { position: absolute; top: -80px; padding: 12px; background: var(--cp-surface); z-index: 3; }
-    .skip:focus { top: 8px; }
-    header { border-bottom: 1px solid var(--cp-border); }
-    nav { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: flex; align-items: center; gap: 8px; font-size: 21px; font-weight: 750; letter-spacing: -.5px; }
-    .brand-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--cp-accent); color: var(--cp-accent-fg); font: bold 16px Consolas, monospace; letter-spacing: -3px; padding-right: 3px; }
-    .nav-links { display: flex; gap: 28px; align-items: center; font-size: 14px; font-weight: 600; }
-    .theme { border: 1px solid var(--cp-border); border-radius: 10px; color: var(--cp-text); background: var(--cp-surface); padding: 8px 12px; }
-    .eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; font-weight: 750; color: var(--cp-accent); }
-    .hero { padding: 24px 0; }
-    h1 { font-size: clamp(26px, 2.5vw, 32px); letter-spacing: -.5px; line-height: 1.2; margin: 12px 0 16px; font-weight: 750; }
-    .intro { font-size: clamp(10px, 1.05vw, 13px); white-space: nowrap; color: var(--cp-text-muted); }
-    .strip { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 24px 0; border-top: 1px solid var(--cp-border); border-bottom: 1px solid var(--cp-border); font-size: 13px; color: var(--cp-text-muted); }
-    .strip strong { font-size: 18px; color: var(--cp-text); margin-right: 8px; }
-    section { padding: 64px 0 0; }
-    #featured { padding: 0 0 24px; }
-    #featured-title { font-size: 18px; letter-spacing: 0; margin: 0 0 16px; }
-    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
-    h2 { font-size: 32px; line-height: 1.2; letter-spacing: -1px; margin: 8px 0; }
-    .section-heading p { color: var(--cp-text-muted); margin: 8px 0 0; }
-    .text-link { font-size: 14px; color: var(--cp-accent); font-weight: 650; white-space: nowrap; }
-    .featured { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-    .feature { --cp-text: var(--cp-feature-text); --cp-text-muted: var(--cp-feature-muted); --cp-accent: var(--cp-feature-link); --cp-surface-soft: var(--cp-feature-tag); --cp-border: var(--cp-feature-border); display: flex; flex-direction: column; align-items: start; min-width: 0; padding: 16px; border: 1px solid var(--cp-border); background: var(--cp-feature-bg); color: var(--cp-text); border-radius: 16px; }
-    .feature h3 { font-size: 18px; }
-    .feature .text-link { white-space: normal; }
-    .feature .number { font: 13px Consolas, monospace; color: var(--cp-accent); margin-bottom: 24px; }
-    h3 { font-size: 20px; letter-spacing: -.4px; line-height: 1.3; margin: 12px 0; }
-    .feature p { color: var(--cp-text-muted); margin: 0 0 24px; font-size: 14px; }
-    .feature .text-link { margin-top: auto; }
-    .tag { display: inline-block; font-size: 11px; font-weight: 650; color: var(--cp-text-muted); background: var(--cp-surface-soft); border: 1px solid var(--cp-border); border-radius: 6px; padding: 3px 8px; }
-    .tools { display: flex; gap: 12px; margin: 24px 0 16px; }
-    input[type="search"], select { background: var(--cp-surface); color: var(--cp-text); border: 1px solid var(--cp-border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
-    input[type="search"] { flex: 1; }
-    input::placeholder { color: var(--cp-text-soft); }
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter { border-radius: 10px; padding: 8px 14px; border: 1px solid var(--cp-border); background: var(--cp-bg); color: var(--cp-text-muted); font-size: 13px; }
-    .filter[aria-pressed="true"] { background: var(--cp-accent); color: var(--cp-accent-fg); border-color: var(--cp-accent); }
-    .results-bar { display: flex; justify-content: space-between; align-items: center; margin: 24px 0 16px; font-size: 12px; color: var(--cp-text-soft); }
-    .reset { color: var(--cp-accent); background: none; border: 0; font-size: 13px; text-decoration: underline; }
-    .catalog { border: 1px solid var(--cp-border); border-radius: 10px; background: var(--cp-surface); }
-    .catalog:empty { display: none; }
-    .example + .example { border-top: 1px solid var(--cp-border); }
-    .example summary { display: grid; grid-template-columns: minmax(0, 1fr) 220px 160px 16px; align-items: center; gap: 16px; min-height: 56px; padding: 12px 20px; cursor: pointer; list-style: none; }
-    .example summary::-webkit-details-marker { display: none; }
-    .example summary::after { content: "+"; color: var(--cp-accent); font-size: 18px; text-align: center; }
-    .example[open] summary::after { content: "\2212"; }
-    .example summary:hover, .example[open] summary { background: var(--cp-accent-soft); }
-    .example-title { font-size: 15px; font-weight: 650; line-height: 1.4; }
-    .example .tag { justify-self: start; }
-    .example-platform { font-size: 12px; color: var(--cp-text-muted); }
-    .example-content { padding: 0 20px 16px; }
-    .example p { margin: 12px 0; color: var(--cp-text-muted); font-size: 14px; max-width: 760px; }
-    .example-content a { color: var(--cp-accent); font-size: 13px; font-weight: 650; }
-    .scenario-group { margin: 28px 0 12px; font-size: 18px; }
-    .empty { border: 1px dashed var(--cp-border-strong); border-radius: 16px; padding: 40px; text-align: center; color: var(--cp-text-muted); }
-    [hidden] { display: none !important; }
-    .resources { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-bottom: 56px; }
-    .resource { border-top: 2px solid var(--cp-border-strong); padding-top: 20px; }
-    .resource p { font-size: 14px; color: var(--cp-text-muted); }
-    .safety { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 24px 28px; font-size: 14px; color: var(--cp-text-muted); }
-    .safety strong { color: var(--cp-text); }
-    footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 32px 0; margin-top: 48px; border-top: 1px solid var(--cp-border); color: var(--cp-text-soft); font-size: 12px; }
-    footer div { display: flex; gap: 24px; }
-    @media (max-width: 900px) { .intro { font-size: 15px; white-space: normal; } .featured { grid-template-columns: repeat(2, minmax(0, 1fr)); } .featured .feature { grid-column: auto; } .featured .feature:first-child { grid-column: 1 / -1; } .nav-links { gap: 16px; } }
-    @media (max-width: 650px) {
-      .wrap { padding: 0 20px; } nav { min-height: 64px; gap: 12px; } .nav-links > a { display: none; }
-      .strip { justify-content: start; gap: 12px 24px; } .strip strong { font-size: 16px; }
-      section { padding-top: 40px; } .section-heading { align-items: start; flex-direction: column; gap: 8px; }
-      .featured, .resources { grid-template-columns: 1fr; } .tools { flex-direction: column; }
-      .example summary { grid-template-columns: minmax(0, 1fr) auto 16px; gap: 8px; padding: 12px; }
-      .example-title { grid-column: 1 / 3; }
-      .example summary::after { grid-column: 3; grid-row: 1 / 3; }
-      .example .tag { grid-column: 1; grid-row: 2; }
-      .example-platform { grid-column: 2; grid-row: 2; text-align: right; max-width: 120px; }
-      .example-content { padding: 0 12px 16px; }
-      h2 { font-size: 28px; } .resources { gap: 28px; } .safety { padding: 20px; }
-    }
-    .concept-bar { padding: 8px 0; border-bottom: 1px solid var(--cp-border); font-size: 12px; color: var(--cp-text-muted); }
-    .concept-bar .wrap { display: flex; justify-content: space-between; gap: 16px; }
-    .concept-bar a { color: var(--cp-accent); text-decoration: underline; }
-    .hero { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding: 24px 0; }
-    .hero h1 { font-size: clamp(28px, 3vw, 40px); margin: 0 0 12px; letter-spacing: -1px; }
-    .intro { font-size: 15px; white-space: normal; max-width: 700px; margin: 0; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-action { display: inline-flex; padding: 12px 20px; border-radius: 10px; background: var(--cp-cowboys-blue); color: var(--cp-cowboys-white); border: 1px solid var(--cp-cowboys-silver); font-size: 14px; font-weight: 650; }
-    .hero-action:hover { background: var(--cp-feature-bg); color: var(--cp-feature-text); }
-    #featured-title { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--cp-text-muted); }
-    .nav-tile { display: flex; align-items: center; gap: 12px; background: var(--cp-feature-bg); color: var(--cp-feature-text); border-radius: 10px; padding: 20px 16px; font-weight: 650; line-height: 1.3; border-bottom: 4px solid var(--cp-feature-border); }
-    .nav-tile:hover { color: var(--cp-feature-link); border-color: var(--cp-feature-link); }
-    .nav-tile svg { width: 28px; height: 28px; flex-shrink: 0; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-    .strip { padding: 16px 0; }
-    .strip strong { font-size: 14px; }
-    #troubleshooting { margin-top: 32px; border-top: 4px solid var(--cp-accent); padding-top: 24px; }
-    #troubleshooting-title { font-size: 30px; }
-    .symptom { color: var(--cp-text); background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 10px; padding: 18px; text-align: left; font-weight: 650; }
-    .symptom:hover { border-color: var(--cp-accent); background: var(--cp-accent-soft); }
-    .symptom small { display: block; color: var(--cp-text-muted); font-size: 12px; font-weight: 400; margin-top: 4px; }
-    .troubleshooting-paths { display: grid; gap: 16px; margin: 24px 0; }
-    .troubleshooting-paths .symptom { display: block; font-size: 18px; }
-    .troubleshooting-paths small { font-size: 14px; }
-    .troubleshooting-path { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr); align-items: center; gap: 24px; }
-    .path-examples { margin: 0; color: var(--cp-text-muted); font-size: 14px; }
-    .path-examples strong { color: var(--cp-text); }
-    @media (max-width: 650px) { .troubleshooting-path { grid-template-columns: 1fr; gap: 8px; } }
-    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; gap: 20px; } .featured { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-    @media (max-width: 650px) { .hero { padding-top: 24px; } .featured { grid-template-columns: 1fr 1fr; } .nav-tile { padding: 16px 12px; font-size: 13px; } .symptom { padding: 14px; } #troubleshooting-title { font-size: 26px; } }
-    html[data-theme="dark"] header { background: var(--cp-cowboys-blue); border-bottom: 3px solid var(--cp-cowboys-silver); }
-    html[data-theme="dark"] header a:hover { color: var(--cp-cowboys-white); text-decoration: underline; }
-    html[data-theme="dark"] .brand-icon { background: var(--cp-cowboys-white); color: var(--cp-cowboys-blue); }
-    html[data-theme="dark"] .hero h1 { color: var(--cp-cowboys-white); text-decoration: underline; text-decoration-color: var(--cp-cowboys-blue); text-decoration-thickness: 5px; text-underline-offset: 10px; }
-    html[data-theme="dark"] .nav-tile { border-bottom-color: var(--cp-cowboys-blue); }
-    html[data-theme="dark"] .nav-tile svg { color: var(--cp-cowboys-blue); }
-    html[data-theme="dark"] .nav-tile:hover { background: var(--cp-cowboys-white); }
-    html[data-theme="dark"] #troubleshooting { border-top-color: var(--cp-cowboys-blue); }
-    html[data-theme="dark"] .symptom { background: var(--cp-cowboys-blue); border-color: var(--cp-cowboys-blue); border-left: 4px solid var(--cp-cowboys-silver); }
-    html[data-theme="dark"] .symptom small { color: var(--cp-cowboys-white); }
-    html[data-theme="dark"] .symptom:hover { background: var(--cp-surface); border-color: var(--cp-cowboys-ice); }
-    html[data-theme="dark"] .scenario-group { color: var(--cp-cowboys-ice); }
-    :root {
-      --cp-bevel-light: rgba(255, 255, 255, 0.65);
-      --cp-bevel-dark: rgba(4, 30, 66, 0.35);
-      --cp-bevel-shadow: rgba(4, 30, 66, 0.22);
-    }
-    html[data-theme="dark"] {
-      --cp-bevel-light: rgba(255, 255, 255, 0.38);
-      --cp-bevel-dark: rgba(0, 0, 0, 0.55);
-      --cp-bevel-shadow: rgba(0, 0, 0, 0.4);
-    }
-    :where(a:not(.nav-tile):not(.hero-action):not(.skip):not(.brand)) {
-      display: inline-block;
-      padding: 6px 10px;
-      border: 1px solid var(--cp-border-strong);
-      border-radius: 8px;
-      background-color: var(--cp-surface);
-      white-space: normal;
-      text-decoration: none;
-    }
-    .nav-links { gap: 12px; }
-    .example-content a, .text-link { max-width: 100%; overflow-wrap: anywhere; }
-    :is(a, button, select, .example summary) {
-      box-shadow: inset 0 2px 1px var(--cp-bevel-light),
-                  inset 0 -3px 1px var(--cp-bevel-dark),
-                  0 3px 4px var(--cp-bevel-shadow);
-    }
-    :is(a, button, select, .example summary):hover {
-      box-shadow: inset 0 3px 2px var(--cp-bevel-light),
-                  inset 0 -3px 1px var(--cp-bevel-dark),
-                  0 4px 6px var(--cp-bevel-shadow);
-    }
-    :is(a, button, select, .example summary):active,
-    .filter[aria-pressed="true"], .example[open] > summary {
-      box-shadow: inset 0 2px 3px var(--cp-bevel-dark),
-                  inset 0 -1px 1px var(--cp-bevel-light);
-    }
-    .example summary { border-radius: 8px; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <a class="skip" href="#catalog">Skip to examples</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
     <nav class="wrap" aria-label="Main navigation">
-      <a class="brand" href="#" aria-label="BobSQL home"><span class="brand-icon" aria-hidden="true">&gt;_</span>BobSQL</a>
+      <a class="brand" href="index.html" data-local-link aria-label="BobSQL home"><span class="brand-icon" aria-hidden="true">&gt;_</span>BobSQL</a>
       <div class="nav-links">
-        <a href="#catalog">Examples</a><a href="#troubleshooting">Fix SQL with Bob</a><a href="#resources">Books &amp; guides</a>
         <a href="https://github.com/rgward/bobsql">GitHub &nearr;</a>
-        <button class="theme" id="theme" type="button" aria-label="Switch color theme">Dark mode</button>
+        <a href="https://github.com/rgward/bobsql/issues/new/choose">File a bug</a>
+        <a href="https://github.com/rgward/bobsql/discussions/categories/ideas">Vote on an idea</a>
+        <button class="theme" id="theme" type="button" aria-label="Switch color theme">Light mode</button>
       </div>
     </nav>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="main">
     <div class="hero">
-      <div>
-        <h1>BobSQL</h1>
-        <p class="intro">SQL demos, labs, and troubleshooting from Bob Ward.</p>
-      </div>
-      <div class="hero-actions">
-        <a class="hero-action" href="https://github.com/rgward/bobsql/issues/new/choose">File a bug</a>
-        <a class="hero-action" href="https://github.com/rgward/bobsql/discussions/categories/ideas">Vote on an idea</a>
-      </div>
+      <h1>BobSQL</h1>
+      <p class="intro">SQL demos, labs, and troubleshooting from Bob Ward.</p>
     </div>
-    <section id="featured" aria-labelledby="featured-title">
-      <h2 id="featured-title">Choose an area</h2>
-      <div class="featured">
-        <a class="nav-tile" href="#catalog" data-area="SQL + AI"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><circle cx="5" cy="6" r="3"/><circle cx="27" cy="6" r="3"/><circle cx="16" cy="28" r="3"/><path d="m7 8 6 5m12-5-6 5m-3 8v4"/></svg>SQL + AI</a>
-        <a class="nav-tile" href="#catalog" data-area="Inside SQL"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 5 22 5 22 0V7M5 16c0 5 22 5 22 0"/></svg>Inside SQL</a>
-        <a class="nav-tile" href="#catalog" data-area="Build locally"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="19" rx="2"/><path d="M11 29h10m-5-5v5M9 11l4 4-4 4m8 0h6"/></svg>Build locally</a>
-        <a class="nav-tile" href="#cloud-fabric"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24a7 7 0 0 1-1-14 9 9 0 0 1 17-1 7.5 7.5 0 0 1 0 15ZM11 18l5-5 5 5m-5-5v14"/></svg>Cloud &amp; Fabric</a>
-        <a class="nav-tile" href="#troubleshooting"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="m20 20 9 9M6 14h4l2-5 3 9 2-4h3"/></svg>Fix SQL with Bob</a>
-      </div>
-    </section>
-    <div class="strip" aria-label="Collection highlights">
-      <div><strong>SQL Server</strong> deep inside the engine</div>
-      <div><strong>Ground to cloud to Fabric</strong> SQL Server, Azure SQL &amp; Microsoft Fabric</div>
-      <div><strong>Open source</strong> learn, adapt, contribute</div>
-    </div>
-    <section id="cloud-fabric" aria-labelledby="cloud-fabric-title">
-      <div class="section-heading"><div><div class="eyebrow">Ground to cloud to Fabric</div><h2 id="cloud-fabric-title">Cloud &amp; Fabric</h2><p>SQL Server integrations, Azure SQL applications, and Microsoft Fabric examples.</p></div></div>
-      <h3 class="scenario-group">Microsoft Fabric</h3>
-      <div class="catalog" id="fabric-examples"></div>
-      <h3 class="scenario-group">Azure SQL &amp; Hyperscale</h3>
-      <div class="catalog" id="cloud-examples"></div>
-      <h3 class="scenario-group">Hybrid, integration &amp; shared collections</h3>
-      <div class="catalog" id="hybrid-examples"></div>
-      <p><a class="text-link" href="https://github.com/rgward/bobsql/blob/bw/examples/cloud-fabric/readme.md">Open the Cloud &amp; Fabric source index &nearr;</a></p>
-    </section>
-    <section id="catalog" aria-labelledby="catalog-title">
-      <div class="section-heading"><div><h2 id="catalog-title">Examples by topic</h2><p>Choose an area from the cards above, then narrow by topic or platform. Examples can belong to more than one area. Multi-topic collections include mixed targets; check each demo's prerequisites. Local demos may still need optional cloud services.</p><a class="text-link" href="https://github.com/rgward/bobsql/blob/bw/examples/cloud-fabric/readme.md">Cloud &amp; Fabric source index &nearr;</a></div></div>
-      <div class="tools"><input type="search" id="search" aria-label="Search example collections" placeholder="Search examples... try vector search, blocking, or containers"><select id="area" aria-label="Filter by card area"><option value="all">All areas</option><option>SQL + AI</option><option>Inside SQL</option><option>Build locally</option><option>Cloud &amp; Fabric</option></select><select id="platform" aria-label="Filter by platform"><option value="all">All platforms</option><option value="SQL Server">SQL Server</option><option value="Azure SQL">Azure SQL</option><option value="Microsoft Fabric">Microsoft Fabric</option></select></div>
-      <div class="filters" role="group" aria-label="Filter by category">
-        <button class="filter" type="button" data-topic="all" aria-pressed="true">All examples</button>
-        <button class="filter" type="button" data-topic="AI & intelligent applications" aria-pressed="false">AI &amp; intelligent applications</button>
-        <button class="filter" type="button" data-topic="Query performance & indexing" aria-pressed="false">Query performance &amp; indexing</button>
-        <button class="filter" type="button" data-topic="Transactions & engine internals" aria-pressed="false">Transactions &amp; engine internals</button>
-        <button class="filter" type="button" data-topic="Application development" aria-pressed="false">Application development</button>
-        <button class="filter" type="button" data-topic="Availability & scale" aria-pressed="false">Availability &amp; scale</button>
-        <button class="filter" type="button" data-topic="Security" aria-pressed="false">Security</button>
-        <button class="filter" type="button" data-topic="Deployment & data integration" aria-pressed="false">Deployment &amp; data integration</button>
-      </div>
-      <div class="results-bar"><span id="results" role="status" aria-live="polite"></span><button class="reset" id="reset" type="button">Reset filters</button></div>
-      <div class="catalog" id="cards"></div>
-      <div class="empty" id="empty" hidden><h3>No matching examples.</h3><p>Try a broader search or reset your filters to explore the full collection.</p></div>
-      <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/bw/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
-    </section>
     <section id="troubleshooting" aria-labelledby="troubleshooting-title">
-      <div class="section-heading"><div><div class="eyebrow">Learn it. Or troubleshoot it.</div><h2 id="troubleshooting-title">Fix SQL with Bob</h2><p>Choose labs or skills to see all categories in the repository.</p></div></div>
-      <nav class="troubleshooting-paths" aria-label="Choose a troubleshooting path">
+      <div class="section-heading"><div><h2 id="troubleshooting-title">Fix SQL with Bob</h2><p>Learn with a lab or investigate an existing problem with Copilot.</p></div></div>
+      <div class="troubleshooting-paths">
         <div class="troubleshooting-path" id="learning-labs">
           <a class="symptom" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/readme.md#user-content-labs" aria-describedby="lab-examples">Labs &nearr;<small>Reproduce a problem, learn the fix, and verify it.</small></a>
           <p class="path-examples" id="lab-examples"><strong>Try a lab:</strong> Missing indexes, blocking, deadlocks, memory grants, tempdb space use, log reuse during backup overlap, and SQL Server debugging.<br>Disposable environments only; check prerequisites and costs.</p>
@@ -321,192 +37,25 @@
           <a class="symptom" href="https://github.com/rgward/bobsql/blob/bw/troubleshoot/readme.md#user-content-skills" aria-describedby="skill-examples">Skills &nearr;<small>Use Copilot to investigate an existing problem.</small></a>
           <p class="path-examples" id="skill-examples"><strong>Investigate symptoms:</strong> High CPU, blocked queries, deadlocks, slow reads, memory pressure, tempdb growth, or a transaction log that will not truncate.<br>Open this repo in VS Code with Copilot; confirm platform support and approve evidence collection first.</p>
         </div>
-      </nav>
-    </section>
-    <section id="resources" aria-labelledby="resources-title">
-      <div class="section-heading"><div><div class="eyebrow">Keep digging</div><h2 id="resources-title">More ways to learn.</h2></div></div>
-      <div class="resources">
-        <article class="resource"><span class="eyebrow">Read + run</span><h3>Books &amp; companion material</h3><p>Go from a chapter to the query window with companion material for Bob's SQL Server and Azure SQL books.</p><p>For the SQL Hyperscale book, visit its dedicated site. Companion files stay there rather than being duplicated here.</p><a class="text-link" href="https://aka.ms/sqlhyperscalebook">Explore the SQL Hyperscale book &nearr;</a><p><a class="text-link" href="https://github.com/rgward/bobsql/tree/bw/books">Other book companion scripts &nearr;</a></p></article>
-        <article class="resource"><span class="eyebrow">Learn or troubleshoot</span><h3>Fix SQL with Bob</h3><p>Work through a learning lab, or use a Copilot skill to investigate an existing problem.</p><a class="text-link" href="#troubleshooting">Choose your path &uarr;</a></article>
-        <article class="resource"><span class="eyebrow">Learn with Copilot</span><h3>A guide beside your scripts</h3><p>Open the repository in VS Code and use its workspace skills for scenario-specific demo and troubleshooting guidance.</p><a class="text-link" href="https://github.com/rgward/bobsql/tree/bw/.github/skills">Explore workspace skills &nearr;</a></article>
       </div>
     </section>
-    <aside class="safety"><strong>Before you run:</strong> Use a test environment, not production. Read the example's setup and cleanup instructions, check the required SQL version, and review any warnings about service interruptions, preview features, or Azure costs. Results vary by environment.</aside>
+    <section id="catalog" aria-labelledby="examples-title">
+      <div class="section-heading"><div><h2 id="examples-title">Explore examples</h2><p>Choose an area to open its searchable catalog.</p></div><a class="text-link" href="examples.html" data-local-link>Browse all examples &rarr;</a></div>
+      <div class="featured">
+        <a class="nav-tile" href="examples.html?area=SQL%20%2B%20AI" data-local-link><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><circle cx="5" cy="6" r="3"/><circle cx="27" cy="6" r="3"/><circle cx="16" cy="28" r="3"/><path d="m7 8 6 5m12-5-6 5m-3 8v4"/></svg><span>SQL + AI<small>Embeddings, vector search, and AI apps</small></span></a>
+        <a class="nav-tile" href="examples.html?area=Inside%20SQL" data-local-link><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 5 22 5 22 0V7M5 16c0 5 22 5 22 0"/></svg><span>Inside SQL<small>Engine internals and query performance</small></span></a>
+        <a class="nav-tile" href="examples.html?area=Build%20locally" data-local-link><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="19" rx="2"/><path d="M11 29h10m-5-5v5M9 11l4 4-4 4m8 0h6"/></svg><span>Build locally<small>Containers, local apps, and sample data</small></span></a>
+        <a class="nav-tile" id="cloud-fabric" href="examples.html?area=Cloud%20%26%20Fabric" data-local-link><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24a7 7 0 0 1-1-14 9 9 0 0 1 17-1 7.5 7.5 0 0 1 0 15ZM11 18l5-5 5 5m-5-5v14"/></svg><span>Cloud &amp; Fabric<small>Azure SQL, Hyperscale, and integrations</small></span></a>
+      </div>
+    </section>
+    <section id="resources" aria-labelledby="resources-title">
+      <div class="section-heading"><div><h2 id="resources-title">Books</h2><p>Read the chapter, then explore its companion material.</p></div></div>
+      <div class="book-links">
+        <a class="symptom" href="https://aka.ms/sqlhyperscalebook">SQL Hyperscale book &nearr;<small>Visit the dedicated book site.</small></a>
+        <a class="symptom" href="https://github.com/rgward/bobsql/tree/bw/books">Book companion scripts &nearr;<small>Browse Bob's other SQL book collections.</small></a>
+      </div>
+    </section>
   </main>
-  <div class="wrap"><footer><span><strong>BobSQL.</strong> Learn the query. Understand the engine.</span><div><a href="https://github.com/rgward/bobsql">GitHub &nearr;</a><a href="https://github.com/rgward/bobsql/blob/bw/LICENSE">MIT License</a><a href="https://github.com/rgward/bobsql/blob/bw/SECURITY.md">Security</a></div></footer></div>
-  <script>
-    const troubleshooting = document.getElementById("troubleshooting");
-    const catalogSection = document.getElementById("catalog");
-    catalogSection.before(troubleshooting);
-    const examples = [
-      { title: "AdventureWorks sample database", path: "adventureworks/readme.md", platform: "SQL Server / Azure SQL", category: "Deployment & data integration", tags: ["BACPAC", "sample data"], description: "Prepare the AdventureWorksLT2025 sample database for your next SQL experiment." },
-      { title: "Automatic Index Compaction", path: "auto_index_compaction/readme.md", platform: "Azure SQL", category: "Query performance & indexing", tags: ["Hyperscale", "page density", "scan IO"], description: "Measure page density and scan IO before and after Hyperscale index compaction. Requires preview access." },
-      { title: "Azure SQL AI", path: "azuresqlai/readme.md", platform: "Azure SQL", category: "AI & intelligent applications", tags: ["embeddings", "vector search", "RAG", "T-SQL"], description: "Generate embeddings, build approximate vector search, and explore RAG from T-SQL." },
-      { title: "Caldova Evidence Agent", path: "caldovaevidenceagent/README.md", platform: "Azure SQL", category: "AI & intelligent applications", tags: ["Hyperscale", "embeddings", "DiskANN", "MCP", "Foundry"], description: "Connect native embeddings and DiskANN search to governed SQL MCP tools and a Foundry hosted agent." },
-      { title: "Caldova Research", path: "caldovaresearch/README.md", platform: "Azure SQL", category: "AI & intelligent applications", related: ["Availability & scale"], tags: ["Hyperscale", "vector search", "serverless", "named replicas"], description: "Grow evidence search from a serverless pilot toward a million-row target and named-replica read scale-out." },
-      { title: "Debugging SQL Server", path: "debugging_sql/readme.md", platform: "SQL Server", category: "Transactions & engine internals", tags: ["troubleshooting", "WinDbg", "hangs", "access violations", "CPU", "dumps"], description: "Investigate access violations, hangs, scheduler deadlocks, and query behavior with WinDbg." },
-      { title: "Hands-Free Indexing", path: "handsfreeindexing/README.md", platform: "Azure SQL", category: "Query performance & indexing", tags: ["Hyperscale", "automatic tuning", "index compaction"], description: "Observe automatic index creation and Automatic Index Compaction with live measurements. Compaction requires preview access." },
-      { title: "Inside the Transaction Log", path: "insidetlog/readme.md", platform: "SQL Server", category: "Transactions & engine internals", tags: ["VLF", "log IO", "recovery", "truncation", "minimal logging"], description: "Explore VLFs, log records, log IO, minimal logging, recovery, and truncation." },
-      { title: "Waits, Latches & Spinlocks", path: "insidewaitslatchesspinlocks/readme.md", platform: "SQL Server / Azure SQL", category: "Transactions & engine internals", related: ["Query performance & indexing"], tags: ["troubleshooting", "contention", "CPU", "scheduler", "log governance"], description: "Get inside SQL waits, scheduler yield, buffer latches, spinlocks, and Azure SQL log governance." },
-      { title: "The Waits & Latches Workshop", path: "insidewaitslatchesspinlocks_workshop/readme.md", platform: "SQL Server / Azure SQL", category: "Transactions & engine internals", tags: ["troubleshooting", "blocking", "threadpool", "WinDbg", "spinlocks"], description: "Work through numbered labs covering blocking, threadpool exhaustion, synchronization, and debugging." },
-      { title: "PolyBase", path: "polybase/readme.md", platform: "SQL Server / Azure SQL", category: "Deployment & data integration", tags: ["SQL Server 2019", "external tables", "Oracle", "Cosmos DB", "Hadoop", "SAP"], description: "Explore SQL Server 2019 data virtualization, external tables, and data-hub connectors." },
-      { title: "Power Apps + SQL", path: "powerappssql/readme.md", platform: "Azure SQL", category: "Application development", tags: ["Power Apps", "low code", "SalesLT"], description: "Build an orders canvas app over AdventureWorksLT with customer and product lookups." },
-      { title: "Secure & Scalable Database Apps", path: "securescaleabledbapp/readme.md", platform: "Azure SQL", category: "Security", related: ["Application development", "Query performance & indexing", "Availability & scale"], tags: ["SqlClient", "authentication", "parameter-sensitive plans", "retry", "failover"], description: "Explore application security, parameter-sensitive plans, and retry and failover behavior." },
-      { title: "SQL Server by Example", path: "sqlbyexample/readme.md", platform: "SQL Server", category: "Deployment & data integration", related: ["Transactions & engine internals", "Query performance & indexing"], tags: ["SQL Server 2019", "ADR", "containers", "Kubernetes", "PolyBase", "profiling"], description: "Follow SQL Server 2019 walkthroughs for ADR, containers, Kubernetes, query processing, and profiling." },
-      { title: "Azure SQL Database Container", path: "sqldbcontainer/README.md", platform: "Azure SQL", category: "Deployment & data integration", related: ["Application development", "AI & intelligent applications", "Security"], tags: ["Docker", "local development", "JSON", "masking", "vector search"], description: "Run the public preview engine locally with a service desk app showcasing JSON, masking, and vector search." },
-      { title: "SQL Server on Linux", path: "sqllinux/readme.md", platform: "SQL Server", category: "Deployment & data integration", related: ["Availability & scale", "Query performance & indexing"], tags: ["SQL Server 2017", "Docker", "automatic tuning", "availability groups"], description: "Explore Linux installation, automatic tuning, cross-platform availability groups, and Docker." },
-      { title: "SQL + Foundry Local", path: "sqllocal/README.md", platform: "SQL Server", category: "AI & intelligent applications", tags: ["SQL Server 2025", "local inference", "Caldova"], description: "Combine SQL Server 2025 and Foundry Local in the synthetic Caldova transfer-center demo." },
-      { title: "SQL Server 2022", path: "sqlserver2022/readme.md", platform: "SQL Server", category: "Query performance & indexing", related: ["Deployment & data integration", "Security", "Application development"], tags: ["SQL Server 2022", "IQP", "Azure", "ledger", "object storage", "T-SQL"], description: "Explore intelligent query processing, Azure integration, ledger, object storage, and T-SQL." },
-      { title: "SQL Server 2025", path: "sqlserver2025/readme.md", platform: "SQL Server", category: "Application development", related: ["AI & intelligent applications", "Query performance & indexing", "Transactions & engine internals"], tags: ["SQL Server 2025", "embeddings", "vector search", "JSON", "regex", "optimized locking"], description: "Discover AI embeddings, vector search, JSON, regex, optimized locking, and engine capabilities." },
-      { title: "SQL Versioning", path: "sqlversioning/README.md", platform: "SQL Server", category: "Transactions & engine internals", related: ["Query performance & indexing"], tags: ["blocking", "RCSI", "Snapshot isolation", "ADR", "PVS", "optimized locking"], description: "See blocking, RCSI, Snapshot isolation, version chains, ADR cleanup, and optimized locking in action." },
-      { title: "Start & Grow Hyperscale", path: "startandgrowhyperscale/README.md", platform: "Azure SQL", category: "Availability & scale", related: ["Application development"], tags: ["serverless", "elastic pools", "cross-database queries", "scheduling"], description: "Take a scheduling app from serverless to elastic pools and native cross-database queries." },
-      { title: "Ward General Hospital", path: "wardgeneral/readme.md", platform: "Azure SQL", category: "Application development", related: ["AI & intelligent applications", "Security", "Availability & scale", "Query performance & indexing"], tags: ["Hyperscale", "Blazor", "SQL AI", "RLS", "failover", "observability"], description: "Follow a cumulative Hyperscale app through Blazor, SQL AI, security, observability, scaling, and tuning." },
-      { title: "SQL Server to Fabric Lakehouse", path: "sqlserver2022/microsoftfabricsqlserver2022/readme.md", platform: "SQL Server / Microsoft Fabric", category: "Deployment & data integration", tags: ["SQL Server 2022", "OneLake", "shortcuts", "Parquet", "Power BI"], status: "Historical walkthrough: revalidate current Fabric UI, prerequisites, and permissions.", description: "Archive sales data to Azure Storage, access it from SQL Server, and analyze it in a Fabric Lakehouse." },
-      { title: "SQL Server 2025 Fabric Mirroring", repositoryPath: "books/sql2025book/ch8 - Fabric Mirroring/", platform: "SQL Server / Microsoft Fabric", category: "Deployment & data integration", tags: ["SQL Server 2025", "mirroring", "change feed", "book companion"], status: "Book companion scripts, not a standalone setup guide. Database preparation alters schema; read the chapter first.", description: "Find the database preparation, data changes, and change-feed status scripts for the Fabric Mirroring chapter." },
-      { title: "SQL Server Extension for Azure", path: "sqlserver2022/azurearc/readme.md", platform: "SQL Server", category: "Deployment & data integration", tags: ["SQL Server 2022", "Azure Arc", "hybrid", "permissions"], status: "Historical setup scripts: revalidate current tooling and role requirements.", description: "Prepare Azure-connected SQL Server installation prerequisites and scoped role permissions." },
-      { title: "SQL Server to Managed Instance Link", path: "sqlserver2022/milinkdr/readme.md", platform: "SQL Server / Azure SQL", category: "Availability & scale", tags: ["SQL Server 2022", "Managed Instance", "hybrid", "disaster recovery", "replication"], status: "Historical walkthrough: revalidate current version compatibility, prerequisites, and service support.", description: "Follow a SQL Server to Azure SQL Managed Instance link and disaster-recovery exercise." }
-    ];
-    const areaPaths = {
-      "SQL + AI": [
-        "azuresqlai/readme.md", "caldovaevidenceagent/README.md", "caldovaresearch/README.md",
-        "sqldbcontainer/README.md", "sqllocal/README.md", "sqlserver2025/readme.md", "wardgeneral/readme.md"
-      ],
-      "Inside SQL": [
-        "auto_index_compaction/readme.md", "debugging_sql/readme.md", "handsfreeindexing/README.md",
-        "insidetlog/readme.md", "insidewaitslatchesspinlocks/readme.md",
-        "insidewaitslatchesspinlocks_workshop/readme.md", "securescaleabledbapp/readme.md",
-        "sqlbyexample/readme.md", "sqlserver2022/readme.md", "sqlserver2025/readme.md",
-        "sqlversioning/README.md", "wardgeneral/readme.md"
-      ],
-      "Build locally": [
-        "adventureworks/readme.md", "debugging_sql/readme.md", "insidetlog/readme.md",
-        "insidewaitslatchesspinlocks/readme.md", "insidewaitslatchesspinlocks_workshop/readme.md",
-        "polybase/readme.md", "sqlbyexample/readme.md", "sqldbcontainer/README.md",
-        "sqllinux/readme.md", "sqllocal/README.md", "sqlserver2022/readme.md",
-        "sqlserver2025/readme.md", "sqlversioning/README.md"
-      ],
-      "Cloud & Fabric": [
-        "adventureworks/readme.md", "auto_index_compaction/readme.md", "azuresqlai/readme.md",
-        "caldovaevidenceagent/README.md", "caldovaresearch/README.md", "handsfreeindexing/README.md",
-        "insidewaitslatchesspinlocks/readme.md", "insidewaitslatchesspinlocks_workshop/readme.md",
-        "polybase/readme.md", "powerappssql/readme.md", "securescaleabledbapp/readme.md",
-        "sqlserver2022/readme.md", "startandgrowhyperscale/README.md", "wardgeneral/readme.md",
-        "sqlserver2022/microsoftfabricsqlserver2022/readme.md", "books/sql2025book/ch8 - Fabric Mirroring/",
-        "sqlserver2022/azurearc/readme.md", "sqlserver2022/milinkdr/readme.md"
-      ]
-    };
-    const search = document.getElementById("search");
-    const area = document.getElementById("area");
-    const platform = document.getElementById("platform");
-    const cards = document.getElementById("cards");
-    const filters = [...document.querySelectorAll("[data-topic]")];
-    let topic = "all";
-    function render() {
-      const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-      const matches = examples.filter(example => {
-        const areas = Object.keys(areaPaths).filter(name => areaPaths[name].includes(example.repositoryPath || example.path));
-        const text = [example.title, example.description, example.platform, example.category, ...areas, ...(example.related || []), ...example.tags].join(" ").toLowerCase();
-        return terms.every(term => text.includes(term)) &&
-          (area.value === "all" || areas.includes(area.value)) &&
-          (platform.value === "all" || example.platform.includes(platform.value)) &&
-          (topic === "all" || example.category === topic || (example.related || []).includes(topic));
-      });
-      cards.replaceChildren(...matches.map(createExampleRow));
-      document.getElementById("results").textContent = terms.length === 0 && area.value === "all" && platform.value === "all" && topic === "all"
-        ? "All examples"
-        : `${matches.length} matching ${matches.length === 1 ? "collection" : "collections"}`;
-      document.getElementById("empty").hidden = matches.length > 0;
-    }
-    function createExampleRow(example) {
-        const article = document.createElement("details");
-        article.className = "example";
-        const summary = document.createElement("summary");
-        const title = document.createElement("span");
-        title.className = "example-title";
-        title.textContent = example.title;
-        const tag = document.createElement("span");
-        tag.className = "tag";
-        tag.textContent = example.category;
-        const label = document.createElement("span");
-        label.className = "example-platform";
-        label.textContent = example.platform;
-        summary.append(title, tag, label);
-        const content = document.createElement("div");
-        content.className = "example-content";
-        const description = document.createElement("p");
-        description.textContent = example.description;
-        const link = document.createElement("a");
-        link.textContent = "Open example \u2197";
-        const repositoryPath = example.repositoryPath || "examples/" + example.path;
-        const route = repositoryPath.endsWith("/") ? "tree" : "blob";
-        link.href = "https://github.com/rgward/bobsql/" + route + "/bw/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
-        link.setAttribute("aria-label", "Open " + example.title + " on GitHub");
-        const tags = document.createElement("p");
-        tags.textContent = "Tags: " + example.tags.join(", ");
-        content.append(description, tags);
-        const areaLabel = document.createElement("p");
-        areaLabel.textContent = "Areas: " + Object.keys(areaPaths).filter(name =>
-          areaPaths[name].includes(example.repositoryPath || example.path)).join("; ");
-        content.append(areaLabel);
-        if (example.status) {
-          const status = document.createElement("p");
-          status.textContent = example.status;
-          content.append(status);
-        }
-        if (example.related && example.related.length > 0) {
-          const related = document.createElement("p");
-          related.textContent = "Also covers: " + example.related.join("; ");
-          content.append(related);
-        }
-        content.append(link);
-        article.append(summary, content);
-        return article;
-    }
-    const cloudEntries = examples.filter(example =>
-      areaPaths["Cloud & Fabric"].includes(example.repositoryPath || example.path));
-    const fabricEntries = cloudEntries.filter(example => example.platform.includes("Microsoft Fabric"));
-    const azureEntries = cloudEntries.filter(example => example.platform === "Azure SQL");
-    const hybridEntries = cloudEntries.filter(example =>
-      !fabricEntries.includes(example) && !azureEntries.includes(example));
-    document.getElementById("fabric-examples").replaceChildren(...fabricEntries.map(createExampleRow));
-    document.getElementById("cloud-examples").replaceChildren(...azureEntries.map(createExampleRow));
-    document.getElementById("hybrid-examples").replaceChildren(...hybridEntries.map(createExampleRow));
-    search.addEventListener("input", render);
-    area.addEventListener("change", render);
-    platform.addEventListener("change", render);
-    filters.forEach(button => button.addEventListener("click", () => {
-      topic = button.dataset.topic;
-      filters.forEach(filter => filter.setAttribute("aria-pressed", String(filter === button)));
-      render();
-    }));
-    document.getElementById("reset").addEventListener("click", () => {
-      search.value = "";
-      area.value = "all";
-      platform.value = "all";
-      topic = "all";
-      filters.forEach(filter => filter.setAttribute("aria-pressed", String(filter.dataset.topic === "all")));
-      render();
-    });
-    document.querySelectorAll("[data-area]").forEach(link => {
-      link.addEventListener("click", () => {
-        search.value = "";
-        platform.value = "all";
-        area.value = link.dataset.area;
-        topic = "all";
-        filters.forEach(filter => filter.setAttribute("aria-pressed", String(filter.dataset.topic === topic)));
-        render();
-      });
-    });
-    const themeButton = document.getElementById("theme");
-    function updateThemeLabel() {
-      themeButton.textContent = document.documentElement.dataset.theme === "dark" ? "Light mode" : "Dark mode";
-    }
-    themeButton.addEventListener("click", () => {
-      document.documentElement.dataset.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-      updateThemeLabel();
-    });
-    updateThemeLabel();
-    render();
-  </script>
+  <div class="wrap"><footer><span><strong>BobSQL.</strong> Learn the query. Understand the engine.</span><div><a href="https://github.com/rgward/bobsql/blob/bw/LICENSE">MIT License</a><a href="https://github.com/rgward/bobsql/blob/bw/SECURITY.md">Security</a></div></footer></div>
 </body>
 </html>

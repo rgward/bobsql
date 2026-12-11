@@ -9,9 +9,14 @@ Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
   [.github/workflows/pages.yml](.github/workflows/pages.yml).
 - Keep the Cowboys-themed homepage, existing examples, original demo paths,
   search/filter behavior, and bevelled clickable controls.
-- Keep the intro compact: BobSQL, a short description, and top buttons for
-  **File a bug** and **Vote on an idea**. Duplicate intro navigation links and
-  the promotional side panel have been removed.
+- The homepage is a compact launcher: one top bar (BobSQL, GitHub,
+  **File a bug**, **Vote on an idea**, theme), then Fix SQL with Bob, Explore
+  examples, and Books. No duplicate navigation or full catalog on the homepage.
+- Four example-area cards open `site/examples.html?area=...`, prefiltered.
+  The separate catalog preserves all records and search/topic/platform filters.
+  Cloud & Fabric uses that same catalog, not a second detailed listing.
+  Shared `site.css` and `theme.js` preserve the Cowboys styling and theme across
+  pages. No build or dependencies are required.
 - Fix SQL with Bob now has two compact buttons: **Labs** and **Skills**.
   They open `troubleshoot/readme.md#user-content-labs` and
   `#user-content-skills`, where all categories
