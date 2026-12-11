@@ -1,5 +1,10 @@
 # BobSQL website draft
 
+The compact intro contains BobSQL, a one-line description, and two top buttons:
+**File a bug** and **Vote on an idea**. The area cards provide navigation without
+duplicate intro links or a promotional side panel. Both action buttons remain
+visible on mobile.
+
 Fix SQL with Bob has two buttons: **Labs** and **Skills**. Each opens the matching
 section of the [repository troubleshooting catalog](../troubleshoot/readme.md),
 where all current categories and direct lab/skill links are listed. Short,
