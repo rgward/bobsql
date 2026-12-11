@@ -5,6 +5,8 @@ The homepage is a compact launcher, not the full example catalog:
 - One top bar contains BobSQL, GitHub, **File a bug**, **Vote on an idea**, and
   the theme toggle. Controls wrap on mobile rather than disappearing.
 - **Fix SQL with Bob** offers Labs and Skills, with brief supported examples.
+  It sits alongside **Explore examples** at the top on desktop so both sets of
+  buttons are visible together; the sections stack on tablet and mobile.
 - **Explore examples** has four areas: SQL + AI, Inside SQL, Build locally, and
   Cloud & Fabric. Each opens [examples.html](examples.html) with its `area`
   query parameter preselected. Browse all examples opens the unfiltered catalog.

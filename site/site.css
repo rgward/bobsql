@@ -131,6 +131,14 @@ footer div { display: flex; flex-wrap: wrap; gap: 24px; }
 .troubleshooting-path { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr); align-items: center; gap: 24px; }
 .path-examples { margin: 0; color: var(--cp-text-muted); font-size: 14px; }
 .path-examples strong { color: var(--cp-text); }
+.home-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.home-actions > section { min-width: 0; border-top: 1px solid var(--cp-border); padding-top: 16px; }
+.home-actions .section-heading { align-items: start; flex-direction: column; gap: 12px; }
+.home-actions .featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-actions .troubleshooting-path { grid-template-columns: minmax(140px, 1fr) minmax(0, 1.4fr); gap: 16px; }
+.home-actions .path-examples { font-size: 12px; }
+@media (max-width: 900px) { .home-actions { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 650px) { .home-actions .troubleshooting-path, .home-actions .featured { grid-template-columns: 1fr; } }
 @media (max-width: 650px) { .troubleshooting-path { grid-template-columns: 1fr; gap: 8px; } .nav-tile { padding: 16px 12px; } .symptom { padding: 14px; } }
 html[data-theme="dark"] header { background: var(--cp-cowboys-blue); border-bottom: 3px solid var(--cp-cowboys-silver); }
 html[data-theme="dark"] header a:hover { color: var(--cp-cowboys-white); text-decoration: underline; }
