@@ -7,7 +7,6 @@
   const conference = document.getElementById("deck-conference");
   const year = document.getElementById("deck-year");
   const results = document.getElementById("deck-results");
-  const matches = document.getElementById("deck-matches");
   const count = document.getElementById("deck-count");
   const fallback = document.querySelector(".deck-fallback");
   const normalize = value => value.toLocaleLowerCase().normalize("NFKC");
@@ -31,7 +30,7 @@
     populate(year, decks.map(deck => deck.year), true);
     for (const deck of decks) {
       deck.searchText = normalize([deck.title, deck.filename, deck.conference, deck.year,
-        deck.description, ...deck.technologies, ...deck.slides.map(slide => slide.text)].join(" "));
+        deck.description, deck.sourceFolder, ...deck.technologies].join(" "));
     }
     query.value = new URLSearchParams(location.search).get("q") || "";
     const render = () => {
@@ -42,42 +41,22 @@
         (!year.value || deck.year === year.value) &&
         terms.every(term => deck.searchText.includes(term)));
       results.replaceChildren();
-      matches.replaceChildren();
       count.textContent = `${visible.length} of ${decks.length} presentations`;
       if (!visible.length) {
         results.append(element("p", "No matching presentations. Change a filter or reset.", "deck-empty"));
       }
       for (const deck of visible) {
-        const href = `decks/${deck.id}/`;
+        const card = element("article", null, "deck-card");
         const button = element("a", null, "deck-button");
         button.append(element("span", deck.title));
-        button.href = href;
+        button.href = deck.collectionUrl;
         button.title = `${deck.title} — ${deck.conference}, ${deck.year}`;
-        results.append(button);
-        if (!terms.length) continue;
-        const hits = deck.slides.filter(slide =>
-          terms.some(term => normalize(slide.text).includes(term)));
-        if (!hits.length) continue;
-        const group = element("section", null, "deck-hit");
-        const heading = element("h2");
-        const link = element("a", deck.title);
-        link.href = href;
-        heading.append(link);
-        group.append(heading);
-        for (const slide of hits.slice(0, 3)) {
-          const text = slide.text.replace(/\s+/g, " ");
-          const offset = Math.max(0, Math.min(...terms.map(term => normalize(text).indexOf(term))
-            .filter(index => index >= 0)) - 80);
-          const excerpt = (offset ? "..." : "") + text.slice(offset, offset + 260) +
-            (text.length > offset + 260 ? "..." : "");
-          const paragraph = element("p");
-          const citation = element("a", `Slide ${slide.number}`);
-          citation.href = `${href}#slide-${slide.number}`;
-          paragraph.append(citation, document.createTextNode(` — ${excerpt}`));
-          group.append(paragraph);
-        }
-        if (hits.length > 3) group.append(element("p", `${hits.length} matching slides; open the deck page for all slide text.`));
-        matches.append(group);
+        card.append(button, element("p", deck.description, "deck-description"));
+        const location = element("details", null, "deck-location");
+        location.append(element("summary", "Find original"),
+          element("p", `Folder: ${deck.sourceFolder || "Main collection"}\nFile: ${deck.filename}`));
+        card.append(location);
+        results.append(card);
       }
     };
     for (const control of [query, technology, conference, year]) {

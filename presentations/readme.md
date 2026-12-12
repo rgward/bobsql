@@ -3,7 +3,10 @@
 The public portal is published at
 <https://rgward.github.io/bobsql/presentations/> alongside the existing BobSQL
 homepage and examples. It uses MkDocs Material and static **keyword** search,
-not embeddings, semantic search, or an AI service.
+not embeddings, semantic search, or an AI service. Public results show only
+deck titles and short descriptions. There are no slide excerpts, slide
+citations, or generated slide-text pages; slide records are not included in
+the published catalog JSON. Search matches titles and deck metadata.
 
 The only approved source is <https://aka.ms/bobwardms>. `source.json` fixes
 the public collection and its folder boundary. The collector starts a new,
@@ -15,7 +18,7 @@ Microsoft account, Graph app registration, or access to the rest of OneDrive.
 
 - `inventory.json`: PPTX names, approved folder paths, stable item GUIDs, public
   app locations, sizes, and source revisions.
-- `catalog.json`: extracted visible slide-shape text in actual presentation
+- `catalog.json` (repository only): extracted visible slide-shape text in actual presentation
   order. Hidden slides retain their position in numbering but are excluded.
   Speaker notes, comments, embedded objects/files, masters/layouts, and document
   properties are not indexed. Hidden shapes/groups are excluded; text baked
@@ -29,11 +32,13 @@ Microsoft account, Graph app registration, or access to the rest of OneDrive.
   `annotations.json`, keyed by stable item GUID, can override `title`,
   `conference`, `year`, `technologies`, and `description`.
 
-All deck buttons have the same size and open a deck's slide-text page.
-Searching shows excerpts with real slide-number links. The sidebar's MkDocs
-search is also keyword-based. The main catalog combines keyword, technology,
+All deck buttons have the same size and open the public OneDrive collection.
+Each has a short topic/event sentence and a Find original disclosure with its
+exact folder and filename. Descriptions can be edited in `annotations.json`;
+the default sentence uses inferred technology labels and the collection name,
+not copied slide content. The main catalog combines keyword, technology,
 conference/collection, and year filters; Reset clears them all.
-Without JavaScript, the full presentation-link list and slide pages still work.
+Without JavaScript, the full presentation-link list still works.
 
 **Original-file limitation:** the collection is accessible without sign-in,
 and anonymous original downloads were verified through its public browser

@@ -96,12 +96,13 @@ class CatalogTests(unittest.TestCase):
     def records(self):
         return catalog_records({"presentations": [self.item]}, {"presentations": [self.deck]}, self.source, {})
 
-    def test_categories_real_slide_numbers_and_removal(self):
+    def test_categories_without_published_slides_and_removal(self):
         record = self.records()[0]
         self.assertEqual(record["year"], "2026")
         self.assertIn("Hyperscale", record["technologies"])
         self.assertIn("SQL + AI", record["technologies"])
-        self.assertEqual(record["slides"][0]["number"], 3)
+        self.assertNotIn("slides", record)
+        self.assertIn("presentation from SQLBits 2026.", record["description"])
         self.assertEqual(catalog_records({"presentations": []}, {"presentations": [self.deck]}, self.source, {}), [])
 
     def test_stale_content_and_out_of_scope_sources_fail(self):
@@ -118,7 +119,7 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.records()
 
-    def test_slide_markup_is_published_as_text_not_html(self):
+    def test_catalog_escapes_titles_and_never_publishes_slide_text(self):
         self.deck["slides"] = [{"number": 3, "text": '<img src=x onerror="alert(1)">'}]
         with tempfile.TemporaryDirectory() as temporary:
             data = Path(temporary)
@@ -130,11 +131,14 @@ class CatalogTests(unittest.TestCase):
                 (data / name).write_text(json.dumps(value), encoding="utf-8")
             with patch.object(portal, "DATA", data), patch.object(portal, "GENERATED", data / "generated"):
                 portal.build()
-            page = (data / "generated" / "decks" / self.item["id"] / "index.md").read_text(encoding="utf-8")
+            page = (data / "generated" / "index.md").read_text(encoding="utf-8")
             self.assertNotIn("<script>", page)
             self.assertNotIn("<img", page)
-            self.assertIn("&lt;img", page)
-            self.assertIn("{#slide-3}", page)
+            self.assertIn("&lt;script&gt;title", page)
+            self.assertNotIn("&lt;img", page)
+            self.assertFalse((data / "generated" / "decks").exists())
+            published = json.loads((data / "generated" / "assets" / "catalog.json").read_text(encoding="utf-8"))
+            self.assertNotIn("slides", published[0])
 
 
 if __name__ == "__main__":

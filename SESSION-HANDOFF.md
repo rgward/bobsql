@@ -46,7 +46,10 @@ with Bob; SQL Versioning remains in the searchable example catalog.
 
 The MkDocs Material portal, public collection inventory, visible-slide keyword
 index, four-quadrant homepage, and reviewed-refresh/build workflows are
-implemented. See `presentations/readme.md` for current setup, scope, and
+implemented. The user subsequently simplified the public portal: show deck
+titles and short descriptions only, no slide excerpts or slide-text pages.
+Published JSON excludes slide records; search matches deck metadata.
+See `presentations/readme.md` for current setup, scope, and
 limitations. Semantic search/chat are not implemented.
 
 The existing deck library is <https://aka.ms/bobwardms>.

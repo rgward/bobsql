@@ -61,16 +61,18 @@ def catalog_records(inventory, catalog, source, annotations):
             "conference": item["folder"].split("/")[0] or "General presentations",
             "year": year.group() if year else "Undated",
             "technologies": [name for name, pattern in TECHNOLOGIES.items() if re.search(pattern, searchable, re.I)],
-            "description": next((slide["text"][:240] for slide in slides if slide["text"]), ""),
+            "description": "",
             "collectionUrl": source["collectionUrl"], "sourceFolder": item["folder"],
             "revision": item["revision"],
-            "filename": item["filename"], "slides": slides, "indexed": deck is not None,
-            "hiddenSlidesExcluded": deck.get("hiddenSlidesExcluded", 0) if deck else 0,
+            "filename": item["filename"],
         }
         edits = annotations.get(item["id"], {})
         if set(edits) - {"title", "conference", "year", "technologies", "description"}:
             raise ValueError("Annotation contains unsupported fields")
         record.update(edits)
+        if not record["description"]:
+            topics = ", ".join(record["technologies"][:3]) or "SQL and data"
+            record["description"] = f"{topics} presentation from {record['conference']}."
         records.append(record)
     return sorted(records, key=lambda record: (record["title"].casefold(), record["conference"].casefold()))
 
@@ -90,53 +92,33 @@ def build():
     for filename in ("catalog.css", "catalog.js"):
         shutil.copyfile(DATA / "assets" / filename, assets / filename)
     (assets / "catalog.json").write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
-    indexed = sum(record["indexed"] for record in records)
     lines = [
         "# Presentations\n",
-        "Search Bob Ward's public decks by title, event, technology, or visible slide text.\n",
-        f"**{len(records)} decks; {indexed} with indexed slide text.** "
-        "Keyword search, not semantic search. Image-only text, speaker notes, comments, "
-        "hidden slides, and embedded files are not indexed. Original downloads stay in OneDrive.\n",
+        "Find Bob Ward's public decks by title, topic, conference, or year.\n",
+        f"**{len(records)} presentations.** Titles link to the public OneDrive collection; "
+        "use the folder and filename shown to find the original. OneDrive does not preserve individual deck links.\n",
         '<div id="deck-search" data-catalog="assets/catalog.json">',
         '<div class="deck-tools">',
-        '<label>Search decks and slides<input id="deck-query" type="search" placeholder="Try blocking, Hyperscale, or vector search"></label>',
+        '<label>Search presentations<input id="deck-query" type="search" placeholder="Try blocking, Hyperscale, or vector search"></label>',
         '<label>Technology<select id="deck-technology"><option value="">All technologies</option></select></label>',
         '<label>Conference / collection<select id="deck-conference"><option value="">All events and collections</option></select></label>',
         '<label>Year<select id="deck-year"><option value="">All years</option></select></label>',
         '</div><button id="deck-reset" type="button">Reset filters</button>',
         '<p id="deck-count" role="status" aria-live="polite">Loading presentation catalog...</p>',
-        '<div id="deck-results" class="deck-grid"></div><div id="deck-matches"></div></div>',
-        "<noscript>JavaScript is off. Browse the full list below; each deck also has a slide-text page.</noscript>\n",
+        '<div id="deck-results" class="deck-grid"></div></div>',
+        "<noscript>JavaScript is off. Browse the full list below.</noscript>\n",
         '<details class="deck-fallback"><summary>Browse all presentation links</summary><ul>',
     ]
     for record in records:
         title = html.escape(record["title"])
-        href = f"decks/{record['id']}/"
-        lines.append(f'<li><a href="{href}">{title}</a> &mdash; {html.escape(record["conference"])} ({record["year"]})</li>')
-        directory = GENERATED / "decks" / record["id"]
-        directory.mkdir(parents=True)
-        page = [
-            "---\ntitle: " + json.dumps(title, ensure_ascii=False) + "\n---\n",
-            f"<h1>{title}</h1>\n",
-            f'<p>{html.escape(record["conference"])} &middot; {record["year"]}</p>',
-            f'<p><a class="deck-original" href="{html.escape(record["collectionUrl"], quote=True)}">Open public OneDrive collection</a></p>',
-            f'<p>In the collection, open <strong>{html.escape(record["sourceFolder"] or "the main folder")}</strong>, '
-            'then choose the file below and use Download. OneDrive currently resets individual deep links to the collection.</p>',
-            f'<p>File: {html.escape(record["filename"])}</p>',
-            "<p>Extracted visible slide text only. Image-only slides may have no searchable text. "
-            "Slide numbers match the original deck; hidden slides are omitted.</p>\n",
-        ]
-        if not record["indexed"]:
-            page.append("Slide text has not been indexed for this deck yet.\n")
-        for slide in record["slides"]:
-            page.append(f"## Slide {slide['number']} {{#slide-{slide['number']}}}\n")
-            text = html.escape(slide["text"]).replace("\n", "<br>\n")
-            page.append(f"<p>{text}</p>\n" if text else "<p>No extractable visible text on this slide.</p>\n")
-        (directory / "index.md").write_text("\n".join(page), encoding="utf-8")
+        href = html.escape(record["collectionUrl"], quote=True)
+        lines.append(f'<li><a href="{href}">{title}</a> &mdash; {html.escape(record["description"])} '
+                     f'<br>Folder: {html.escape(record["sourceFolder"] or "Main collection")} '
+                     f'&middot; File: {html.escape(record["filename"])}</li>')
     lines.extend(["</ul></details>", "\n[BobSQL home](https://rgward.github.io/bobsql/) "
                   "&middot; [Original public collection](https://aka.ms/bobwardms)\n"])
     (GENERATED / "index.md").write_text("\n".join(lines), encoding="utf-8")
-    print(f"Generated {len(records)} presentation pages ({indexed} text-indexed)")
+    print(f"Generated catalog of {len(records)} presentations (no slide pages)")
 
 
 if __name__ == "__main__":

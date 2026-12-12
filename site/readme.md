@@ -13,8 +13,9 @@ The homepage is a compact launcher, not the full example catalog:
 - **Books** links directly to the SQL Hyperscale book site and repository
   companion material.
 - **Presentations** sits across from Books, completing four quadrants on
-  desktop. It opens the presentation catalog or submits a deck/slide keyword
-  search directly. All four sections stack on mobile.
+  desktop. It opens the presentation catalog or submits a title/topic keyword
+  search directly. Results show titles and short descriptions, not slides.
+  All four sections stack on mobile.
 
 The separate catalog preserves all example records, search, topic/area/platform
 filters, status notes, and direct source links. Each example is a compact,

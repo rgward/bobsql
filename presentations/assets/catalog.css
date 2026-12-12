@@ -6,14 +6,13 @@
 .deck-tools label:first-child { grid-column: 1 / -1; }
 .deck-tools input, .deck-tools select, #deck-reset { border: 1px solid var(--md-default-fg-color--lighter); border-radius: .4rem; padding: .6rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); min-width: 0; font: inherit; }
 #deck-reset { margin-top: .8rem; cursor: pointer; }
-.deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); grid-auto-rows: 100px; gap: .6rem; }
-.deck-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: .7rem; border: 1px solid #869397; border-radius: .4rem; font-weight: 650; font-size: .75rem; line-height: 1.3; overflow-wrap: anywhere; box-shadow: inset 0 2px 1px #ffffff66, inset 0 -3px 1px #041e4259, 0 3px 4px #041e4238; }
+.deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 1rem; }
+.deck-card { min-width: 0; }
+.deck-button { display: flex; height: 100px; align-items: center; justify-content: center; text-align: center; padding: .7rem; border: 1px solid #869397; border-radius: .4rem; font-weight: 650; font-size: .75rem; line-height: 1.3; overflow-wrap: anywhere; box-shadow: inset 0 2px 1px #ffffff66, inset 0 -3px 1px #041e4259, 0 3px 4px #041e4238; }
 .deck-button:hover { background: var(--md-code-bg-color); }
 .deck-button span { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-.deck-hit { margin-top: 1.5rem; border-top: 1px solid var(--md-default-fg-color--lighter); }
-.deck-hit h2 { font-size: 1rem; }
-.deck-hit p { font-size: .8rem; }
-.deck-original { display: inline-block; padding: .6rem 1rem; border: 1px solid #869397; border-radius: .4rem; }
+.deck-description, .deck-location { font-size: .7rem; overflow-wrap: anywhere; }
+.deck-location p { white-space: pre-line; }
 #deck-count { font-size: .75rem; }
 .md-typeset :focus-visible { outline: 3px solid var(--md-accent-fg-color); outline-offset: 3px; }
 @media (max-width: 650px) { .deck-tools { grid-template-columns: minmax(0, 1fr); } }
