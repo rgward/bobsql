@@ -4,6 +4,22 @@
 .deck-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
 .deck-tools label { display: flex; flex-direction: column; font-size: .75rem; gap: .3rem; min-width: 0; }
 .deck-tools label:first-child { grid-column: 1 / -1; }
+.deck-tools .deck-semantic, .deck-tools .deck-note { grid-column: 1 / -1; }
+.deck-tools label.deck-semantic { flex-direction: row; align-items: center; gap: .5rem; font-size: .8rem; font-weight: 650; }
+.deck-semantic input { width: auto; padding: 0; }
+.deck-note { margin: 0; font-size: .7rem; }
+.deck-note:empty { display: none; }
+.deck-heading { margin: 1.4rem 0 .2rem; }
+.deck-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1rem; }
+.deck-actions button { border: 1px solid var(--md-default-fg-color--lighter); border-radius: .4rem; padding: .6rem 1rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); font: inherit; font-weight: 650; cursor: pointer; }
+.deck-actions button:hover { background: var(--md-code-bg-color); }
+.deck-actions button[hidden] { display: none; }
+.md-typeset ol.deck-recent-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.md-typeset ol.deck-recent-list > li.deck-recent-item { margin: 0; display: grid; gap: .3rem; padding: .7rem .9rem; border: 1px solid #869397; border-radius: .4rem; }
+.deck-recent-title { font-weight: 650; overflow-wrap: anywhere; }
+.deck-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+.deck-chip { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 1rem; padding: .05rem .6rem; font-size: .68rem; }
+.deck-event { font-size: .7rem; color: var(--md-default-fg-color--light); }
 .deck-tools input, .deck-tools select, #deck-reset { border: 1px solid var(--md-default-fg-color--lighter); border-radius: .4rem; padding: .6rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); min-width: 0; font: inherit; }
 #deck-reset { margin-top: .8rem; cursor: pointer; }
 .deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 1rem; }

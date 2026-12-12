@@ -2,11 +2,12 @@
 
 The public portal is published at
 <https://rgward.github.io/bobsql/presentations/> alongside the existing BobSQL
-homepage and examples. It uses MkDocs Material and static **keyword** search,
-not embeddings, semantic search, or an AI service. Public results show only
-deck titles and short descriptions. There are no slide excerpts, slide
-citations, or generated slide-text pages; slide records are not included in
-the published catalog JSON. Search matches titles and deck metadata.
+homepage and examples. It uses MkDocs Material. The page opens on the **10 most recently updated decks**
+(title, up to three category chips, event, and the OneDrive modified date) and offers
+keyword search, filters, and an opt-in **Search by meaning (vector search)** mode.
+Public results show only deck titles and short descriptions. There are no slide
+excerpts, slide citations, or generated slide-text pages; slide records are not
+included in the published catalog JSON.
 
 The only approved source is <https://aka.ms/bobwardms>. `source.json` fixes
 the public collection and its folder boundary. The collector starts a new,
@@ -115,6 +116,31 @@ data as workflow artifacts or caches.
 
 Removing a source deck removes it from the next reviewed site/search build.
 Git history, browser caches, and already-downloaded copies cannot be retracted.
-Semantic search and grounded chat are later phases requiring a separate backend,
-validated slide citations, insufficient-evidence behavior, rate/cost limits,
-and credentials kept off GitHub Pages.
+## Search by meaning (vector search)
+
+mbeddings.json holds one 384-dimension int8 vector per deck, computed with
+Xenova/all-MiniLM-L6-v2 (q8) from the title, metadata, and slide titles (slide
+text is never published). The build rejects missing, stale, or wrong-model
+vectors and publishes them as ectors.json. When a visitor ticks the box, the
+browser loads transformers.js (jsDelivr) and the model (Hugging Face, about
+25 MB, cached afterward), embeds the query locally, and ranks decks by cosine
+similarity plus a small boost for keyword matches. The query never leaves the
+browser; there is no backend, credential, or cost. If loading fails, search falls
+back to keywords.
+
+Refresh vectors after the catalog changes (the refresh workflow does this):
+
+```powershell
+npm ci --prefix scripts/presentations
+node scripts\presentations\embed.mjs
+python scripts\presentations\build.py
+```
+
+"Most recent" uses the OneDrive listing's modified time (modified in
+inventory.json). Categories are inferred from the title, file name, folder,
+and slide titles.
+
+Grounded chat remains a later phase requiring a separate backend, validated
+slide citations, insufficient-evidence behavior, rate/cost limits, and
+credentials kept off GitHub Pages. A "most viewed" list would need a view
+counter service and is not implemented.

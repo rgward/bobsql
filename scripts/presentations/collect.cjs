@@ -120,6 +120,7 @@ async function collect() {
             id: row.UniqueId.replace(/[{}]/g, "").toLowerCase(), filename: row.FileLeafRef,
             folder: folder.slice(source.root.length + 1), sourceUrl: publicUrl(row.FileRef),
             revision: row[".etag"], size: Number(row.File_x0020_Size),
+            modified: row["Modified."],
             metadataUrl: item.href
           });
         }

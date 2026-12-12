@@ -12,7 +12,8 @@ Saved December 12, 2026. Continue on branch `bw` in `rgward/bobsql`.
 - The latest user direction is: **"I don't need the presentation search to
   show slides. We just need to list the deck titles and maybe short sentence."**
   Preserve that simplification. Do not restore slide excerpts, citations,
-  slide pages, or semantic/chat features without a new request.
+  slide pages, or grounded chat without a new request. (Update: the user later
+  asked for a recent-10 list and vector search; both are now implemented.)
 - All 326 public decks have repository-side extracted records. The published
   catalog contains titles, short descriptions, and metadata only, not slides.
   Search matches title, filename, description, folder, technology, event, and
@@ -79,7 +80,11 @@ implemented. The user subsequently simplified the public portal: show deck
 titles and short descriptions only, no slide excerpts or slide-text pages.
 Published JSON excludes slide records; search matches deck metadata.
 See `presentations/readme.md` for current setup, scope, and
-limitations. Semantic search/chat are not implemented.
+limitations. The portal now opens on the 10 most recently updated decks
+and has opt-in in-browser vector search (precomputed presentations/embeddings.json,
+refreshed by the refresh workflow). Grounded chat is not implemented. The user also
+suggested a 'top 10 most viewed' list from site stats; it needs a counter service
+(for example GoatCounter) and a privacy disclosure, and has not been started.
 
 The existing deck library is <https://aka.ms/bobwardms>.
 The user explicitly confirmed:
@@ -104,7 +109,8 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 - Use GitHub Pages with MkDocs Material for the presentation portal.
 - Extract slide text and approved metadata automatically.
 - Organize by technology, conference, and year.
-- Current scope is keyword search of deck titles and metadata, with short
+- Current scope is recent-10, keyword, and opt-in vector search over deck titles
+  and metadata, with short
   descriptions. Earlier semantic search/chat and slide-citation proposals
   are superseded for the public UI and are not active requirements.
 - Link downloads to the original OneDrive files; visitors must not need to
@@ -134,7 +140,8 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 6. Phase two: automate approved-source change detection and reviewed index
    updates. Keep temporary PPTX downloads out of Git, logs, caches, and
    published artifacts. Add a CI guard against PPTX commits.
-7. Semantic search/chat are deferred ideas, not authorized next steps.
+7. Grounded chat remains a deferred idea, not an authorized next step. Vector
+   search is implemented; a most-viewed list awaits a decision on a counter service.
 8. Support removal from the site and future AI index; previously published
    copies cannot be guaranteed retractable.
 

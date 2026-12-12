@@ -1,3 +1,5 @@
+import base64
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -88,13 +90,22 @@ class CatalogTests(unittest.TestCase):
     def setUp(self):
         self.source = {"root": "/approved", "share": "public-share", "collectionUrl": "https://aka.ms/bobwardms"}
         self.item = {"id": "12345678-1234-1234-1234-123456789abc", "filename": "Demo.pptx",
-                     "folder": "SQLBits 2026", "revision": "v1",
+                     "folder": "SQLBits 2026", "revision": "v1", "modified": "2026-03-01T10:00:00Z",
                      "sourceUrl": "https://onedrive.live.com/?id=%2Fapproved%2Fdeck.pptx&redeem=public-share"}
         self.deck = {**self.item, "title": "<script>title</script>",
-                     "slides": [{"number": 3, "text": "Azure SQL Hyperscale vector search"}]}
+                     "slides": [{"number": 1, "text": "Cover\nBob Ward"},
+                                {"number": 3, "text": "Azure SQL Hyperscale vector search\nbody text"}]}
 
     def records(self):
         return catalog_records({"presentations": [self.item]}, {"presentations": [self.deck]}, self.source, {})
+
+    def embeddings(self, **changes):
+        records = self.records()
+        texts = portal.embedding_documents(records, {"presentations": [self.deck]})
+        vectors = {id: {"sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                        "vector": base64.b64encode(bytes(portal.EMBEDDING_MODEL["dimensions"])).decode()}
+                   for id, text in texts.items()}
+        return {**portal.EMBEDDING_MODEL, "scale": 127, "vectors": vectors, **changes}
 
     def test_categories_without_published_slides_and_removal(self):
         record = self.records()[0]
@@ -104,6 +115,43 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn("slides", record)
         self.assertIn("presentation from SQLBits 2026.", record["description"])
         self.assertEqual(catalog_records({"presentations": []}, {"presentations": [self.deck]}, self.source, {}), [])
+
+    def test_categories_come_from_slide_titles_not_body_text(self):
+        self.deck["slides"] = [{"number": 1, "text": "Cover\nKubernetes Fabric vectors everywhere"},
+                               {"number": 2, "text": "Agenda\nAzure SQL Hyperscale internals"}]
+        self.assertEqual(self.records()[0]["technologies"], [])
+        self.deck["slides"][1]["text"] = "Hyperscale\nbody"
+        self.assertEqual(self.records()[0]["technologies"], ["Hyperscale"])
+
+    def test_most_recently_modified_decks_come_first(self):
+        older = {**self.item, "id": "22345678-1234-1234-1234-123456789abc", "filename": "Older.pptx",
+                 "modified": "2025-01-01T00:00:00Z"}
+        newest = {**self.item, "id": "32345678-1234-1234-1234-123456789abc", "filename": "Newest.pptx",
+                  "modified": "2026-11-19T23:04:45Z"}
+        extracted = [{**deck, "title": deck["filename"], "slides": []} for deck in (older, newest)]
+        records = catalog_records({"presentations": [older, self.item, newest]}, {"presentations": extracted},
+                                  self.source, {})
+        self.assertEqual([record["updated"] for record in records], ["2026-11-19", "2026-03-01", "2025-01-01"])
+        self.item["modified"] = "yesterday"
+        with self.assertRaises(ValueError):
+            self.records()
+
+    def test_embeddings_must_match_current_text_and_model(self):
+        catalog = {"presentations": [self.deck]}
+        vectors = portal.verified_vectors(self.records(), catalog, self.embeddings())
+        self.assertEqual(list(vectors), [self.item["id"]])
+        stale = self.embeddings()
+        stale["vectors"][self.item["id"]]["sha256"] = "0" * 64
+        with self.assertRaises(ValueError):
+            portal.verified_vectors(self.records(), catalog, stale)
+        with self.assertRaises(ValueError):
+            portal.verified_vectors(self.records(), catalog, self.embeddings(model="another/model"))
+        with self.assertRaises(ValueError):
+            portal.verified_vectors(self.records(), catalog, self.embeddings(vectors={}))
+        short = self.embeddings()
+        short["vectors"][self.item["id"]]["vector"] = base64.b64encode(b"\0").decode()
+        with self.assertRaises(ValueError):
+            portal.verified_vectors(self.records(), catalog, short)
 
     def test_stale_content_and_out_of_scope_sources_fail(self):
         self.deck["revision"] = "old"
@@ -120,14 +168,15 @@ class CatalogTests(unittest.TestCase):
             self.records()
 
     def test_catalog_escapes_titles_and_never_publishes_slide_text(self):
-        self.deck["slides"] = [{"number": 3, "text": '<img src=x onerror="alert(1)">'}]
+        self.deck["slides"] = [{"number": 3, "text": '<img src=x onerror="alert(1)">\nsecret slide title'}]
         with tempfile.TemporaryDirectory() as temporary:
             data = Path(temporary)
             (data / "assets").mkdir()
             for name in ("catalog.css", "catalog.js"):
                 (data / "assets" / name).write_text("", encoding="utf-8")
             for name, value in (("source.json", self.source), ("inventory.json", {"presentations": [self.item]}),
-                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {})):
+                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {}),
+                                ("embeddings.json", self.embeddings())):
                 (data / name).write_text(json.dumps(value), encoding="utf-8")
             with patch.object(portal, "DATA", data), patch.object(portal, "GENERATED", data / "generated"):
                 portal.build()
@@ -139,6 +188,9 @@ class CatalogTests(unittest.TestCase):
             self.assertFalse((data / "generated" / "decks").exists())
             published = json.loads((data / "generated" / "assets" / "catalog.json").read_text(encoding="utf-8"))
             self.assertNotIn("slides", published[0])
+            vectors = (data / "generated" / "assets" / "vectors.json").read_text(encoding="utf-8")
+            self.assertIn(self.item["id"], vectors)
+            self.assertNotIn("secret slide title", vectors + json.dumps(published))
 
 
 if __name__ == "__main__":
