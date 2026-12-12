@@ -1,6 +1,35 @@
 # BobSQL continuation handoff
 
-Saved December 10, 2026. Continue on branch `bw` in `rgward/bobsql`.
+Saved December 12, 2026. Continue on branch `bw` in `rgward/bobsql`.
+
+## Latest saved state
+
+- Website/catalog implementation is committed and published:
+  `38ac3d7` added the presentation catalog; `ad9707a` simplified it to titles
+  and short descriptions. This handoff is the subsequent documentation commit.
+- Live homepage: <https://rgward.github.io/bobsql/>.
+  Live presentations: <https://rgward.github.io/bobsql/presentations/>.
+- The latest user direction is: **"I don't need the presentation search to
+  show slides. We just need to list the deck titles and maybe short sentence."**
+  Preserve that simplification. Do not restore slide excerpts, citations,
+  slide pages, or semantic/chat features without a new request.
+- All 326 public decks have repository-side extracted records. The published
+  catalog contains titles, short descriptions, and metadata only, not slides.
+  Search matches title, filename, description, folder, technology, event, and
+  year. Technology/event/year filters combine; Reset clears all.
+- Uniform title buttons link to the public OneDrive collection. Each result
+  has a short topic/event sentence and a **Find original** disclosure with
+  the exact folder and filename. Default descriptions are metadata-derived,
+  not prose summaries of the slides; reviewed overrides belong in
+  `presentations/annotations.json`.
+- Light mode remains the homepage default. Desktop quadrants are Fix SQL
+  with Bob / Explore examples above Books / Presentations; mobile stacks.
+- The latest changes passed 10 focused Python tests, strict MkDocs builds,
+  JavaScript syntax checks, and fresh-browser local/live checks for 326
+  results, search/reset, mobile layout, and absence of slide pages/excerpts.
+  GitHub Pages deployment `48903798863` succeeded for `ad9707a`.
+- No implementation task is currently underway. Continue with the user's
+  next requested refinement, preserving the approved simple catalog.
 
 ## Current website and troubleshooting
 
@@ -75,8 +104,9 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 - Use GitHub Pages with MkDocs Material for the presentation portal.
 - Extract slide text and approved metadata automatically.
 - Organize by technology, conference, and year.
-- Support keyword and semantic search, followed by grounded conversational
-  answers with presentation and slide-number citations.
+- Current scope is keyword search of deck titles and metadata, with short
+  descriptions. Earlier semantic search/chat and slide-citation proposals
+  are superseded for the public UI and are not active requirements.
 - Link downloads to the original OneDrive files; visitors must not need to
   sign in.
 - Use GitHub Actions for indexing and publishing.
@@ -98,22 +128,57 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 4. Start with visible slide text. Exclude speaker notes, comments, hidden
    slides, embedded files, and incidental metadata by default.
    Review extracted content changes before publication.
-5. Phase one: verify source access with a small sample, then ship catalog,
-   filters, slide-text keyword search, slide anchors, and verified public
-   download links. MkDocs built-in search is keyword, not semantic.
+5. The published catalog now lists titles and short descriptions with metadata
+   filters. Do not generate slide pages or publish slide records. Original
+   collection navigation is verified; stable per-file links remain unresolved.
 6. Phase two: automate approved-source change detection and reviewed index
    updates. Keep temporary PPTX downloads out of Git, logs, caches, and
    published artifacts. Add a CI guard against PPTX commits.
-7. Phase three: add semantic search and chat over the same slide records.
-   Use a separate backend, evidence-grounded answers, validated citations,
-   insufficient-evidence responses, rate limits, and cost controls.
+7. Semantic search/chat are deferred ideas, not authorized next steps.
 8. Support removal from the site and future AI index; previously published
    copies cannot be guaranteed retractable.
 
 ## Resume on another computer
 
 Fetch and switch to `bw`, then fast-forward from `origin/bw` after preserving
-any local work. Read this file and [site/readme.md](site/readme.md).
+any local work:
+
+```powershell
+git fetch origin
+git switch bw
+git pull --ff-only origin bw
+```
+
+If `bw` does not exist locally, use `git switch --track origin/bw` instead.
+Do not overwrite local changes or force a divergent branch.
+Start a new Copilot chat in the repository with:
+
+> Read SESSION-HANDOFF.md and presentations/readme.md. Continue our BobSQL
+> website work from the saved state on bw. Keep presentation results to deck
+> titles and short descriptions, without slides.
+
+Read this file, [site/readme.md](site/readme.md), and
+[presentations/readme.md](presentations/readme.md).
 The original chat transcript remains in the originating Copilot session;
 this committed handoff carries the design decisions across computers.
 Machine-specific `bobsql.code-workspace` changes are intentionally excluded.
+
+## Remaining limitations, not current tasks
+
+- Stable anonymous per-deck links are unresolved: deep links reset to the
+  collection, while standalone document links request sign-in. Keep the
+  truthful collection link and folder/file instructions.
+- Reviewed refresh automation exists in
+  `.github/workflows/presentation-refresh.yml`, but GitHub discovers manual
+  and scheduled workflows from default branch `main`; this work is on `bw`.
+  It must reach `main` before that automation is available. Do not change the
+  default branch or merge unrelated changes automatically.
+- Source access uses a disposable unsigned-in Chrome profile, Node 22+ and
+  Python 3.11+. Collector reads bounded ZIP/slide XML byte ranges and reuses
+  unchanged revisions; never save or commit PPTX originals, browser tokens,
+  profiles, or temporary download links. Credential-looking assignments are
+  redacted and secret scans must pass before publication.
+- Presentation builds compose `site/presentations/` with the existing site in
+  one Pages artifact. Build from committed, reviewed records only.
+- A separate "SQL Server versions" example area was discussed but not
+  implemented; it is not an active request.
