@@ -11,6 +11,15 @@ Do not expose it publicly or use real patient data. Generated text is for
 demonstration and human review, not clinical use. The default local SQL
 connection trusts the server certificate; use validated TLS outside the lab.
 
+The RAG procedure uses the active `ai.ModelEndpoint` destination configured
+by database setup, not a URL supplied by the browser. Treat endpoint and
+credential configuration as administrator-only: runtime identities must not
+be able to insert, update, or delete those settings or alter the procedure.
+Verify effective database permissions before using a non-administrator
+runtime identity. HTTPS alone is not a destination allowlist; use explicit
+destination and outbound-network restrictions before broadening this demo's
+trust model.
+
 ## Source layout
 
 - [Data](Data/README.md): parameterized SQL and stored-procedure data access.

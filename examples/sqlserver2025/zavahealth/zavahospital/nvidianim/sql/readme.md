@@ -14,3 +14,13 @@ SQL Server 2025 must trust and resolve the configured TLS endpoint. Confirm
 model names and embedding dimensions match deployment. These tests make model
 calls; use synthetic inputs and privately supplied configuration. Do not treat
 a successful connectivity test as validation of the whole hospital scenario.
+
+The REST setup removes the legacy `public` grant in `FoundryLocalTest` and
+grants endpoint execution to the `NIMDemoEndpointCaller` role, initially with
+no members on a new installation. A database administrator must explicitly
+add any trusted non-sysadmin demo user; do not add application or untrusted
+users by default. Review existing role membership when rerunning setup.
+This permission allows arbitrary supported destinations, not just NIM.
+Use fixed-endpoint wrappers and outbound network restrictions before allowing
+less-trusted callers. Enabling the REST feature does not itself issue a request.
+The numbered test scripts use operator-configured, fixed HTTPS URLs.
