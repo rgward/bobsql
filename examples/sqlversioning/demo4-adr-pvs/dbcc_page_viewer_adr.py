@@ -6,16 +6,31 @@ Usage:
   python dbcc_page_viewer_adr.py
   Open http://localhost:5051 in browser
 
-Enter: server, database, file_id, page_id (or Find Row by AccountId)
+Configure the SQL server with --server at startup.
+Enter: database, file_id, page_id (or Find Row by AccountId)
 Shows formatted page contents with ADR version info highlighted.
 Runs on port 5051 so it can coexist with the tempdb page viewer on 5050.
 """
-from flask import Flask, current_app, render_template_string, request
+from flask import Flask, abort, current_app, render_template_string, request
 from html import escape
 from mssql_python import connect as mssql_connect
 import re
+import argparse
 
 app = Flask(__name__)
+app.config["VIEWER_SERVER"] = "localhost"
+
+
+@app.before_request
+def local_only():
+    if request.remote_addr not in ("127.0.0.1", "::1"):
+        abort(403, "This application is local-only.")
+    if request.host.split(":")[0] not in ("localhost", "127.0.0.1"):
+        abort(403, "Invalid local host.")
+    if request.method == "POST":
+        origin = request.headers.get("Origin")
+        if origin and origin != request.host_url.rstrip("/"):
+            abort(403, "Cross-origin execution is not allowed.")
 
 HTML_TEMPLATE = """
 <!DOCTYPE html>
@@ -162,7 +177,7 @@ HTML_TEMPLATE = """
     <form method="POST" class="form-row">
         <div class="form-group">
             <label>Server</label>
-            <input name="server" value="{{ server or 'localhost' }}" style="width:200px">
+            <input name="server" value="{{ server or 'localhost' }}" style="width:200px" readonly>
         </div>
         <div class="form-group">
             <label>Database</label>
@@ -212,10 +227,14 @@ HTML_TEMPLATE = """
 
 
 def get_connection(server, database, auth):
+    if server != current_app.config.get("VIEWER_SERVER", "localhost"):
+        raise ValueError("The SQL server is configured at startup.")
+    if database not in ("starswillwinthecup", "eaglesdontfly", "howboutthemcowboys"):
+        raise ValueError("Choose one of the three lab databases.")
     factory = current_app.config.get("VIEWER_CONNECTION")
     if factory is not None:
         return factory(database)
-    parts = [f"Server={server}", f"Database={database}", "Encrypt=no", "TrustServerCertificate=yes"]
+    parts = [f"Server={server}", f"Database={database}", "Encrypt=yes", "TrustServerCertificate=no"]
     if auth != 'sql':
         parts.append("Trusted_Connection=yes")
     conn = mssql_connect(";".join(parts))
@@ -919,7 +938,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                    'm_freeData', 'm_freeCnt', 'm_lsn', 'pminlen']:
             if f in page_header:
                 html_parts.append(f'<span class="field"><span class="field-label">{f}</span><br>'
-                                  f'<span class="field-value">{page_header[f]}</span></span>')
+                                  f'<span class="field-value">{escape(page_header[f])}</span></span>')
         html_parts.append('</div>')
 
     def render_slot(slot_num, sd):
@@ -942,7 +961,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
         parts.append(f'<div class="slot-header"><span class="slot-num">Slot {slot_num}</span>')
         for key in ['AccountId', 'Balance', 'AccountName']:
             if key in sd["fields"]:
-                parts.append(f' {key}={sd["fields"][key]}')
+                parts.append(f' {key}={escape(sd["fields"][key])}')
 
         if status_byte is not None:
             has_vp = bool(status_byte & 0x40)
@@ -994,8 +1013,8 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
             if fname in hide_fields:
                 continue
             display_val = fval
-            parts.append(f'<div class="field-item"><div class="fname">{fname}</div>'
-                         f'<div class="fval">{display_val}</div></div>')
+            parts.append(f'<div class="field-item"><div class="fname">{escape(fname)}</div>'
+                         f'<div class="fval">{escape(display_val)}</div></div>')
         parts.append('</div>')
 
         # Version tag detail
@@ -1202,7 +1221,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                              f'<div class="fname">{fname} <span style="font-size:10px;'
                                              f'color:#888;">(old value)</span></div>'
                                              f'<div class="fval" style="font-size:14px;font-weight:bold;'
-                                             f'color:#8b5cf6;white-space:nowrap;">{pvs_fields[fname]}</div></div>')
+                                             f'color:#8b5cf6;white-space:nowrap;">{escape(str(pvs_fields[fname]))}</div></div>')
                         parts.append('</div>')
                     else:
                         parts.append('<p style="font-size:12px;color:#666;margin:0 0 10px;">'
@@ -1226,7 +1245,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                 label = pvs_labels.get(fname, fname)
                                 parts.append(f'<div class="field-item">'
                                              f'<div class="fname">{label}</div>'
-                                             f'<div class="fval">{pvs_fields[fname]}</div></div>')
+                                             f'<div class="fval">{escape(str(pvs_fields[fname]))}</div></div>')
                         parts.append('</div>')
                     parts.append('</div>')
                     # Chase version chain via embedded version pointers in row data
@@ -1261,7 +1280,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                                  f'<div class="fname">{fname} <span style="font-size:10px;'
                                                  f'color:#888;">(original value)</span></div>'
                                                  f'<div class="fval" style="font-size:14px;font-weight:bold;'
-                                                 f'color:#d946ef;white-space:nowrap;">{val}</div></div>')
+                                                 f'color:#d946ef;white-space:nowrap;">{escape(str(val))}</div></div>')
                             parts.append('</div>')
                             parts.append('</div>')
                             break  # In-row payload terminates the chain
@@ -1280,7 +1299,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                              f'border-radius:8px;font-size:12px;">'
                                              f'<b>Chain link #{chain_depth+1}:</b> '
                                              f'file {chain_file_id}, page {chain_page_id}, '
-                                             f'slot {chain_slot_id} — {pvs2_err or "not found"}</div>')
+                                             f'slot {chain_slot_id} — {escape(pvs2_err or "not found")}</div>')
                                 break
 
                             chain_depth += 1
@@ -1308,7 +1327,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                                      f'<div class="fname">{fname} <span style="font-size:10px;'
                                                      f'color:#888;">(old value)</span></div>'
                                                      f'<div class="fval" style="font-size:14px;font-weight:bold;'
-                                                     f'color:#d946ef;white-space:nowrap;">{pvs2[fname]}</div></div>')
+                                                     f'color:#d946ef;white-space:nowrap;">{escape(str(pvs2[fname]))}</div></div>')
                                 parts.append('</div>')
                             else:
                                 parts.append('<div class="field-grid">')
@@ -1322,7 +1341,7 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                     if fname in pvs2:
                                         parts.append(f'<div class="field-item">'
                                                      f'<div class="fname">{pvs_labels2.get(fname, fname)}</div>'
-                                                     f'<div class="fval">{pvs2[fname]}</div></div>')
+                                                     f'<div class="fval">{escape(str(pvs2[fname]))}</div></div>')
                                 parts.append('</div>')
                             parts.append('</div>')
 
@@ -1339,9 +1358,9 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
                                  f'background:#fff3cd;border:2px solid #ffc107;'
                                  f'border-radius:8px;font-size:12px;">')
                     parts.append(f'<b>PVS Chase Debug:</b> '
-                                 f'Attempted DBCC PAGE(\'{database}\', {dbcc_fid}, '
+                                 f'Attempted DBCC PAGE(\'{escape(database)}\', {dbcc_fid}, '
                                  f'{ptr_page}, 3) for slot {ptr_slot}<br>')
-                    parts.append(f'<span style="color:#856404;">{pvs_error or "Unknown error"}</span>')
+                    parts.append(f'<span style="color:#856404;">{escape(pvs_error or "Unknown error")}</span>')
                     parts.append('</div>')
 
             parts.append('</div>')  # close version-inrow or version-offrow
@@ -1369,8 +1388,11 @@ def format_page_output(rows, highlight_slot=None, cursor=None, database=None):
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
+    server = current_app.config.get("VIEWER_SERVER", "localhost")
+    if any(value != server for value in request.values.getlist("server")):
+        abort(400, "The SQL server is configured at startup.")
     ctx = {
-        'server': current_app.config.get('VIEWER_SERVER', request.values.get('server', 'localhost')),
+        'server': server,
         'database': request.values.get('database', 'starswillwinthecup'),
         'auth': request.values.get('auth', 'trusted'),
         'table_name': request.values.get('table_name', 'Accounts'),
@@ -1426,6 +1448,9 @@ def index():
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--server", default="localhost", help="Trusted SQL Server host or named instance.")
+    app.config["VIEWER_SERVER"] = parser.parse_args().server
     print("ADR Page Viewer starting on http://localhost:5051")
     print("Press Ctrl+C to stop")
-    app.run(host='0.0.0.0', port=5051, debug=True)
+    app.run(host='127.0.0.1', port=5051, debug=False)

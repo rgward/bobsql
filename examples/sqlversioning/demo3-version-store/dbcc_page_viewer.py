@@ -6,15 +6,30 @@ Usage:
   python dbcc_page_viewer.py
   Open http://localhost:5050 in browser
   
-Enter: server, database, file_id, page_id
+Configure the SQL server with --server at startup.
+Enter: database, file_id, page_id
 Shows formatted page contents with version information highlighted.
 """
-from flask import Flask, current_app, render_template_string, request
+from flask import Flask, abort, current_app, render_template_string, request
 from mssql_python import connect as mssql_connect
 from html import escape
 import re
+import argparse
 
 app = Flask(__name__)
+app.config["VIEWER_SERVER"] = "localhost"
+
+
+@app.before_request
+def local_only():
+    if request.remote_addr not in ("127.0.0.1", "::1"):
+        abort(403, "This application is local-only.")
+    if request.host.split(":")[0] not in ("localhost", "127.0.0.1"):
+        abort(403, "Invalid local host.")
+    if request.method == "POST":
+        origin = request.headers.get("Origin")
+        if origin and origin != request.host_url.rstrip("/"):
+            abort(403, "Cross-origin execution is not allowed.")
 
 HTML_TEMPLATE = """
 <!DOCTYPE html>
@@ -145,7 +160,7 @@ HTML_TEMPLATE = """
     <form method="POST" class="form-row">
         <div class="form-group">
             <label>Server</label>
-            <input name="server" value="{{ server or 'localhost' }}" style="width:200px">
+            <input name="server" value="{{ server or 'localhost' }}" style="width:200px" readonly>
         </div>
         <div class="form-group">
             <label>Database</label>
@@ -194,10 +209,14 @@ HTML_TEMPLATE = """
 """
 
 def get_connection(server, database, auth):
+    if server != current_app.config.get("VIEWER_SERVER", "localhost"):
+        raise ValueError("The SQL server is configured at startup.")
+    if database not in ("starswillwinthecup", "eaglesdontfly", "howboutthemcowboys"):
+        raise ValueError("Choose one of the three lab databases.")
     factory = current_app.config.get("VIEWER_CONNECTION")
     if factory is not None:
         return factory(database)
-    parts = [f"Server={server}", f"Database={database}", "Encrypt=no", "TrustServerCertificate=yes"]
+    parts = [f"Server={server}", f"Database={database}", "Encrypt=yes", "TrustServerCertificate=no"]
     if auth != 'sql':
         parts.append("Trusted_Connection=yes")
     conn = mssql_connect(";".join(parts))
@@ -569,7 +588,7 @@ def format_page_output(columns, rows, highlight_slot=None):
         for f in important_fields:
             if f in page_header:
                 html_parts.append(f'<span class="field"><span class="field-label">{f}</span><br>'
-                                f'<span class="field-value">{page_header[f]}</span></span>')
+                                f'<span class="field-value">{escape(page_header[f])}</span></span>')
         html_parts.append('</div>')
 
     def render_slot(slot_num, sd, force_highlight=False):
@@ -585,7 +604,7 @@ def format_page_output(columns, rows, highlight_slot=None):
 
         for key in ['AccountId', 'Balance', 'AccountName']:
             if key in sd["fields"]:
-                parts.append(f' {key}={sd["fields"][key]}')
+                parts.append(f' {key}={escape(sd["fields"][key])}')
 
         # Show record status byte and length next to slot ID
         rec_len = sd.get("record_length", 0)
@@ -609,21 +628,21 @@ def format_page_output(columns, rows, highlight_slot=None):
         for fname, fval in sd["fields"].items():
             if fname in hide_fields:
                 continue
-            parts.append(f'<div class="field-item"><div class="fname">{fname}</div>'
-                        f'<div class="fval">{fval}</div></div>')
+            parts.append(f'<div class="field-item"><div class="fname">{escape(fname)}</div>'
+                        f'<div class="fval">{escape(fval)}</div></div>')
         parts.append('</div>')
 
         if has_version:
             vi = sd["version_info"]
             parts.append('<div class="version-info">')
             parts.append('<h3>🔗 14-Byte Version Tag (RecVersioningInfo)</h3>')
-            ptr_hex = vi.get('pointer_hex', '')
-            ptr_page = vi.get('pointer_page', '')
-            ptr_file = vi.get('pointer_file', '')
-            ptr_slot = vi.get('pointer_slot', '')
+            ptr_hex = escape(str(vi.get('pointer_hex', '')))
+            ptr_page = escape(str(vi.get('pointer_page', '')))
+            ptr_file = escape(str(vi.get('pointer_file', '')))
+            ptr_slot = escape(str(vi.get('pointer_slot', '')))
             ptr_pvs = vi.get('pointer_pvs', False)
-            xsn_hex = vi.get('xsn_hex', '')
-            xsn_val = vi.get('XSN', '')
+            xsn_hex = escape(str(vi.get('xsn_hex', '')))
+            xsn_val = escape(str(vi.get('XSN', '')))
             store_name = 'PVS' if ptr_pvs else 'tempdb'
             td = 'style="padding:4px 10px;border:1px solid #ddd;"'
             td_mono = 'style="padding:4px 10px;border:1px solid #ddd;font-family:monospace;font-size:12px;"'
@@ -684,8 +703,11 @@ def format_page_output(columns, rows, highlight_slot=None):
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
+    server = current_app.config.get("VIEWER_SERVER", "localhost")
+    if any(value != server for value in request.values.getlist("server")):
+        abort(400, "The SQL server is configured at startup.")
     ctx = {
-        'server': current_app.config.get('VIEWER_SERVER', request.values.get('server', 'localhost')),
+        'server': server,
         'database': request.values.get('database', 'starswillwinthecup'),
         'auth': request.values.get('auth', 'trusted'),
         'table_name': request.values.get('table_name', 'Accounts'),
@@ -739,9 +761,9 @@ def index():
                 if vs_rows:
                     # Bridge arrow from row's version tag XSN to the version store chain
                     if row_xsn:
-                        first_xsn = str(vs_rows[0][0])
+                        first_xsn = escape(str(vs_rows[0][0]))
                         html += '<div class="xsn-callout">'
-                        html += f'Row XSN <b>{row_xsn}</b> <span class="arrow">⟶</span> '
+                        html += f'Row XSN <b>{escape(str(row_xsn))}</b> <span class="arrow">⟶</span> '
                         html += f'version pointer leads to tempdb <span class="arrow">⟶</span> '
                         html += f'chain starts at XSN <b>{first_xsn}</b>'
                         html += '</div>'
@@ -750,9 +772,9 @@ def index():
                     html += '<h2>🗄️ tempdb Version Store — Version Chain</h2>'
                     
                     for idx, vr in enumerate(vs_rows):
-                        xsn = str(vr[0])       # XSN
-                        seq = str(vr[1])        # SeqInChain
-                        rec_len = vr[2]         # RecordBytes
+                        xsn = escape(str(vr[0]))       # XSN
+                        seq = escape(str(vr[1]))        # SeqInChain
+                        rec_len = escape(str(vr[2]))    # RecordBytes
                         status = vr[3]          # status (0=single, 1=split)
                         image = vr[4]           # record_image_first_part (bytes)
                         
@@ -780,9 +802,9 @@ def index():
                                 if 'Balance' in cols:
                                     parts.append(f'<b>Balance</b> = {cols["Balance"]:,.2f}')
                                 if 'AccountName' in cols:
-                                    parts.append(f'<b>AccountName</b> = {cols["AccountName"]}')
+                                    parts.append(f'<b>AccountName</b> = {escape(cols["AccountName"])}')
                                 if 'Status' in cols:
-                                    parts.append(f'<b>Status</b> = {cols["Status"]}')
+                                    parts.append(f'<b>Status</b> = {escape(cols["Status"])}')
                                 html += ' &nbsp;|&nbsp; '.join(parts)
                                 html += '</div>'
                             
@@ -809,7 +831,7 @@ def index():
                         
                         # Chain arrow between records
                         if idx < len(vs_rows) - 1:
-                            next_xsn = str(vs_rows[idx + 1][0])
+                            next_xsn = escape(str(vs_rows[idx + 1][0]))
                             html += '<div style="text-align:center;font-size:24px;color:#643cc8;margin:4px 0;">'
                             html += f'⬇ <span style="font-size:12px;">version pointer → XSN {next_xsn}</span>'
                             html += '</div>'
@@ -824,7 +846,7 @@ def index():
                     # No version store records — show ghost pointer message if row has a version tag
                     if row_xsn:
                         html += '<div class="xsn-callout" style="border-color:#999;color:#666;background:linear-gradient(135deg,#f5f5f5,#eee);">'
-                        html += f'Row has version tag (XSN {row_xsn}) but tempdb version store is <b>empty</b> — '
+                        html += f'Row has version tag (XSN {escape(str(row_xsn))}) but tempdb version store is <b>empty</b> — '
                         html += 'stale pointer, cleaner already removed the versions. '
                         html += 'Next reader\'s XSN will be ≥ row XSN → current row is correct, pointer ignored.'
                         html += '</div>'
@@ -848,6 +870,9 @@ def index():
     return render_template_string(HTML_TEMPLATE, **ctx)
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--server", default="localhost", help="Trusted SQL Server host or named instance.")
+    app.config["VIEWER_SERVER"] = parser.parse_args().server
     print("DBCC PAGE Viewer starting on http://localhost:5050")
     print("Press Ctrl+C to stop")
-    app.run(host='0.0.0.0', port=5050, debug=True)
+    app.run(host='127.0.0.1', port=5050, debug=False)

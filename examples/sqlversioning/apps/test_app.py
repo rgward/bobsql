@@ -1,5 +1,6 @@
 import threading
 import unittest
+from html import escape
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -157,6 +158,114 @@ class ApiTests(unittest.TestCase):
         self.assertIn("DBCC may truncate", html)
         self.assertIn("not a measured version-diff size or PVS allocation", html)
         self.assertEqual(html.count("UPDATED: full preview beyond eighty characters."), 3)
+
+    def test_viewers_escape_database_text_without_escaping_layout(self):
+        payload = '<img src=x onerror=alert(1)> & "\' {{7*7}}'
+        rows = [
+            ("PAGE HEADER", "", "m_pageId", payload),
+            ("Slot 0", "", "AccountName", payload),
+            ("Slot 0", "", payload, payload),
+            ("Slot 0", "", "XSN", payload),
+        ]
+        for kind, viewer in self.client.application.config["PAGE_VIEWERS"].items():
+            connection = Mock()
+            page = ([], rows) if kind == "tempdb" else rows
+            with self.subTest(kind=kind), \
+                    patch.object(viewer, "get_connection", return_value=connection), \
+                    patch.object(viewer, "run_dbcc_page", return_value=page):
+                if kind == "tempdb":
+                    with patch.object(viewer, "get_version_store", return_value=([], [])):
+                        response = self.client.post(f"/page-viewer/{kind}", data={
+                            "find_row": "", "page_id": "123",
+                        })
+                else:
+                    response = self.client.post(f"/page-viewer/{kind}", data={
+                        "find_row": "", "page_id": "123",
+                    })
+                html = response.get_data(as_text=True)
+                self.assertIn(escape(payload), html)
+                self.assertNotIn(payload, html)
+                self.assertNotIn("&amp;lt;img", html)
+                self.assertIn('<div class="field-grid">', html)
+                self.assertIn("{{7*7}}", html)
+                connection.close.assert_called_once()
+
+    def test_tempdb_viewer_escapes_decoded_before_image_text(self):
+        viewer = self.client.application.config["PAGE_VIEWERS"]["tempdb"]
+        payload = '<img src=x onerror=alert(1)>'
+        name = payload.encode("utf-16-le")
+        status = payload.encode("utf-16-le")
+        image = bytearray(134)
+        image[0] = 0x20
+        image[128:130] = (2).to_bytes(2, "little")
+        image[130:132] = (134 + len(name)).to_bytes(2, "little")
+        image[132:134] = (134 + len(name) + len(status)).to_bytes(2, "little")
+        image.extend(name + status)
+        with patch.object(viewer, "get_connection", return_value=Mock()), \
+                patch.object(viewer, "run_dbcc_page", return_value=([], [])), \
+                patch.object(viewer, "get_version_store",
+                             return_value=([], [(1, 0, len(image), 0, bytes(image))])):
+            response = self.client.post("/page-viewer/tempdb", data={
+                "find_row": "", "page_id": "123",
+            })
+        html = response.get_data(as_text=True)
+        self.assertIn(f"<b>AccountName</b> = {escape(payload)}", html)
+        self.assertIn(f"<b>Status</b> = {escape(payload)}", html)
+        self.assertNotIn(payload, html)
+
+    def test_adr_viewer_escapes_pvs_metadata_and_diagnostics(self):
+        viewer = self.client.application.config["PAGE_VIEWERS"]["adr"]
+        payload = '<img src=x onerror=alert(1)>'
+        pointer = {"pointer_page": "123", "pointer_file": "1",
+                   "pointer_slot": "0", "pointer_pvs": True}
+        rows = [("Slot 0 Length 14", "", "", "000000000000:  40")]
+        for record, error in (({"min_len": payload}, None), (None, payload)):
+            with self.subTest(record=record), \
+                    patch.object(viewer, "parse_version_from_hex", return_value=pointer), \
+                    patch.object(viewer, "read_pvs_record", return_value=(record, error)):
+                html, _ = viewer.format_page_output(rows, 0, Mock(), PRIMARY)
+                self.assertIn(escape(payload), html)
+                self.assertNotIn(payload, html)
+
+    def test_standalone_viewers_reject_untrusted_requests_before_connecting(self):
+        for kind, viewer in self.client.application.config["PAGE_VIEWERS"].items():
+            client = viewer.app.test_client()
+            with self.subTest(kind=kind), patch.object(viewer, "mssql_connect") as connect:
+                self.assertEqual(client.get("/").status_code, 200)
+                self.assertEqual(client.get("/", headers={"Host": "evil.test"}).status_code, 403)
+                self.assertEqual(client.get("/", environ_overrides={
+                    "REMOTE_ADDR": "192.0.2.1",
+                }).status_code, 403)
+                self.assertEqual(client.post("/", headers={
+                    "Origin": "https://evil.test",
+                }).status_code, 403)
+                for server in ("attacker.invalid,1433", "localhost;Encrypt=no"):
+                    response = client.post("/", data={"server": server})
+                    self.assertEqual(response.status_code, 400)
+                for database in ("master", f"{PRIMARY};Server=attacker.invalid"):
+                    response = client.post("/", data={"database": database})
+                    self.assertIn("Choose one of the three lab databases.",
+                                  response.get_data(as_text=True))
+                connect.assert_not_called()
+
+    def test_viewers_only_connect_to_configured_server_with_validated_tls(self):
+        for kind, viewer in self.client.application.config["PAGE_VIEWERS"].items():
+            server = r"sql.example.test\SQL2025"
+            with self.subTest(kind=kind), viewer.app.app_context(), \
+                    patch.dict(viewer.app.config, {"VIEWER_SERVER": server}), \
+                    patch.object(viewer, "mssql_connect") as connect:
+                for database in DATABASES:
+                    connection = viewer.get_connection(server, database, "trusted")
+                    self.assertTrue(connection.autocommit)
+                    self.assertEqual(connect.call_args.args[0],
+                                     f"Server={server};Database={database};Encrypt=yes;"
+                                     "TrustServerCertificate=no;Trusted_Connection=yes")
+                connect.reset_mock()
+                with self.assertRaisesRegex(ValueError, "configured at startup"):
+                    viewer.get_connection("attacker.invalid", PRIMARY, "trusted")
+                connect.assert_not_called()
+                response = viewer.app.test_client().get("/")
+                self.assertIn(server, response.get_data(as_text=True))
 
     def test_adr_wide_row_does_not_invent_missing_sizes(self):
         viewer = self.client.application.config["PAGE_VIEWERS"]["adr"]
@@ -421,6 +530,9 @@ class RunnerTests(unittest.TestCase):
         self.assertTrue(connection.autocommit)
         self.assertEqual(connection.timeout, 0)
         self.assertEqual(connect_mock.call_args.kwargs["timeout"], 5)
+        self.assertEqual(connect_mock.call_args.args[0],
+                         "Server=localhost;Database=master;Trusted_Connection=yes;"
+                         "Encrypt=yes;TrustServerCertificate=no")
 
     def test_go_batches_preserve_sql(self):
         cursor = CursorStub()
