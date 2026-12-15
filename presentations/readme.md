@@ -80,7 +80,9 @@ Git history or clones.
   release's `manifest.json` and in `presentations/downloads.json`; the portal
   links only decks listed there. Reruns skip assets that already match the
   OneDrive revision, and `--limit=N`, `--max-minutes=N`, and `--dry-run` bound
-  a run. It needs `gh` signed in (or `GH_TOKEN`) with write access.
+  a run; `--parallel=3` overlaps downloads and uploads (the first full copy of
+  223 decks, 40.6 GiB, took about 100 minutes that way). Each deck is retried
+  up to three times. It needs `gh` signed in (or `GH_TOKEN`) with write access.
 
 ```powershell
 node scripts\presentations\collect.cjs

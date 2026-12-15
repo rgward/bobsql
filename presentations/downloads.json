@@ -26,6 +26,1096 @@
       "id": "491f7c25-8185-4c08-be16-7e947c5099c0",
       "revision": "\"{491F7C25-8185-4C08-BE16-7E947C5099C0},3\"",
       "size": 295875445
+    },
+    "accelerate-agentic-ai-with-microsoft-databases-ground-to-cloud-to-fabric.pptx": {
+      "id": "6b4b0f14-723f-407d-99f1-aef1538639a3",
+      "revision": "\"{6B4B0F14-723F-407D-99F1-AEF1538639A3},4\"",
+      "size": 693988734
+    },
+    "accelerate-ai-applications-with-an-integrated-data-estate.pptx": {
+      "id": "10db5fce-5a56-48ef-85b5-5ae45d1b28fb",
+      "revision": "\"{10DB5FCE-5A56-48EF-85B5-5AE45D1B28FB},5\"",
+      "size": 305746652
+    },
+    "administer-and-manage-an-enterprise-data-platform-on-red-hat-enterprise-linux-9.pptx": {
+      "id": "22cbd248-b031-203b-8023-9fe903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9FE903000000},2\"",
+      "size": 30903434
+    },
+    "ai-agents-and-intelligent-rag-with-sql-and-microsoft-fabric-final.pptx": {
+      "id": "73ee2e15-9776-44d9-9feb-963ff7acd86b",
+      "revision": "\"{73EE2E15-9776-44D9-9FEB-963FF7ACD86B},2\"",
+      "size": 679004640
+    },
+    "ai-assisted-sql-server-transforming-database-management-final.pptx": {
+      "id": "22cbd248-b031-203b-8023-0cf403000000",
+      "revision": "\"{22CBD248-B031-203B-8023-0CF403000000},4\"",
+      "size": 329349621
+    },
+    "amd-theater-session-bob-ward.pptx": {
+      "id": "a61e6a26-7b0f-41a8-b6d9-97eb80f5bf60",
+      "revision": "\"{A61E6A26-7B0F-41A8-B6D9-97EB80F5BF60},6\"",
+      "size": 343394022
+    },
+    "architecting-data-driven-ai-applications-with-azure-horizondb-final.pptx": {
+      "id": "27be4be7-f036-4d79-84ad-b09457304eaa",
+      "revision": "\"{27BE4BE7-F036-4D79-84AD-B09457304EAA},1\"",
+      "size": 25057229
+    },
+    "azure-is-the-best-cloud-for-sql.pptx": {
+      "id": "4693664a-ef3e-4836-ae47-c4232a7556c2",
+      "revision": "\"{4693664A-EF3E-4836-AE47-C4232A7556C2},3\"",
+      "size": 487954577
+    },
+    "azure-sql-hyperscale-the-cloud-database-for-the-era-of-ai.pptx": {
+      "id": "a62485e5-b8b3-4a6c-8f57-86b3abff4ec1",
+      "revision": "\"{A62485E5-B8B3-4A6C-8F57-86B3ABFF4EC1},2\"",
+      "size": 349812305
+    },
+    "azure-sql-hyperscale.pptx": {
+      "id": "b5ba092b-733c-4c4c-9fd2-57e16eafa6ec",
+      "revision": "\"{B5BA092B-733C-4C4C-9FD2-57E16EAFA6EC},3\"",
+      "size": 444173020
+    },
+    "azure-sql-managed-instance.pptx": {
+      "id": "22cbd248-b031-203b-8023-97e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-97E803000000},2\"",
+      "size": 12730681
+    },
+    "azuresqlavailperf.pptx": {
+      "id": "22cbd248-b031-203b-8023-75e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-75E103000000},2\"",
+      "size": 13753319
+    },
+    "bb5405-modernize-with-hybrid-sql-hpe-discover-2022-bob-ward-v2.pptx": {
+      "id": "22cbd248-b031-203b-8023-c3e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-C3E803000000},2\"",
+      "size": 78650207
+    },
+    "bb5405-modernize-with-hybrid-sql-hpe-discover-2022-bob-ward-v3.pptx": {
+      "id": "22cbd248-b031-203b-8023-c2e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-C2E803000000},2\"",
+      "size": 78648019
+    },
+    "bb5405-modernize-with-hybrid-sql-hpe-discover-2022-bob-ward-v4.pptx": {
+      "id": "22cbd248-b031-203b-8023-cae803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-CAE803000000},2\"",
+      "size": 102139804
+    },
+    "bb7060-microsoft-ai-and-fabric-with-the-hpe-unified-edge.pptx": {
+      "id": "22cbd248-b031-203b-8023-f9f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-F9F103000000},2\"",
+      "size": 387887932
+    },
+    "beyond-rdbms-azure-sql-database-ai-and-the-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-3bf003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3BF003000000},2\"",
+      "size": 236896003
+    },
+    "beyond-rdbms-sql-ai-and-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-eaf003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-EAF003000000},2\"",
+      "size": 295237620
+    },
+    "bob-ward-and-anna-hoffman-and-idris-motiwala-experience-the-microsoft-fabric-and-sql-together.pptx": {
+      "id": "22cbd248-b031-203b-8023-91f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-91F003000000},4\"",
+      "size": 193340804
+    },
+    "bob-ward-gartner-data-analytics.pptx": {
+      "id": "22cbd248-b031-203b-8023-59f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-59F003000000},4\"",
+      "size": 187295526
+    },
+    "bob-ward-inside-sql-server-io-1162014.pptx": {
+      "id": "903bc4b0-d56c-4b3c-97b0-add6de725dcd",
+      "revision": "\"{903BC4B0-D56C-4B3C-97B0-ADD6DE725DCD},1\"",
+      "size": 2634933
+    },
+    "bobwardannahoffman-sqltoolsfabricai.pptx": {
+      "id": "22cbd248-b031-203b-8023-5ff303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-5FF303000000},2\"",
+      "size": 468136364
+    },
+    "brk166-microsoft-build-2024.pptx": {
+      "id": "22cbd248-b031-203b-8023-a9f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A9F103000000},2\"",
+      "size": 280360113
+    },
+    "brk207-sql-server-2025-the-database-developer-reimagined.pptx": {
+      "id": "908f2f7f-d3cf-4ec6-b21c-193703c3298e",
+      "revision": "\"{908F2F7F-D3CF-4EC6-B21C-193703C3298E},4\"",
+      "size": 402769621
+    },
+    "brk213-enable-agentic-ai-apps-with-a-unified-data-estate-in-microsoft-fabric.pptx": {
+      "id": "c608349f-4634-4b07-a5ad-222532b69e7b",
+      "revision": "\"{C608349F-4634-4B07-A5AD-222532B69E7B},4\"",
+      "size": 421281418
+    },
+    "brk369-ignite26-sp-upload.pptx": {
+      "id": "69b14c8c-fccd-4643-952d-4fc82047c058",
+      "revision": "\"{69B14C8C-FCCD-4643-952D-4FC82047C058},2\"",
+      "size": 314806291
+    },
+    "build-2020-sql-server-on-linux-and-containers.pptx": {
+      "id": "22cbd248-b031-203b-8023-1fe103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-1FE103000000},2\"",
+      "size": 8879001
+    },
+    "build-secure-and-scalable-gen-ai-applications-with-azure-databases-and-nvidia-ai-in-action.pptx": {
+      "id": "d8772bf7-beed-49b3-9f32-7f7ca4258be7",
+      "revision": "\"{D8772BF7-BEED-49B3-9F32-7F7CA4258BE7},4\"",
+      "size": 188372429
+    },
+    "build-secure-scalable-ai-applications-with-azure-sql-database-hyperscale.pptx": {
+      "id": "4e1ad22d-33ff-4a86-9922-44ff6d12494b",
+      "revision": "\"{4E1AD22D-33FF-4A86-9922-44FF6D12494B},2\"",
+      "size": 282621146
+    },
+    "building-ai-applications-with-sql-ground-to-cloud-to-fabric-workshop.pptx": {
+      "id": "78c96b11-b460-4740-ba01-e6bc98c8bd56",
+      "revision": "\"{78C96B11-B460-4740-BA01-E6BC98C8BD56},4\"",
+      "size": 823278893
+    },
+    "building-ai-applications-with-sql-ground-to-cloud-to-fabric.pptx": {
+      "id": "69a22b00-6777-4a82-87d7-162cba91cf2c",
+      "revision": "\"{69A22B00-6777-4A82-87D7-162CBA91CF2C},5\"",
+      "size": 823278893
+    },
+    "building-applications-with-the-modern-sql-using-ai-and-microsoft-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-bcf203000000",
+      "revision": "\"{22CBD248-B031-203B-8023-BCF203000000},4\"",
+      "size": 544506020
+    },
+    "building-power-apps-with-the-world-s-database.pptx": {
+      "id": "22cbd248-b031-203b-8023-a9eb03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A9EB03000000},5\"",
+      "size": 127437274
+    },
+    "building-secure-and-scalable-genai-applications-with-databases-and-nvidia-ai.pptx": {
+      "id": "f540833e-f19a-4474-979e-13c75a43d57f",
+      "revision": "\"{F540833E-F19A-4474-979E-13C75A43D57F},5\"",
+      "size": 187722850
+    },
+    "building-trustworthy-ai-applications-with-sql-ground-to-cloud-to-fabric.pptx": {
+      "id": "c089a3a4-fc03-4a48-a875-29b4aa63bf22",
+      "revision": "\"{C089A3A4-FC03-4A48-A875-29B4AA63BF22},3\"",
+      "size": 203407645
+    },
+    "built-in-query-intelligence-in-sql-server-2022.pptx": {
+      "id": "22cbd248-b031-203b-8023-0ae903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-0AE903000000},2\"",
+      "size": 171183687
+    },
+    "choose-azure-sql-database-and-learn-what-every-developer-should-know-vs-live-hq-aug-2022-with-de.pptx": {
+      "id": "22cbd248-b031-203b-8023-e6e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E6E803000000},2\"",
+      "size": 56347315
+    },
+    "come-see-the-future-of-monitoring-and-ai-for-azure-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-08f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-08F103000000},4\"",
+      "size": 321521240
+    },
+    "come-see-your-sql-perfmon-in-the-cloud.pptx": {
+      "id": "22cbd248-b031-203b-8023-81f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-81F003000000},2\"",
+      "size": 773539554
+    },
+    "customers-building-cool-applications-on-azure-sql-database-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-bde803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-BDE803000000},2\"",
+      "size": 50540384
+    },
+    "database-agents-the-next-evolution-of-managing-sql-at-scale.pptx": {
+      "id": "e4d9ae64-c364-4a6f-b9c8-95410c6a2401",
+      "revision": "\"{E4D9AE64-C364-4A6F-B9C8-95410C6A2401},5\"",
+      "size": 250102814
+    },
+    "debugging-sql-server.pptx": {
+      "id": "a2ee365a-dc21-430f-8d0d-0bbc92fca475",
+      "revision": "\"{A2EE365A-DC21-430F-8D0D-0BBC92FCA475},1\"",
+      "size": 11255427
+    },
+    "deliver-performance-scale-and-security-with-microsoft-sql-server-and-red-hat-in-the-era-of-ai.pptx": {
+      "id": "22cbd248-b031-203b-8023-59f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-59F103000000},4\"",
+      "size": 354085557
+    },
+    "developing-ai-applications-with-sql-ai-ground-to-cloud-to-fabric.pptx": {
+      "id": "16384a84-1b9b-4906-a1d3-ea029be9b1b1",
+      "revision": "\"{16384A84-1B9B-4906-A1D3-EA029BE9B1B1},2\"",
+      "size": 433473303
+    },
+    "developing-microsoft-sql-applications-with-ai.pptx": {
+      "id": "22cbd248-b031-203b-8023-31f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-31F003000000},2\"",
+      "size": 138100865
+    },
+    "developing-modern-data-applications-using-the-power-of-ai-with-azure-databases.pptx": {
+      "id": "22cbd248-b031-203b-8023-50f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-50F103000000},2\"",
+      "size": 353562989
+    },
+    "dps-2020-inside-sql-server-on-kubernetes.pptx": {
+      "id": "22cbd248-b031-203b-8023-7be103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-7BE103000000},2\"",
+      "size": 10121940
+    },
+    "dps-2021-inside-serverless-sql-pools-in-azure-synapse-analytics-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-d6e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-D6E303000000},2\"",
+      "size": 21123812
+    },
+    "dps-2021-inside-the-memory-of-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-d7e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-D7E303000000},2\"",
+      "size": 3321793
+    },
+    "dtw-2022-woolsey-ward-hirani-15min-dell-and-microsoft-hybrid-innovation.pptx": {
+      "id": "22cbd248-b031-203b-8023-a6e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A6E803000000},2\"",
+      "size": 14213803
+    },
+    "dtw19-msft-sql-sserver-2019-bjw-revised.pptx": {
+      "id": "22cbd248-b031-203b-8023-e9d903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E9D903000000},2\"",
+      "size": 25647575
+    },
+    "experience-sql-server-2019-on-linux-and-containers.pptx": {
+      "id": "22cbd248-b031-203b-8023-e3d903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E3D903000000},2\"",
+      "size": 9552831
+    },
+    "experience-the-microsoft-fabric-and-sql-together.pptx": {
+      "id": "22cbd248-b031-203b-8023-07f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-07F103000000},5\"",
+      "size": 203803232
+    },
+    "experience-the-power-of-sql-and-microsoft-fabric-3.pptx": {
+      "id": "22cbd248-b031-203b-8023-edf303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-EDF303000000},2\"",
+      "size": 694005995
+    },
+    "experience-the-power-of-sql-and-microsoft-fabric.pptx": {
+      "id": "70e4253a-8453-4958-bfc8-0825b7bf0601",
+      "revision": "\"{70E4253A-8453-4958-BFC8-0825B7BF0601},4\"",
+      "size": 652892574
+    },
+    "experience-the-story-of-sql-and-microsoft-fabric.pptx": {
+      "id": "b83b472a-86d0-4a96-8c5e-bac469182fc4",
+      "revision": "\"{B83B472A-86D0-4A96-8C5E-BAC469182FC4},2\"",
+      "size": 216572107
+    },
+    "fabric-mirroring-for-sql-server-bob-idris.pptx": {
+      "id": "fee6f863-b4b3-47cd-a1ce-ca0bf6c04d6c",
+      "revision": "\"{FEE6F863-B4B3-47CD-A1CE-CA0BF6C04D6C},5\"",
+      "size": 186676528
+    },
+    "fabric-or-sql-why-not-both.pptx": {
+      "id": "2dd2893a-13c3-45b0-99df-752ad272bc31",
+      "revision": "\"{2DD2893A-13C3-45B0-99DF-752AD272BC31},2\"",
+      "size": 907832303
+    },
+    "final-modernizing-your-windows-server-workloads.pptx": {
+      "id": "22cbd248-b031-203b-8023-e8d903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E8D903000000},2\"",
+      "size": 202554681
+    },
+    "from-startups-to-the-enterprie-beyond-rdbms-with-azure-sql-3.pptx": {
+      "id": "22cbd248-b031-203b-8023-07ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-07EC03000000},4\"",
+      "size": 218607703
+    },
+    "from-startups-to-the-enterprie-beyond-rdbms-with-azure-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-04ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-04EC03000000},2\"",
+      "size": 180594238
+    },
+    "getting-started-with-sql-and-ai-pass-summit-west-2026.pptx": {
+      "id": "6753b541-d15b-4b4e-b273-c3ba1a743b96",
+      "revision": "\"{6753B541-D15B-4B4E-B273-C3BA1A743B96},2\"",
+      "size": 436976683
+    },
+    "getting-started-with-sql-and-ai.pptx": {
+      "id": "12ba9de7-22ec-4e0b-80bb-494135768477",
+      "revision": "\"{12BA9DE7-22EC-4E0B-80BB-494135768477},2\"",
+      "size": 421261404
+    },
+    "getting-started-with-sql-database-in-fabric.pptx": {
+      "id": "76a255e3-97b6-423f-8096-96fe9ce20530",
+      "revision": "\"{76A255E3-97B6-423F-8096-96FE9CE20530},4\"",
+      "size": 410534607
+    },
+    "how-build-applications-on-the-world-s-postgres-database-platform.pptx": {
+      "id": "22cbd248-b031-203b-8023-3bec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3BEC03000000},4\"",
+      "size": 55899927
+    },
+    "how-to-build-secure-and-scalable-applications-with-microsoft-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-28f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-28F003000000},2\"",
+      "size": 122750643
+    },
+    "how-to-build-secure-scalable-and-highly-available-apps-with-azure-sql-database-vs-live-austin-20.pptx": {
+      "id": "22cbd248-b031-203b-8023-bae803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-BAE803000000},2\"",
+      "size": 54546998
+    },
+    "how-to-build-secure-scalable-and-highly-available-apps-with-azure-sql-database.pptx": {
+      "id": "22cbd248-b031-203b-8023-98e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-98E803000000},2\"",
+      "size": 6503714
+    },
+    "hpe-and-ms-ai-solutions-from-device-to-datacenter-and-cloud.pptx": {
+      "id": "93e50ce0-deef-4a7d-ab6b-4d3f769517aa",
+      "revision": "\"{93E50CE0-DEEF-4A7D-AB6B-4D3F769517AA},2\"",
+      "size": 723588245
+    },
+    "ignite-brk450-sql-local.pptx": {
+      "id": "c988e3d4-f081-4706-9123-663e5dd64d8e",
+      "revision": "\"{C988E3D4-F081-4706-9123-663E5DD64D8E},2\"",
+      "size": 714409620
+    },
+    "innovate-in-a-hybrid-world-using-the-power-of-azure-ai-and-microsoft-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-a1f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A1F103000000},3\"",
+      "size": 406664085
+    },
+    "inside-azure-sql-managed-instance-dps-2021.pptx": {
+      "id": "22cbd248-b031-203b-8023-d8e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-D8E303000000},2\"",
+      "size": 12664496
+    },
+    "inside-azure-sql-managed-instance-pass-summit-2021.pptx": {
+      "id": "9b7a113d-77c7-43e5-82fc-e7020ee56633",
+      "revision": "\"{9B7A113D-77C7-43E5-82FC-E7020EE56633},1\"",
+      "size": 14439445
+    },
+    "inside-azure-sql-managed-instance.pptx": {
+      "id": "22cbd248-b031-203b-8023-ace303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-ACE303000000},9\"",
+      "size": 12792278
+    },
+    "inside-azure-sql-performance.pptx": {
+      "id": "22cbd248-b031-203b-8023-abe103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-ABE103000000},2\"",
+      "size": 1789566
+    },
+    "inside-hyperscale-pass-summit-2020-1.pptx": {
+      "id": "fa9ade17-83fd-485f-a926-40c0eb62c278",
+      "revision": "\"{FA9ADE17-83FD-485F-A926-40C0EB62C278},1\"",
+      "size": 6674908
+    },
+    "inside-sql-server-2025-sqlbits.pptx": {
+      "id": "debfa9fc-dc88-4c5a-bad7-2b07408ffaf5",
+      "revision": "\"{DEBFA9FC-DC88-4C5A-BAD7-2B07408FFAF5},5\"",
+      "size": 1717654275
+    },
+    "inside-sql-server-2025.pptx": {
+      "id": "a51d524b-873c-47ba-9e65-dfea37e116aa",
+      "revision": "\"{A51D524B-873C-47BA-9E65-DFEA37E116AA},2\"",
+      "size": 1725656176
+    },
+    "inside-sql-server-columnstore-indexes.pptx": {
+      "id": "f6f58d92-348d-4e86-94a3-5070427c93e2",
+      "revision": "\"{F6F58D92-348D-4E86-94A3-5070427C93E2},2\"",
+      "size": 5348726
+    },
+    "inside-sql-server-containers-sql-saturday-munich-2019.pptx": {
+      "id": "22cbd248-b031-203b-8023-42dd03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-42DD03000000},2\"",
+      "size": 3437191
+    },
+    "inside-sql-server-containers.pptx": {
+      "id": "b3abbcf2-00c6-4e8b-a396-fdb9c83e46a9",
+      "revision": "\"{B3ABBCF2-00C6-4E8B-A396-FDB9C83E46A9},1\"",
+      "size": 11889374
+    },
+    "inside-sql-server-in-memory-oltp.pptx": {
+      "id": "498df0eb-aacf-4f0e-bd6e-2363060fc3ce",
+      "revision": "\"{498DF0EB-AACF-4F0E-BD6E-2363060FC3CE},1\"",
+      "size": 3816601
+    },
+    "inside-sql-server-latches.pptx": {
+      "id": "20d9e7f3-cf86-42cf-9398-bfb874de9ea5",
+      "revision": "\"{20D9E7F3-CF86-42CF-9398-BFB874DE9EA5},1\"",
+      "size": 2279369
+    },
+    "inside-sql-server-machine-learning-services-database-intelligence-at-scale.pptx": {
+      "id": "85ce8d21-5343-4b83-8374-59d9475969fb",
+      "revision": "\"{85CE8D21-5343-4B83-8374-59D9475969FB},2\"",
+      "size": 5128063
+    },
+    "inside-sql-server-memory-the-sequel.pptx": {
+      "id": "070f8180-7507-4a01-aa13-fc88b6378968",
+      "revision": "\"{070F8180-7507-4A01-AA13-FC88B6378968},1\"",
+      "size": 1850378
+    },
+    "inside-sql-server-on-azure-virtual-machine.pptx": {
+      "id": "22cbd248-b031-203b-8023-74e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-74E803000000},2\"",
+      "size": 19623278
+    },
+    "inside-sql-server-on-kubernetes-pass-summit-2019.pptx": {
+      "id": "4edc3db6-72ca-4553-b453-d425d99e6266",
+      "revision": "\"{4EDC3DB6-72CA-4553-B453-D425D99E6266},1\"",
+      "size": 13788816
+    },
+    "inside-sql-server-on-kubernetes.pptx": {
+      "id": "22cbd248-b031-203b-8023-23e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-23E103000000},2\"",
+      "size": 8274670
+    },
+    "inside-sql-server-wait-types.pptx": {
+      "id": "1ce606cb-d780-4e7f-82f9-4ccab111f2ae",
+      "revision": "\"{1CE606CB-D780-4E7F-82F9-4CCAB111F2AE},1\"",
+      "size": 2391267
+    },
+    "inside-sql-server-waits-latches-and-spinlock-long.pptx": {
+      "id": "22cbd248-b031-203b-8023-cee303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-CEE303000000},2\"",
+      "size": 4807725
+    },
+    "inside-sql-server-waits-latches-and-spinlock.pptx": {
+      "id": "22cbd248-b031-203b-8023-cde303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-CDE303000000},2\"",
+      "size": 3660632
+    },
+    "inside-sqlos.pptx": {
+      "id": "edfc98f3-27c2-4104-a967-4457d2617055",
+      "revision": "\"{EDFC98F3-27C2-4104-A967-4457D2617055},1\"",
+      "size": 4048107
+    },
+    "inside-tempdb.pptx": {
+      "id": "2933c564-2078-4069-98c8-4846e0fa18ff",
+      "revision": "\"{2933C564-2078-4069-98C8-4846E0FA18FF},1\"",
+      "size": 1601810
+    },
+    "inside-the-memory-of-sql-sql-live-nov-2021.pptx": {
+      "id": "22cbd248-b031-203b-8023-61e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-61E803000000},2\"",
+      "size": 5259147
+    },
+    "inside-the-memory-of-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-a8e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A8E303000000},2\"",
+      "size": 3238344
+    },
+    "inside-the-sql-server-transaction-log.pptx": {
+      "id": "bc92526c-b258-4f0e-b9e5-9e53cdf10bb5",
+      "revision": "\"{BC92526C-B258-4F0E-B9E5-9E53CDF10BB5},2\"",
+      "size": 15021044
+    },
+    "inside-wait-types-latches-and-spinlocks.pptx": {
+      "id": "c9e323e1-abba-424a-808d-fd68ebdbc954",
+      "revision": "\"{C9E323E1-ABBA-424A-808D-FD68EBDBC954},1\"",
+      "size": 1612457
+    },
+    "inside-waits-latches-and-spinlocks-returns-dps-2020.pptx": {
+      "id": "22cbd248-b031-203b-8023-7ae103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-7AE103000000},2\"",
+      "size": 5291003
+    },
+    "introducing-sql-server-2022-ga-azure-data-conference.pptx": {
+      "id": "22cbd248-b031-203b-8023-13e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-13E903000000},2\"",
+      "size": 94091225
+    },
+    "introducing-sql-server-2022-ga.pptx": {
+      "id": "22cbd248-b031-203b-8023-04e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-04E903000000},5\"",
+      "size": 41679140
+    },
+    "introducing-sql-server-2022-sql-live-nov-2021.pptx": {
+      "id": "22cbd248-b031-203b-8023-63e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-63E803000000},2\"",
+      "size": 24290203
+    },
+    "introduction-to-azure-arc-enable-data-services.pptx": {
+      "id": "22cbd248-b031-203b-8023-e3e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E3E303000000},2\"",
+      "size": 2717186
+    },
+    "introduction-to-azure-arc-enabled-sql-managed-instance.pptx": {
+      "id": "22cbd248-b031-203b-8023-72e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-72E803000000},2\"",
+      "size": 2825452
+    },
+    "introduction-to-sql-server-on-linux-and-docker.pptx": {
+      "id": "22cbd248-b031-203b-8023-c1d803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-C1D803000000},2\"",
+      "size": 36492073
+    },
+    "knowledge-is-the-key-the-path-for-ai-applications.pptx": {
+      "id": "013350b2-012a-4f21-a28b-100aa669caab",
+      "revision": "\"{013350B2-012A-4F21-A28B-100AA669CAAB},2\"",
+      "size": 729805116
+    },
+    "latest-in-sql-innovations.pptx": {
+      "id": "22cbd248-b031-203b-8023-ede803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-EDE803000000},2\"",
+      "size": 199802351
+    },
+    "latest-innovations-in-azure-sql-december-2023.pptx": {
+      "id": "22cbd248-b031-203b-8023-14ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-14EC03000000},8\"",
+      "size": 163256072
+    },
+    "latest-innovations-in-azure-sql-january-2023.pptx": {
+      "id": "22cbd248-b031-203b-8023-19e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-19E903000000},2\"",
+      "size": 147625062
+    },
+    "latest-innovations-in-azure-sql-september-2023-future-data-driven.pptx": {
+      "id": "22cbd248-b031-203b-8023-a7eb03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A7EB03000000},4\"",
+      "size": 119232197
+    },
+    "latest-innovations-in-azure-sql-september-2023.pptx": {
+      "id": "22cbd248-b031-203b-8023-81eb03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-81EB03000000},2\"",
+      "size": 174364512
+    },
+    "leveraging-the-power-of-microsoft-fabric-with-sql.pptx": {
+      "id": "2ad5ae07-44fe-46ca-8928-bc42864113c4",
+      "revision": "\"{2AD5AE07-44FE-46CA-8928-BC42864113C4},4\"",
+      "size": 306306282
+    },
+    "ltg1292-final.pptx": {
+      "id": "1f8e5e41-a048-4c6f-ac2b-265f2633a49d",
+      "revision": "\"{1F8E5E41-A048-4C6F-AC2B-265F2633A49D},1\"",
+      "size": 7691950
+    },
+    "maximizing-hybrid-sql-server-2025-on-azure-with-everpure-cloud-nocentino-ward-revised.pptx": {
+      "id": "0d8e49e6-4485-4ae4-8167-c7d30d8f9669",
+      "revision": "\"{0D8E49E6-4485-4AE4-8167-C7D30D8F9669},4\"",
+      "size": 55907677
+    },
+    "microsoft-build-2024-brk160-sql-db-mirroring.pptx": {
+      "id": "22cbd248-b031-203b-8023-a4f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A4F103000000},2\"",
+      "size": 221086499
+    },
+    "microsoft-databases-architecting-cloud-native-and-ai-driven-applications-v2.pptx": {
+      "id": "54003162-4eae-4c5b-b6ee-aae92aea3382",
+      "revision": "\"{54003162-4EAE-4C5B-B6EE-AAE92AEA3382},2\"",
+      "size": 49743485
+    },
+    "microsoft-modernize-data-estate-dell-world-2022-novideos.pptx": {
+      "id": "22cbd248-b031-203b-8023-a5e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A5E803000000},4\"",
+      "size": 1921818
+    },
+    "microsoft-modernize-data-estate-intel-vision-2022.pptx": {
+      "id": "22cbd248-b031-203b-8023-a2e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A2E803000000},3\"",
+      "size": 56856284
+    },
+    "microsoft-sql-and-amd-in-the-era-of-ai-sqlsat-2026-bw.pptx": {
+      "id": "1a8c6834-eeb3-4dd4-9563-867063b24957",
+      "revision": "\"{1A8C6834-EEB3-4DD4-9563-867063B24957},2\"",
+      "size": 369362925
+    },
+    "microsoft-sql-and-amd-in-the-era-of-ai-sqlsat-2026-v3-orlando-2026.pptx": {
+      "id": "74ecbb3e-518b-4ec8-8d7c-0603167f9c88",
+      "revision": "\"{74ECBB3E-518B-4EC8-8D7C-0603167F9C88},2\"",
+      "size": 307261292
+    },
+    "microsoft-sql-and-amd-in-the-era-of-ai-sqlsat-2026.pptx": {
+      "id": "cf2427ef-dbf1-4863-8cca-b2198d9cd1c2",
+      "revision": "\"{CF2427EF-DBF1-4863-8CCA-B2198D9CD1C2},2\"",
+      "size": 369361358
+    },
+    "microsoft-sql-and-amd-in-the-era-of-ai-sqlsat-full-2026.pptx": {
+      "id": "b41337e5-ad41-427a-a6a6-90ad486cee06",
+      "revision": "\"{B41337E5-AD41-427A-A6A6-90AD486CEE06},2\"",
+      "size": 392389501
+    },
+    "microsoft-sql-and-amd-in-the-era-of-ai-v2.pptx": {
+      "id": "1e233fdd-7407-4666-a1b7-ef9908443f2c",
+      "revision": "\"{1E233FDD-7407-4666-A1B7-EF9908443F2C},3\"",
+      "size": 412636410
+    },
+    "migratesqlservertoazureworkshop.pptx": {
+      "id": "22cbd248-b031-203b-8023-0be403000000",
+      "revision": "\"{22CBD248-B031-203B-8023-0BE403000000},3\"",
+      "size": 9462569
+    },
+    "migrating-to-azure-sql-managed-instance.pptx": {
+      "id": "22cbd248-b031-203b-8023-dfe303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-DFE303000000},2\"",
+      "size": 58907039
+    },
+    "modernappsprecon.pptx": {
+      "id": "22cbd248-b031-203b-8023-bbe803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-BBE803000000},2\"",
+      "size": 22349400
+    },
+    "modernize-in-place-with-sql-server-2022-and-amd-final.pptx": {
+      "id": "22cbd248-b031-203b-8023-9ff303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9FF303000000},4\"",
+      "size": 67404896
+    },
+    "modernize-your-data-through-red-hat-enterprise-linux-9-and-sql-server-2022-with-microsoft-azure.pptx": {
+      "id": "22cbd248-b031-203b-8023-3cf103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3CF103000000},5\"",
+      "size": 349425788
+    },
+    "modernize-your-sql-server-to-the-cloud-with-ai-and-monitoring-bob-ward.pptx": {
+      "id": "22cbd248-b031-203b-8023-a8f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-A8F003000000},3\"",
+      "size": 306309136
+    },
+    "pass-summit-and-microsoft-ignite-2023-highlights-for-azure-data.pptx": {
+      "id": "22cbd248-b031-203b-8023-19ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-19EC03000000},4\"",
+      "size": 259747015
+    },
+    "perspectives-on-career-leadership-and-microsoft-data.pptx": {
+      "id": "22cbd248-b031-203b-8023-9beb03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9BEB03000000},4\"",
+      "size": 150023477
+    },
+    "polybase-in-sql-server-2019.pptx": {
+      "id": "22cbd248-b031-203b-8023-42de03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-42DE03000000},2\"",
+      "size": 4482571
+    },
+    "postgresql-for-the-ai-era-from-open-source-to-cloud-native-scale.pptx": {
+      "id": "922e984c-3163-4146-b663-f61c56b44942",
+      "revision": "\"{922E984C-3163-4146-B663-F61C56B44942},3\"",
+      "size": 27881271
+    },
+    "power-ai-applications-with-sql-database-in-microsoft-fabric.pptx": {
+      "id": "71fe7ef8-2648-4199-8960-592fbfe1f26d",
+      "revision": "\"{71FE7EF8-2648-4199-8960-592FBFE1F26D},4\"",
+      "size": 345670700
+    },
+    "pure-booth-accelerating-ai-applications-with-your-data-using-microsoft-sql-nvidia-and-pure-stora.pptx": {
+      "id": "87e1a545-2f1b-4bdd-91a3-36963c428957",
+      "revision": "\"{87E1A545-2F1B-4BDD-91A3-36963C428957},4\"",
+      "size": 197733447
+    },
+    "rh-infra-006174-09-rd1sqlonrhel8-rev-04226019-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-f5da03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-F5DA03000000},2\"",
+      "size": 53035824
+    },
+    "secure-and-scalable-apps-with-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-2cf403000000",
+      "revision": "\"{22CBD248-B031-203B-8023-2CF403000000},2\"",
+      "size": 286867012
+    },
+    "see-the-hybrid-data-story-of-microsoft-azure-and-hpe-v2.pptx": {
+      "id": "22cbd248-b031-203b-8023-5eea03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-5EEA03000000},3\"",
+      "size": 150770920
+    },
+    "sp2609-1-hybrid-cloud-isn-t-a-compromise-virtualization-data-and-ai-with-microsoft-on-the-dell-p.pptx": {
+      "id": "5cd0882e-75c9-4935-b9a1-9a1367d89ba4",
+      "revision": "\"{5CD0882E-75C9-4935-B9A1-9A1367D89BA4},2\"",
+      "size": 569653273
+    },
+    "sql-and-ai-for-developers-in-action.pptx": {
+      "id": "9c6004a6-fdc6-4377-a2ad-49ea91d584e9",
+      "revision": "\"{9C6004A6-FDC6-4377-A2AD-49EA91D584E9},2\"",
+      "size": 227702968
+    },
+    "sql-and-ai-for-the-rest-of-us.pptx": {
+      "id": "842be0e0-4d6a-41ce-a351-ac890abb887a",
+      "revision": "\"{842BE0E0-4D6A-41CE-A351-AC890ABB887A},3\"",
+      "size": 386561625
+    },
+    "sql-bits-2020-inside-sql-server-on-kubernetes.pptx": {
+      "id": "22cbd248-b031-203b-8023-35e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-35E103000000},2\"",
+      "size": 9645508
+    },
+    "sql-bits-2020-sql-server-2019.pptx": {
+      "id": "22cbd248-b031-203b-8023-36e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-36E103000000},2\"",
+      "size": 5997363
+    },
+    "sql-database-in-fabric-roadmap-fabcon-march-2025.pptx": {
+      "id": "deb6c258-30f9-406b-83e7-4bfed7ec26af",
+      "revision": "\"{DEB6C258-30F9-406B-83E7-4BFED7EC26AF},5\"",
+      "size": 135401755
+    },
+    "sql-db-on-azure-single-elastic-managed-hyperscale.pptx": {
+      "id": "22cbd248-b031-203b-8023-05db03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-05DB03000000},2\"",
+      "size": 14211339
+    },
+    "sql-ecs-and-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-85f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-85F103000000},2\"",
+      "size": 93272923
+    },
+    "sql-edge-to-cloud-future-data-driven.pptx": {
+      "id": "22cbd248-b031-203b-8023-e1e303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-E1E303000000},2\"",
+      "size": 6785885
+    },
+    "sql-edge-to-cloud-keynote-sql-server-live-nov-2021-copy.pptx": {
+      "id": "22cbd248-b031-203b-8023-62e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-62E803000000},2\"",
+      "size": 6154195
+    },
+    "sql-edge-to-cloud.pptx": {
+      "id": "22cbd248-b031-203b-8023-7ee103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-7EE103000000},6\"",
+      "size": 8108729
+    },
+    "sql-from-edge-to-cloud-single-slide.pptx": {
+      "id": "22cbd248-b031-203b-8023-8cef03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-8CEF03000000},2\"",
+      "size": 9057535
+    },
+    "sql-mcp-server-bringing-ai-agents-to-your-sql-data.pptx": {
+      "id": "5ad7b072-fa0f-40c9-b3e0-d44969467982",
+      "revision": "\"{5AD7B072-FA0F-40C9-B3E0-D44969467982},3\"",
+      "size": 16515092
+    },
+    "sql-server-2019-and-red-hat-enterprise-linux-8-in-action.pptx": {
+      "id": "22cbd248-b031-203b-8023-f6da03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-F6DA03000000},2\"",
+      "size": 73570404
+    },
+    "sql-server-2019-big-data-clusters.pptx": {
+      "id": "22cbd248-b031-203b-8023-40de03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-40DE03000000},3\"",
+      "size": 5324308
+    },
+    "sql-server-2019-modern-data-platform-ctp-3-0.pptx": {
+      "id": "22cbd248-b031-203b-8023-08db03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-08DB03000000},2\"",
+      "size": 1865155
+    },
+    "sql-server-2019-modern-data-platform-ga.pptx": {
+      "id": "22cbd248-b031-203b-8023-3fde03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3FDE03000000},3\"",
+      "size": 4627175
+    },
+    "sql-server-2019-modern-data-platform-sql-intersection-june-2019.pptx": {
+      "id": "22cbd248-b031-203b-8023-0bdb03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-0BDB03000000},2\"",
+      "size": 113618197
+    },
+    "sql-server-2019-modern-data-platfrom-ctp-2-5.pptx": {
+      "id": "22cbd248-b031-203b-8023-04db03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-04DB03000000},2\"",
+      "size": 7389740
+    },
+    "sql-server-2019-workshop-sqlbits-2020.pptx": {
+      "id": "22cbd248-b031-203b-8023-37e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-37E103000000},2\"",
+      "size": 10858099
+    },
+    "sql-server-2022-and-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-63f103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-63F103000000},2\"",
+      "size": 49718296
+    },
+    "sql-server-2022-cloud-connected-demos-part-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-9be903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9BE903000000},2\"",
+      "size": 111101204
+    },
+    "sql-server-2022-cloud-connected-demos-part-2.pptx": {
+      "id": "22cbd248-b031-203b-8023-9ce903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9CE903000000},2\"",
+      "size": 43998002
+    },
+    "sql-server-2022-data-virtualization-demos.pptx": {
+      "id": "22cbd248-b031-203b-8023-93e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-93E903000000},2\"",
+      "size": 27374902
+    },
+    "sql-server-2022-deep-dive-bob-ward.pptx": {
+      "id": "22cbd248-b031-203b-8023-12e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-12E903000000},2\"",
+      "size": 64343699
+    },
+    "sql-server-2022-engine-demos-part-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-9ae903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9AE903000000},2\"",
+      "size": 78581619
+    },
+    "sql-server-2022-engine-demos-part-2.pptx": {
+      "id": "22cbd248-b031-203b-8023-97e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-97E903000000},2\"",
+      "size": 66946810
+    },
+    "sql-server-2022-hidden-gems-mvp-summit-2023.pptx": {
+      "id": "22cbd248-b031-203b-8023-92e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-92E903000000},2\"",
+      "size": 123710360
+    },
+    "sql-server-2022-hidden-gems.pptx": {
+      "id": "22cbd248-b031-203b-8023-06ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-06EC03000000},4\"",
+      "size": 151163244
+    },
+    "sql-server-2022-iqp-demos-part-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-98e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-98E903000000},2\"",
+      "size": 70052423
+    },
+    "sql-server-2022-iqp-demos-part-2.pptx": {
+      "id": "22cbd248-b031-203b-8023-99e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-99E903000000},2\"",
+      "size": 69762016
+    },
+    "sql-server-2022-narrated-demos.pptx": {
+      "id": "22cbd248-b031-203b-8023-08e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-08E903000000},2\"",
+      "size": 287690926
+    },
+    "sql-server-2022-pure-webinar-june-2022.pptx": {
+      "id": "22cbd248-b031-203b-8023-b5e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-B5E803000000},2\"",
+      "size": 43927830
+    },
+    "sql-server-2022-wheel-of-power.pptx": {
+      "id": "22cbd248-b031-203b-8023-3ce903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3CE903000000},4\"",
+      "size": 50988805
+    },
+    "sql-server-2025-ai-ready-wherever-you-run-it.pptx": {
+      "id": "870cf891-12d7-46ef-8877-0d49d41c2f0e",
+      "revision": "\"{870CF891-12D7-46EF-8877-0D49D41C2F0E},2\"",
+      "size": 214357348
+    },
+    "sql-server-2025-engine-deep-dive.pptx": {
+      "id": "23ba13de-b566-44ea-8513-58a334c552eb",
+      "revision": "\"{23BA13DE-B566-44EA-8513-58A334C552EB},3\"",
+      "size": 186560660
+    },
+    "sql-server-2025-enterprise-ai-ready-database-sql-sat-may-2025.pptx": {
+      "id": "9b3f9c37-d125-4c9c-bfed-d3686b2056ba",
+      "revision": "\"{9B3F9C37-D125-4C9C-BFED-D3686B2056BA},4\"",
+      "size": 288737742
+    },
+    "sql-server-2025-the-ai-ready-enterprise-database-1.pptx": {
+      "id": "1ea7ecf2-c330-4cc0-951c-87aa59d69ef0",
+      "revision": "\"{1EA7ECF2-C330-4CC0-951C-87AA59D69EF0},2\"",
+      "size": 382796335
+    },
+    "sql-server-2025-the-ai-ready-enterprise-database-sqlbits-2025.pptx": {
+      "id": "b4b37995-0c4a-4b59-b1cd-b6cf657dfbfe",
+      "revision": "\"{B4B37995-0C4A-4B59-B1CD-B6CF657DFBFE},2\"",
+      "size": 359005270
+    },
+    "sql-server-2025-the-ai-ready-enterprise-database.pptx": {
+      "id": "bdfd8e38-ec96-417d-bb42-8c5a3e49cacc",
+      "revision": "\"{BDFD8E38-EC96-417D-BB42-8C5A3E49CACC},4\"",
+      "size": 1041218003
+    },
+    "sql-server-and-amd-in-the-era-of-ai-pass-summit.pptx": {
+      "id": "a8b5150f-77f7-49fd-a88a-52d0010375fa",
+      "revision": "\"{A8B5150F-77F7-49FD-A88A-52D0010375FA},2\"",
+      "size": 189277776
+    },
+    "sql-server-and-amd-in-the-era-of-ai.pptx": {
+      "id": "7a7f9dce-9aa7-4957-840c-62e8153a1e33",
+      "revision": "\"{7A7F9DCE-9AA7-4957-840C-62E8153A1E33},2\"",
+      "size": 43975591
+    },
+    "sql-server-and-windows-server-better-together-on-azure-sql-bits-2024.pptx": {
+      "id": "22cbd248-b031-203b-8023-82f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-82F003000000},2\"",
+      "size": 175086210
+    },
+    "sql-server-by-example.pptx": {
+      "id": "22cbd248-b031-203b-8023-79e003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-79E003000000},2\"",
+      "size": 3432294
+    },
+    "sql-server-containers.pptx": {
+      "id": "22cbd248-b031-203b-8023-aae103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-AAE103000000},2\"",
+      "size": 4918841
+    },
+    "sql-server-in-the-era-of-ai-final.pptx": {
+      "id": "22cbd248-b031-203b-8023-9ef303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-9EF303000000},2\"",
+      "size": 164873170
+    },
+    "sql-server-modernization-with-hpe.pptx": {
+      "id": "22cbd248-b031-203b-8023-aaef03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-AAEF03000000},2\"",
+      "size": 139620939
+    },
+    "sql-versioning-explained.pptx": {
+      "id": "a908e2da-278f-404d-b6b7-da2451936fb2",
+      "revision": "\"{A908E2DA-278F-404D-B6B7-DA2451936FB2},2\"",
+      "size": 47695434
+    },
+    "sqlsecruity-tm.pptx": {
+      "id": "22cbd248-b031-203b-8023-25e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-25E903000000},2\"",
+      "size": 16641214
+    },
+    "sqlserverandazuredatawhattousewhen-charlotte-feb-2020.pptx": {
+      "id": "22cbd248-b031-203b-8023-3bdf03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3BDF03000000},2\"",
+      "size": 37467018
+    },
+    "sqlserverandazuredatawhattousewhen-long.pptx": {
+      "id": "22cbd248-b031-203b-8023-47de03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-47DE03000000},2\"",
+      "size": 37575988
+    },
+    "sqlserverandazuredatawhattousewhen-shortversion.pptx": {
+      "id": "22cbd248-b031-203b-8023-41de03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-41DE03000000},2\"",
+      "size": 31109190
+    },
+    "t13-schema-management-and-evolution.pptx": {
+      "id": "22cbd248-b031-203b-8023-5ff003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-5FF003000000},2\"",
+      "size": 19016762
+    },
+    "take-control-of-your-data-using-microsoft-azure-hybrid-and-hpe-greenlake-v2.pptx": {
+      "id": "22cbd248-b031-203b-8023-5dea03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-5DEA03000000},3\"",
+      "size": 139561161
+    },
+    "take-control-of-your-data-using-microsoft-azure-hybrid.pptx": {
+      "id": "22cbd248-b031-203b-8023-15ea03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-15EA03000000},2\"",
+      "size": 121719748
+    },
+    "the-azure-powered-sql-server-azure-data-conference.pptx": {
+      "id": "22cbd248-b031-203b-8023-14e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-14E903000000},2\"",
+      "size": 153740665
+    },
+    "the-developers-guide-to-azure-sql-hyperscale-final.pptx": {
+      "id": "167b9928-4f9c-4744-924e-a4d2e1831f14",
+      "revision": "\"{167B9928-4F9C-4744-924E-A4D2E1831F14},2\"",
+      "size": 29307962
+    },
+    "the-developers-guide-to-azure-sql-hyperscale.pptx": {
+      "id": "39c42219-2574-400c-a6bb-60cb04cb73b3",
+      "revision": "\"{39C42219-2574-400C-A6BB-60CB04CB73B3},2\"",
+      "size": 531989608
+    },
+    "the-future-is-now-for-sql-with-ai-and-microsoft-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-56f303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-56F303000000},6\"",
+      "size": 297108946
+    },
+    "the-importance-of-data-in-the-era-of-ai-latest.pptx": {
+      "id": "e6a280e6-6ad8-47ed-8c02-062686465190",
+      "revision": "\"{E6A280E6-6AD8-47ED-8C02-062686465190},4\"",
+      "size": 115785938
+    },
+    "the-mechanics-of-sql-server.pptx": {
+      "id": "22cbd248-b031-203b-8023-43de03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-43DE03000000},2\"",
+      "size": 2888856
+    },
+    "the-sql-dev-experience-beyond-rdbms-and-ai.pptx": {
+      "id": "22cbd248-b031-203b-8023-31ec03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-31EC03000000},6\"",
+      "size": 202341566
+    },
+    "the-sql-experience-is-beyond-rdbms-with-ai-for-startups-to-the-enterprise-asad-khan.pptx": {
+      "id": "22cbd248-b031-203b-8023-92f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-92F003000000},2\"",
+      "size": 397325812
+    },
+    "the-sql-server-2022-workshop-1-2.pptx": {
+      "id": "22cbd248-b031-203b-8023-f1e803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-F1E803000000},4\"",
+      "size": 13644191
+    },
+    "thurs-aug-15-getting-started-with-sql-ai-and-microsoft-fabric.pptx": {
+      "id": "22cbd248-b031-203b-8023-d1f203000000",
+      "revision": "\"{22CBD248-B031-203B-8023-D1F203000000},3\"",
+      "size": 551368556
+    },
+    "understanding-memory-with-sql-server-and-azure-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-25e103000000",
+      "revision": "\"{22CBD248-B031-203B-8023-25E103000000},2\"",
+      "size": 1764677
+    },
+    "unlocking-azure-sql-insights-with-microsoft-fabric-beyond-traditional-etl.pptx": {
+      "id": "22cbd248-b031-203b-8023-5ef303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-5EF303000000},2\"",
+      "size": 226938843
+    },
+    "using-azure-and-foundry-local-for-agent-ai-apps-with-your-data.pptx": {
+      "id": "dbe94748-8e8c-4f88-a415-a329142c7455",
+      "revision": "\"{DBE94748-8E8C-4F88-A415-A329142C7455},4\"",
+      "size": 334362517
+    },
+    "vs-live-austin-2022-keynote-1-1.pptx": {
+      "id": "22cbd248-b031-203b-8023-bce803000000",
+      "revision": "\"{22CBD248-B031-203B-8023-BCE803000000},2\"",
+      "size": 93063485
+    },
+    "vs-live-msft-hq-july-2023-startup-to-enterprise-with-azure-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-acea03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-ACEA03000000},2\"",
+      "size": 199368378
+    },
+    "vs-live-vegas-2023-devops-and-sqlcontainers.pptx": {
+      "id": "22cbd248-b031-203b-8023-40e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-40E903000000},2\"",
+      "size": 15024772
+    },
+    "vs-live-vegas-2023-startup-to-enterprise-with-azure-sql.pptx": {
+      "id": "22cbd248-b031-203b-8023-42e903000000",
+      "revision": "\"{22CBD248-B031-203B-8023-42E903000000},2\"",
+      "size": 227519373
+    },
+    "vs-msft-hq-july-2023-devops-and-sqlcontainers.pptx": {
+      "id": "22cbd248-b031-203b-8023-abea03000000",
+      "revision": "\"{22CBD248-B031-203B-8023-ABEA03000000},2\"",
+      "size": 27797332
+    },
+    "w20-database-concurrency-for-developers.pptx": {
+      "id": "22cbd248-b031-203b-8023-60f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-60F003000000},4\"",
+      "size": 22489448
+    },
+    "welcome-to-the-age-of-sql-copilots.pptx": {
+      "id": "22cbd248-b031-203b-8023-87f303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-87F303000000},4\"",
+      "size": 228516184
+    },
+    "welcome-to-the-world-of-sql-and-ai.pptx": {
+      "id": "22cbd248-b031-203b-8023-24f303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-24F303000000},3\"",
+      "size": 566610481
+    },
+    "welcome-to-the-world-of-sql-copilots-2.pptx": {
+      "id": "22cbd248-b031-203b-8023-80f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-80F003000000},4\"",
+      "size": 51972290
+    },
+    "what-s-new-in-the-sql-core-engine.pptx": {
+      "id": "2c97d67b-0b6f-489f-8775-bf0d19d276fc",
+      "revision": "\"{2C97D67B-0B6F-489F-8775-BF0D19D276FC},2\"",
+      "size": 357523160
+    },
+    "what-you-should-know-about-always-on-availability-groups-sql-bits-2024.pptx": {
+      "id": "22cbd248-b031-203b-8023-71f003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-71F003000000},4\"",
+      "size": 300204523
+    },
+    "what-you-should-know-about-always-on-availability-groups-sql-sat-austin-march-2024.pptx": {
+      "id": "22cbd248-b031-203b-8023-3cf003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-3CF003000000},2\"",
+      "size": 249449459
+    },
+    "what-you-should-know-about-always-on-availability-groups.pptx": {
+      "id": "6581ea82-df52-4d8f-8b00-01c0bc2e3a5a",
+      "revision": "\"{6581EA82-DF52-4D8F-8B00-01C0BC2E3A5A},2\"",
+      "size": 241099998
     }
   }
 }

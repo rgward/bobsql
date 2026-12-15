@@ -16,7 +16,10 @@ const option = name => args.find(arg => arg.startsWith(`--${name}=`))?.split("="
 const dryRun = args.includes("--dry-run");
 const limit = option("limit") ? Number(option("limit")) : Infinity;
 const deadline = option("max-minutes") ? Date.now() + Number(option("max-minutes")) * 60000 : Infinity;
-if (!(limit > 0) || !(deadline > Date.now())) throw new Error("Invalid --limit or --max-minutes");
+const parallel = option("parallel") ? Number(option("parallel")) : 1;
+if (!(limit > 0) || !(deadline > Date.now()) || !Number.isInteger(parallel) || parallel < 1 || parallel > 6) {
+  throw new Error("Invalid --limit, --max-minutes, or --parallel");
+}
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const ASSET = /^[a-z0-9]+(?:-[a-z0-9]+)*\.pptx$/;
 
@@ -24,6 +27,18 @@ function gh(...params) {
   const result = spawnSync("gh", params, { encoding: "utf8", maxBuffer: 64 * 1024 ** 2 });
   if (result.status !== 0) throw new Error(`gh ${params.slice(0, 2).join(" ")} failed: ${(result.stderr || "").trim()}`);
   return result.stdout;
+}
+
+// Non-blocking gh, so other decks keep downloading while one uploads.
+function ghAsync(...params) {
+  return new Promise((resolve, reject) => {
+    const child = spawn("gh", params, { stdio: ["ignore", "ignore", "pipe"] });
+    let stderr = "";
+    child.stderr.setEncoding("utf8").on("data", chunk => { stderr += chunk; });
+    child.on("error", reject);
+    child.on("close", code => code === 0 ? resolve()
+      : reject(new Error(`gh ${params.slice(0, 2).join(" ")} failed: ${stderr.trim()}`)));
+  });
 }
 
 function plan() {
@@ -212,23 +227,26 @@ async function main() {
       changed = true;
       console.log(`Removed ${name}`);
     }
-    let uploaded = 0, skipped = 0;
+    let uploaded = 0, skipped = 0, started = 0;
     if (todo.length) {
       fs.mkdirSync(profile);
       session = await publicSession(profile);
     }
-    for (const deck of todo) {
-      if (uploaded >= limit || Date.now() > deadline) break;
+    const queue = [...todo];
+    async function publishDeck(deck) {
       const file = path.join(work, deck.name);
-      const started = Date.now();
-      let published = false;
-      for (let attempt = 1; attempt <= 3 && !published; attempt++) {
+      const began = Date.now();
+      for (let attempt = 1; attempt <= 3; attempt++) {
         try {
           const url = await session.downloadUrl(deck);
-          if (!url) break;
+          if (!url) {
+            skipped++;
+            console.log(`Skipped ${deck.filename}: changed in OneDrive since the last inventory`);
+            return;
+          }
           await downloadTo(url, file, deck.size);
-          gh("release", "upload", TAG, `${file}#${deck.label}`, "-R", REPOSITORY, "--clobber");
-          published = true;
+          await ghAsync("release", "upload", TAG, `${file}#${deck.label}`, "-R", REPOSITORY, "--clobber");
+          break;
         } catch (error) {
           if (attempt === 3) throw new Error(`${deck.filename}: ${error.message}`);
           console.log(`Retrying ${deck.name} after: ${error.message}`);
@@ -237,18 +255,22 @@ async function main() {
           fs.rmSync(file, { force: true });
         }
       }
-      if (!published) {
-        skipped++;
-        console.log(`Skipped ${deck.filename}: changed in OneDrive since the last inventory`);
-        continue;
-      }
       manifest.assets[deck.name] = { id: deck.id, revision: deck.revision, size: deck.size };
       saveManifest(manifest, work);
       changed = false;
       uploaded++;
       console.log(`Uploaded ${uploaded}/${todo.length}: ${deck.name} (${(deck.size / 1048576).toFixed(0)} MB, ` +
-        `${((Date.now() - started) / 1000).toFixed(0)} s)`);
+        `${((Date.now() - began) / 1000).toFixed(0)} s)`);
     }
+    let failure;
+    await Promise.all(Array.from({ length: parallel }, async () => {
+      while (queue.length && !failure && started < limit && Date.now() <= deadline) {
+        started++;
+        try { await publishDeck(queue.shift()); }
+        catch (error) { failure = error; }
+      }
+    }));
+    if (failure) throw failure;
     if (changed) saveManifest(manifest, work);
     if (!fs.existsSync(manifestFile)) saveManifest(manifest, work);
     const remaining = todo.length - uploaded - skipped;
