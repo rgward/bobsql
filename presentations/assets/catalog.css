@@ -27,12 +27,22 @@
 .deck-title { font-weight: 650; overflow-wrap: anywhere; }
 .md-typeset .deck-title mark { padding: 0 .1em; border-radius: .15em; color: inherit; background: #ffe58f; }
 [data-md-color-scheme="slate"] .md-typeset .deck-title mark { background: #6b5800; }
+/* Material's slate + blue palette renders links dark blue on a dark background. */
+[data-md-color-scheme="slate"] { --md-typeset-a-color: #7ab8ff; }
 .deck-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
 .deck-chip { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 1rem; padding: .05rem .6rem; font-size: .68rem; }
 .deck-event, .deck-match { font-size: .7rem; color: var(--md-default-fg-color--light); }
 .deck-match { font-style: italic; }
 .deck-location { font-size: .7rem; overflow-wrap: anywhere; }
 .deck-location p { margin: .2rem 0 0; white-space: pre-line; }
+/* Material draws every <details> as an admonition; keep this one a small inline disclosure. */
+.md-typeset details.deck-location { margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; font-size: .7rem; }
+.md-typeset details.deck-location > summary { display: inline; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; min-height: 0;
+  font-weight: 400; color: var(--md-default-fg-color--light); text-decoration: underline dotted; cursor: pointer; }
+.md-typeset details.deck-location > summary::before, .md-typeset details.deck-location > summary::after { display: none; }
+.md-typeset details.deck-location > summary:hover { color: var(--md-accent-fg-color); }
+.md-typeset details.deck-location > p { margin: .2rem 0 0; padding: 0; }
+.deck-earlier { color: var(--md-default-fg-color--light); }
 .deck-access { font-size: .7rem; }
 .md-typeset .deck-download { font-weight: 700; }
 .md-typeset .deck-archive { color: var(--md-default-fg-color--light); text-decoration: underline; }

@@ -202,6 +202,22 @@ class DownloadTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             portal.select_downloads(inventory, {decks[0]["id"]: {"download": "yes"}})
 
+    def test_archive_copies_point_to_the_downloadable_newest_version(self):
+        source = {"root": "/approved", "share": "s", "collectionUrl": "https://aka.ms/bobwardms"}
+        items, decks = [], []
+        for number, folder, modified in ((1, "PASS Summit 2024", "2024-11-01T00:00:00Z"),
+                                         (2, "SQLBits 2026", "2026-04-01T00:00:00Z")):
+            item = {**inventory_item(number, "Hyperscale Deep Dive.pptx", folder, modified),
+                    "sourceUrl": f"https://onedrive.live.com/?id=%2Fapproved%2F{number}.pptx&redeem=s"}
+            items.append(item)
+            decks.append({**item, "title": "Hyperscale Deep Dive", "slides": []})
+        links = {items[1]["id"]: {"url": "https://example.test/new.pptx", "size": 5}}
+        old, new = sorted(catalog_records({"presentations": items}, {"presentations": decks}, source, {}, links),
+                          key=lambda record: record["updated"])
+        self.assertNotIn("newerVersion", new)
+        self.assertEqual(old["newerVersion"], {"id": items[1]["id"], "conference": "SQLBits 2026",
+                                               "url": "https://example.test/new.pptx", "size": 5})
+
     def test_only_published_assets_become_download_links(self):
         deck = inventory_item(1, "Deck.pptx", "SQLBits 2026", "2026-04-01T00:00:00Z")
         manifest = {"repository": "rgward/bobsql", "tag": "decks",

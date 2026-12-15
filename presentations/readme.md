@@ -3,7 +3,8 @@
 The public portal is published at
 <https://rgward.github.io/bobsql/presentations/> alongside the existing BobSQL
 homepage and examples. It uses MkDocs Material. The page opens on the **10 most recently updated decks**
-(title, category chips, event, and the OneDrive modified date) and offers
+(title, category chips, event, and the OneDrive modified date; earlier copies of
+a talk whose newest version is downloadable are left out of this view) and offers
 category buttons, conference/collection and year filters, and
 [keyword search](#keyword-search). Everything is static: the page calls nothing
 but GitHub Pages, and it counts no clicks or views.
@@ -43,8 +44,10 @@ Microsoft account, Graph app registration, or access to the rest of OneDrive.
   [Downloads](#downloads)).
 
 Titles of current decks download the PPTX directly; older decks link to the
-OneDrive archive. Each result row has a disclosure with the deck's exact
-OneDrive folder and filename. Descriptions can be
+OneDrive archive. An archive copy of a talk whose newest version is in the
+release is marked **Earlier version** with a link to that download. Each
+result row has a small "Where is this in OneDrive?" disclosure with the deck's
+exact folder and filename. Descriptions can be
 edited in `annotations.json`; the default sentence uses inferred technology
 labels and the collection name, not copied slide content. Search, category,
 conference/collection, and year combine; Reset clears them all. Decks without

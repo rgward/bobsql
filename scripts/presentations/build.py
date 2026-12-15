@@ -179,7 +179,15 @@ def catalog_records(inventory, catalog, source, annotations, downloads=None):
     # Most recently modified first; the portal shows the first RECENT_COUNT decks by default.
     records.sort(key=lambda entry: (entry[1]["title"].casefold(), entry[1]["conference"].casefold()))
     records.sort(key=lambda entry: entry[0], reverse=True)
-    return [record for _, record in records]
+    records = [record for _, record in records]
+    # Point archive copies of a talk at its downloadable newest version (same talk_key).
+    newest = {talk_key(record["filename"]): record for record in records if "download" in record}
+    for record in records:
+        current = newest.get(talk_key(record["filename"]))
+        if current and current is not record and "download" not in record:
+            record["newerVersion"] = {"id": current["id"], "conference": current["conference"],
+                                      "url": current["download"]["url"], "size": current["download"]["size"]}
+    return records
 
 
 def fold(text):
@@ -343,6 +351,9 @@ def build():
         download = record.get("download")
         href = html.escape(download["url"] if download else record["collectionUrl"], quote=True)
         kind = f"download ({download['size'] / 1048576:.0f} MB)" if download else "OneDrive archive"
+        if record.get("newerVersion"):
+            newer = html.escape(record["newerVersion"]["url"], quote=True)
+            kind = f'earlier version; <a href="{newer}">download the newest</a>'
         lines.append(f'<li><a href="{href}">{title}</a> &mdash; {kind} '
                      f'<br>Folder: {html.escape(record["sourceFolder"] or "Main collection")} '
                      f'&middot; File: {html.escape(record["filename"])}</li>')

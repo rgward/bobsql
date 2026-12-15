@@ -125,6 +125,11 @@
       const download = element("a", `Download PPTX \u00b7 ${formatSize(deck.download.size)}`, "deck-download");
       download.href = deck.download.url;
       access.append(download);
+    } else if (deck.newerVersion) {
+      const newer = element("a", `Download the newest version (${deck.newerVersion.conference}) \u00b7 ` +
+        formatSize(deck.newerVersion.size), "deck-download");
+      newer.href = deck.newerVersion.url;
+      access.append(element("span", "Earlier version \u00b7 ", "deck-earlier"), newer);
     } else {
       const archive = element("a", "OneDrive archive", "deck-archive");
       archive.href = deck.collectionUrl;
@@ -132,7 +137,7 @@
     }
     item.append(access);
     const place = element("details", null, "deck-location");
-    place.append(element("summary", deck.download ? "Original in OneDrive" : "Find it in the archive"),
+    place.append(element("summary", "Where is this in OneDrive?"),
       element("p", `Folder: ${deck.sourceFolder || "Main collection"}\nFile: ${deck.filename}`));
     item.append(place);
     return item;
@@ -204,9 +209,9 @@
     browse.hidden = !recent;
     if (recent) {
       heading.textContent = "Most recent presentations";
-      count.textContent = `The ${Math.min(RECENT, decks.length)} most recently updated of ${decks.length} presentations. ` +
+      count.textContent = `The ${Math.min(RECENT, decks.length)} most recently updated talks of ${decks.length} presentations. ` +
         "Search, pick a category, or browse everything to find the rest.";
-      for (const deck of decks.slice(0, RECENT)) results.append(row({ deck }));
+      for (const deck of decks.filter(deck => !deck.newerVersion).slice(0, RECENT)) results.append(row({ deck }));
       browse.textContent = `Browse all ${decks.length} presentations`;
       return;
     }
