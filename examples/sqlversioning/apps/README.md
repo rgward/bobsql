@@ -54,6 +54,10 @@ Numbers remain in the folder names, navigation, headings, script filenames,
 and browser URLs. Existing browser links and saved step history continue to work.
 
 For a named local instance use `--server '.\SQL2025'`.
+SQL connections require encryption and validate the server certificate.
+Configure SQL Server with a certificate trusted by Windows and use a server
+hostname matching that certificate. A self-signed or mismatched certificate
+will fail visibly; install a trusted certificate rather than disabling validation.
 The server binds only to loopback and rejects cross-origin execution requests.
 Run it from your normal Windows session with appropriate SQL permissions;
 these diagnostic demos assume SQL Server sysadmin.

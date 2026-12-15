@@ -1,7 +1,8 @@
 # BobSQL
 
 SQL Server and Azure SQL examples, book companion scripts, and hands-on
-troubleshooting guides.
+troubleshooting guides. Browse and search them on the
+[BobSQL website](https://rgward.github.io/bobsql/).
 
 ## Start here
 
@@ -9,7 +10,7 @@ troubleshooting guides.
 | --- | --- |
 | Examples | [Demo catalog](examples/readme.md) |
 | Book companion material | [Chapter scripts](books/) |
-| Troubleshooting | [tempdb diagnostics](troubleshoot/tempdb/readme.md) |
+| Troubleshooting | [Performance, tempdb, and backup/recovery diagnostics](troubleshoot/readme.md) |
 
 Read the selected collection's README for prerequisites, execution order, and
 cleanup. There is no shared build or deployment command. Use disposable labs for
@@ -45,7 +46,31 @@ Open this repository in VS Code to use the
 [workspace skills](.github/skills/) for demos and troubleshooting. Ask for a
 scenario or invoke its skill from the chat slash-command menu.
 
+The [performance troubleshooting skills](troubleshoot/performance/readme.md)
+cover high CPU, blocking, deadlocks, memory grants, read IO, buffer pool churn,
+and healthy cache occupancy. They guide evidence collection and require approval
+for changes; they do not run remediation agents.
+
+The [backup and recovery category](troubleshoot/backup-recovery/readme.md)
+starts with general log truncation troubleshooting, whether or not backups are
+running. Use the [log-truncation skill](.github/skills/log-truncation/SKILL.md)
+for read-only SQL Server diagnosis of transactions, backup requirements,
+replicas, replication/CDC, checkpoints and VLF reuse. The separate native
+backup-overlap lab demonstrates one branch, not a vendor-specific prerequisite.
+
+For hands-on learning, [Fix SQL with Bob](troubleshoot/performance/reproduce.md)
+provides nine standalone labs for Azure SQL Database and SQL Server 2025 with reproduction scripts,
+diagnosis, suggested solutions, verification, and cleanup. Use the
+[fix-sql-labs skill](.github/skills/fix-sql-labs/SKILL.md) for a guided walkthrough.
+These deliberately disruptive labs require disposable databases and explicit
+approval; no database agent or monitoring preview is required.
+
 ## Contributing and security
+
+Suggest examples and troubleshooting topics, or support existing ideas, in
+[Ideas Discussions](https://github.com/rgward/bobsql/discussions/categories/ideas).
+Use [Issues](https://github.com/rgward/bobsql/issues/new/choose) for bugs and
+documentation corrections. Do not include secrets or production captures.
 
 Include a local README with prerequisites and cleanup when adding a demo, and
 update its catalog entry and skill.

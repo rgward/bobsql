@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vote for what Bob should add
+    url: https://github.com/rgward/bobsql/discussions/categories/ideas
+    about: Suggest an example or troubleshooting topic, or vote on an existing idea.

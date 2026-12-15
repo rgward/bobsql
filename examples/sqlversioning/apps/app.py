@@ -162,7 +162,7 @@ class DemoRunner:
     def connection(self, timeout: int = 0) -> Any:
         connection = connect(
             f"Server={self.server};Database=master;Trusted_Connection=yes;"
-            "Encrypt=no;TrustServerCertificate=yes",
+            "Encrypt=yes;TrustServerCertificate=no",
             timeout=5,
         )
         connection.autocommit = True

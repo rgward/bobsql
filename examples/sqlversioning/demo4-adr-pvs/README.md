@@ -38,6 +38,14 @@ python dbcc_page_viewer_adr.py
 # Open http://localhost:5051
 ```
 
+The standalone viewer binds only to loopback with debug mode disabled and
+rejects nonlocal hosts and cross-origin POSTs. Configure the SQL destination at
+startup, for example `python dbcc_page_viewer_adr.py --server 'sql.example.test\SQL2025'`;
+the browser cannot change it. Database selection is limited to the three lab
+databases. SQL connections require encryption and a trusted server certificate
+matching the configured hostname; certificate errors are not bypassed.
+Database text and PVS diagnostics are escaped before rendering as HTML.
+
 ## How to Run
 
 For multi-session scripts, open each `-session1` / `-session2` file in a separate SSMS window and follow the `>>> Go to Session N` cues.
