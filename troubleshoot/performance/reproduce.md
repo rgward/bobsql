@@ -4,10 +4,10 @@ These are **deliberately unhealthy, disposable lab databases**, adapted from the
 database-agent test workloads in `databaseagents\systemagents`. No database agent,
 monitoring setup, sqlsim, private server, subscription, or deployment is required.
 Scope: **Azure SQL Database** (the original baseline) and **SQL Server 2025**
-(on-premises, in a VM, or in a container). Earlier SQL Server versions are not
-supported.
-The lab T-SQL is the same on both; see [Platforms](#platforms) for what differs. Azure SQL Managed Instance
-should behave like SQL Server but has not been tested.
+(on-premises, in a VM, or in a container). The lab T-SQL is the same on both;
+see [Platforms](#platforms) for what differs. Earlier SQL Server versions,
+Azure SQL Managed Instance, and SQL database in Microsoft Fabric may work but
+have not been tested.
 Use the existing `perf-*` skills for real incidents, not these reproductions.
 
 ## Scenarios

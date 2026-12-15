@@ -22,13 +22,14 @@ description: "Reproduce and fix deliberate Azure SQL Database and SQL Server 202
    and obtain mutation approval separately. Compare the same workload and distinct
    time windows before/after. Do not promise that memory percentages, session
    counts or missing-index suggestions prove a diagnosis.
-5. Report observations versus assumptions honestly. SQL Server must be 2025;
-   decline older versions. On SQL Server, follow the
+5. Report observations versus assumptions honestly. Supported targets are Azure SQL
+   Database and SQL Server 2025. Earlier SQL Server versions, Managed Instance and
+   SQL database in Fabric may work but are untested: say so before proceeding and
+   report results as untested. On SQL Server, follow the
    guide's Platforms section: use Windows auth (`-Authentication Windows` in the
    runner) and never change `max server memory`, cores or other instance-wide
    settings except on a dedicated test instance the user owns and approves.
    Six labs ran on SQL Server 2025; the Azure runs were only validated offline.
-   Managed Instance is untested.
    Keep query/data captures private. Cleanup/drop/scaling needs explicit approval;
    stop workload connections first and follow cancellation/rollback instructions.
 
