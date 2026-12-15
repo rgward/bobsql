@@ -8,9 +8,12 @@ compute and storage are billable.
 
 ## Performance labs
 
-These nine labs target **Azure SQL Database**. Read the
+These nine labs run on **Azure SQL Database** and **SQL Server** (on-premises,
+VM, or container). Read the
 [shared setup, permissions, sizing, and cleanup requirements](performance/reproduce.md);
-the larger memory and IO labs use roughly 9-20 GB. For Copilot-guided learning,
+the larger memory and IO labs use roughly 9-20 GB. On SQL Server, the CPU,
+memory-grant, and memory/IO labs need a small or memory-capped test instance;
+see [Platforms](performance/reproduce.md#platforms). For Copilot-guided learning,
 use the [fix-sql-labs skill](../.github/skills/fix-sql-labs/SKILL.md).
 
 | Lab | What to explore |

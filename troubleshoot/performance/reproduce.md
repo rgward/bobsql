@@ -1,9 +1,12 @@
-# Standalone Azure SQL performance labs
+# Standalone SQL performance labs
 
 These are **deliberately unhealthy, disposable lab databases**, adapted from the
 database-agent test workloads in `databaseagents\systemagents`. No database agent,
 monitoring setup, sqlsim, private server, subscription, or deployment is required.
-Scope: **Azure SQL Database**. SQL Server and Managed Instance are not validated.
+Scope: **Azure SQL Database** (the original baseline) and **SQL Server 2016 SP1
+or later** (tested on SQL Server 2025), on-premises, in a VM, or in a container.
+The lab T-SQL is the same on both; see [Platforms](#platforms) for what differs. Azure SQL Managed Instance
+should behave like SQL Server but has not been tested.
 Use the existing `perf-*` skills for real incidents, not these reproductions.
 
 ## Scenarios
@@ -20,22 +23,56 @@ Use the existing `perf-*` skills for real incidents, not these reproductions.
 | [Buffer churn](memory-pressure/readme.md) | `perf_lab_memory_pressure` | 1 | **~13.5 GiB**, paced random ranges |
 | [Healthy full cache](high-bpool/readme.md) | `perf_lab_healthy_cache` | 1, then idle | **~8.9 GiB**, scan once; no fix |
 
+## Platforms
+
+| | Azure SQL Database | SQL Server (on-premises, VM, container) |
+|---|---|---|
+| Create the lab database | Azure portal or your approved process, in an isolated logical server | `CREATE DATABASE [perf_lab_missing_index];` (exact lab name) on a dedicated test instance; `SIMPLE` recovery is fine |
+| Connect | Microsoft Entra (`-G`) | Windows authentication (`-E`), or Entra if the instance is Entra-enabled |
+| [diagnose.sql](diagnose.sql) | `sys.dm_db_resource_stats` CPU/IO and database wait stats | Scheduler-monitor CPU per minute and **instance-wide** wait stats |
+| Diagnostic permissions | `VIEW DATABASE STATE` / `VIEW DATABASE PERFORMANCE STATE` | `VIEW SERVER STATE` (2019 and earlier) or `VIEW SERVER PERFORMANCE STATE` (2022+) |
+| Clean up | Delete the database to stop billing | `DROP DATABASE` after [cleanup.sql](cleanup.sql) |
+
+The signals some labs depend on come from the **size of the target**, not the
+SQL. Azure's baseline is 2 vCores and about 10 GiB of engine memory. A
+workstation or production-sized server usually has far more, so:
+
+- **Missing index, query antipattern, blocking, deadlocks:** reproduce on any
+  SQL Server instance; size does not matter.
+- **CPU capacity:** 64 sessions of efficient seeks only saturate a small
+  instance. Use a VM or container with 2-4 cores. Do not change processor
+  affinity or Resource Governor on a shared instance to imitate it.
+- **Memory grants:** each of the 8 sorts asks for roughly 700 MB, so grants
+  queue (`RESOURCE_SEMAPHORE`) only when query workspace memory is a few GB.
+  Use a dedicated test instance with `max server memory` around 4096 MB.
+- **Physical reads, buffer churn, healthy full cache:** these assume a buffer
+  pool of about 10 GiB against 9-20 GiB of data. Use a dedicated test instance
+  with `max server memory` near 10240 MB (and the same 32 GiB of free disk),
+  or the data fits in memory and the expected signal never appears.
+
+Change `max server memory`, cores, or other instance-wide settings only on a
+test instance you own, never on a shared or production server, and record the
+original values so you can restore them.
+
 ## Safety, provisioning, permissions, and cost
 
-1. Manually provision only the chosen **exact database name** in an isolated Azure
-   SQL logical server, using the Azure portal or your approved provisioning process.
-   Do not rename a production database to bypass the guards. No provisioning SQL or
-   automatic scaling is supplied. Allow firewall/network access only as needed.
+1. Create only the chosen **exact database name**, on an isolated Azure SQL
+   logical server or a dedicated SQL Server test instance (see
+   [Platforms](#platforms)). Do not rename a production database to bypass the
+   guards. No provisioning SQL or automatic scaling is supplied. On Azure, allow
+   firewall/network access only as needed.
 2. The source baseline is provisioned General Purpose standard-series **2 vCores**
    (`GP_Gen5_2`), historically ~5.19 GiB/vCore (~10.38 GiB engine memory).
    This is an assumption, not a current SKU guarantee or buffer pool entitlement.
+   For SQL Server, use the [Platforms](#platforms) sizing notes instead.
    Check current limits, quotas, storage pricing and available memory. For the
    large labs allow **at least 32 GiB data maximum size plus log/headroom**, and
    budget setup time, data/log IO, compute and storage costs. Shared elastic pools,
    serverless autoscaling and larger SKUs can invalidate the intended signals.
    No script changes a service objective. Manual scaling costs money and may
    interrupt connections; obtain separate approval and repeat the same workload.
-3. Use SSMS with Microsoft Entra authentication (or an approved SQL login), connected
+3. Use SSMS with Microsoft Entra authentication, Windows authentication on SQL
+   Server, or an approved SQL login, connected
    **directly to the selected database**, not `master`. A disposable lab owner can
    create/drop objects, alter procedures, Query Store and database settings.
    Diagnostics need database performance visibility (`VIEW DATABASE STATE` and,
@@ -91,19 +128,30 @@ $sql = $approval + "`n" + (Get-Content .\highcpu-missing-index\01-setup.sql -Raw
 if ($LASTEXITCODE) { throw 'Stop: SQL failed' }
 ```
 
+For SQL Server with Windows authentication, use `-S YOUR-SERVER\INSTANCE -E`
+instead of `-S "tcp:$server,1433" ... -G`.
 `-G` requires a sqlcmd build supporting your configured Microsoft Entra integrated
 authentication. Test authentication with `SELECT DB_NAME()` first. For SSMS
 interactive MFA, prefer the SSMS workflow; do not embed passwords or access tokens.
-Keep encryption/certificate validation enabled (do not add `-C` to bypass trust).
+Keep encryption/certificate validation enabled (do not add `-C` to bypass trust),
+except for a local SQL Server lab instance that only has a self-signed certificate.
 
 For the six identical-loop scenarios, optional
 [run-workload.ps1](run-workload.ps1) starts real parallel sqlcmd connections using
-PowerShell 7 and Entra `-G`. It never sets up, fixes, scales or cleans databases.
-Example, **only after setup**:
+PowerShell 7. It never sets up, fixes, scales or cleans databases.
+`-Authentication` is `Entra` (default, sqlcmd `-G`) or `Windows` (`-E`).
+A plain host name connects to `tcp:host,1433`; `HOST\INSTANCE` or `host,port`
+is used as given. `-TrustServerCertificate` (sqlcmd `-C`) is only for a local
+lab instance with a self-signed certificate.
+Examples, **only after setup**:
 
 ```powershell
+# Azure SQL Database
 .\run-workload.ps1 -Server $server -Scenario highcpu-missing-index `
     -Database perf_lab_missing_index -Users 5 -ApproveLab
+# Local SQL Server default instance
+.\run-workload.ps1 -Server localhost -Authentication Windows -TrustServerCertificate `
+    -Scenario highcpu-missing-index -Database perf_lab_missing_index -Users 5 -ApproveLab
 ```
 
 Keep the process attended. It discards workload result output to Windows `NUL`
@@ -136,7 +184,8 @@ the approved lab connection. It drops only the known lab objects in an allowlist
 database. It does **not** disable Query Store, restore compatibility, shrink files,
 delete the database or stop billing. Record original settings before setup if you
 intend to retain a database; the safest end state is manually deleting the entire
-disposable database through your approved Azure process, after checking its name.
+disposable database (through your approved Azure process, or `DROP DATABASE` on
+SQL Server), after checking its name.
 Never delete a shared server. Verify deletion and remove unneeded lab access.
 
 ## Adaptation and validation status
@@ -148,14 +197,33 @@ tokens are replaced with editable defaults. Random arithmetic uses `bigint` befo
 `ABS` to avoid the rare `int` minimum-value overflow. Original runners' temporary
 SKU increases, private identifiers and monitoring prerequisites are not included.
 
-**Offline only:** SQL was syntax parsed with the locally installed Microsoft
+**SQL Server 2025 (December 2026):** run on a 32-core, 32 GB Developer edition
+instance with the loops shortened to 1 minute and the launcher using
+`-Authentication Windows`. Setup, workload, diagnose.sql, fix, repeat, cleanup
+and `DROP DATABASE` all completed:
+
+- Missing index: 5,521 calls at ~119 ms CPU and 5,793 reads each, then 3.37
+  million calls at 18 µs and 4 reads after the index.
+- Query antipattern: 4,467 calls at ~200 ms CPU and 5,793 reads, then 3.36
+  million calls at 13 µs and 4 reads after the fix.
+- Blocking: three writers waited on the serializable reader (`LCK_M_RIn_NL`,
+  `LCK_M_X`); after the fix they finished without waiting.
+- Deadlocks: session two was the victim 5 times; 0 after the fix.
+- CPU capacity and memory grants ran, but this instance was too large to
+  saturate CPU or queue grants (8 grants of ~697 MB fit in ~6 GB of workspace),
+  which is why the [Platforms](#platforms) sizing notes exist.
+- Physical reads, buffer churn and healthy cache were not run (they need a test
+  instance with `max server memory` lowered).
+
+**Azure SQL Database, offline only:** SQL was syntax parsed with the locally installed Microsoft
 ScriptDom parser; embedded procedure bodies were parsed separately. Structural
 checks cover guards, scenario mappings, links and unresolved tokens. No SQL was
-executed, no Azure resource was contacted or provisioned, and no reproduction,
-plan choice, load duration or fix effectiveness has been runtime validated.
+executed against Azure, no Azure resource was contacted or provisioned, and no
+Azure reproduction, plan choice, load duration or fix effectiveness has been
+runtime validated.
 Launcher orchestration was tested with a harmless local executable mock: seven
 cases, all six scenario mappings, 22 child processes, exact argument forwarding,
 requested peak concurrency (1/3/4/8), and one-child nonzero-exit propagation.
-This does not validate live sqlcmd authentication or database execution.
+This did not validate live Azure authentication or Azure execution.
 Engine version, optimized locking, plan changes and current service limits can
 change results. Treat expected symptoms as hypotheses to verify, not test results.

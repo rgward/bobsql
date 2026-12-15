@@ -59,8 +59,8 @@ uploads the complete site as one Pages artifact. Change its branch filter when
 the site moves to `main`.
 
 The site separates troubleshooting, example browsing, and book material.
-The repository catalog links to nine standalone Azure SQL Database reproduction
-labs and the `fix-sql-labs` skill, separately from production-diagnosis guidance.
+The repository catalog links to nine standalone reproduction labs for Azure SQL
+Database and SQL Server and the `fix-sql-labs` skill, separately from production-diagnosis guidance.
 Lab scripts require disposable targets and explicit approval; no database-agent
 or monitoring-preview dependency is carried into the standalone collection.
 The Backup and recovery category adds general log truncation diagnosis,

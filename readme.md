@@ -59,7 +59,7 @@ replicas, replication/CDC, checkpoints and VLF reuse. The separate native
 backup-overlap lab demonstrates one branch, not a vendor-specific prerequisite.
 
 For hands-on learning, [Fix SQL with Bob](troubleshoot/performance/reproduce.md)
-provides nine standalone Azure SQL Database labs with reproduction scripts,
+provides nine standalone labs for Azure SQL Database and SQL Server with reproduction scripts,
 diagnosis, suggested solutions, verification, and cleanup. Use the
 [fix-sql-labs skill](.github/skills/fix-sql-labs/SKILL.md) for a guided walkthrough.
 These deliberately disruptive labs require disposable databases and explicit
