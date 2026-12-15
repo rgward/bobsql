@@ -14,7 +14,8 @@ VM, or container). Read the
 the larger memory and IO labs use roughly 9-20 GB. On SQL Server, the CPU,
 memory-grant, and memory/IO labs need a small or memory-capped test instance;
 see [Platforms](performance/reproduce.md#platforms). Earlier SQL Server
-versions and SQL database in Microsoft Fabric may work but have not been tested. For Copilot-guided learning,
+versions, Azure SQL Managed Instance, and SQL database in Microsoft Fabric may
+work but have not been tested. For Copilot-guided learning,
 use the [fix-sql-labs skill](../.github/skills/fix-sql-labs/SKILL.md).
 
 | Lab | What to explore |
