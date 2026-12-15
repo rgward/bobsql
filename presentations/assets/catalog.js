@@ -29,6 +29,8 @@
   const categoriesOf = deck => deck.technologies.length ? deck.technologies : [OTHER];
   const formatDate = value => new Date(`${value}T00:00:00Z`)
     .toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
+  const formatSize = bytes => bytes >= 1024 ** 3 ? `${(bytes / 1024 ** 3).toFixed(1)} GB`
+    : `${Math.max(1, Math.round(bytes / 1024 ** 2))} MB`;
   const plural = (number, word) => `${number} ${word}${number === 1 ? "" : "s"}`;
   const quote = text => `\u201c${text}\u201d`;
   const getJson = path => fetch(new URL(path, document.baseURI)).then(response => {
@@ -103,7 +105,7 @@
   const row = ({ deck, hit }) => {
     const item = element("li", null, "deck-item");
     const link = element("a", null, "deck-title");
-    link.href = deck.collectionUrl;
+    link.href = deck.download ? deck.download.url : deck.collectionUrl;
     if (hit && hit.terms.size) {
       for (const part of Search.segments(deck.title, term => hit.terms.has(term))) {
         link.append(part.mark ? element("mark", part.text) : document.createTextNode(part.text));
@@ -118,8 +120,19 @@
     const updated = deck.updated ? `updated ${formatDate(deck.updated)}` : "";
     item.append(link, tags, element("span", [event, updated].filter(Boolean).join(" \u00b7 "), "deck-event"));
     if (hit && hit.mask) item.append(element("span", `Matched in ${Search.fieldNames(hit.mask).join(", ")}`, "deck-match"));
+    const access = element("span", null, "deck-access");
+    if (deck.download) {
+      const download = element("a", `Download PPTX \u00b7 ${formatSize(deck.download.size)}`, "deck-download");
+      download.href = deck.download.url;
+      access.append(download);
+    } else {
+      const archive = element("a", "OneDrive archive", "deck-archive");
+      archive.href = deck.collectionUrl;
+      access.append(archive);
+    }
+    item.append(access);
     const place = element("details", null, "deck-location");
-    place.append(element("summary", "Find original"),
+    place.append(element("summary", deck.download ? "Original in OneDrive" : "Find it in the archive"),
       element("p", `Folder: ${deck.sourceFolder || "Main collection"}\nFile: ${deck.filename}`));
     item.append(place);
     return item;

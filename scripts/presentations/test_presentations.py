@@ -149,8 +149,11 @@ class CatalogTests(unittest.TestCase):
             (data / "assets").mkdir()
             for name in ("catalog.css", "deck-search.js", "catalog.js"):
                 (data / "assets" / name).write_text("", encoding="utf-8")
+            downloads = {"repository": "rgward/bobsql", "tag": "decks",
+                         "assets": {"demo.pptx": {"id": self.item["id"], "revision": "v1", "size": 2097152}}}
             for name, value in (("source.json", self.source), ("inventory.json", {"presentations": [self.item]}),
-                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {})):
+                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {}),
+                                ("downloads.json", downloads)):
                 (data / name).write_text(json.dumps(value), encoding="utf-8")
             with patch.object(portal, "DATA", data), patch.object(portal, "GENERATED", data / "generated"):
                 portal.build()
@@ -163,10 +166,53 @@ class CatalogTests(unittest.TestCase):
             self.assertFalse((data / "generated" / "decks").exists())
             published = json.loads((data / "generated" / "assets" / "catalog.json").read_text(encoding="utf-8"))
             self.assertNotIn("slides", published[0])
+            url = "https://github.com/rgward/bobsql/releases/download/decks/demo.pptx"
+            self.assertEqual(published[0]["download"], {"url": url, "size": 2097152})
+            self.assertIn(f'<a href="{url}">', page)
             index = json.loads((data / "generated" / "assets" / "search-index.json").read_text(encoding="utf-8"))
             self.assertEqual(index["ids"], [self.item["id"]])
             self.assertIn("secret", index["terms"])
             self.assertNotIn("secret slide title", json.dumps(index) + json.dumps(published))
+
+
+def inventory_item(number, filename, folder, modified):
+    return {"id": f"{number:08d}-1234-1234-1234-123456789abc", "filename": filename, "folder": folder,
+            "modified": modified, "revision": f"r{number}", "size": number * 1000}
+
+
+class DownloadTests(unittest.TestCase):
+    def test_event_year_ignores_product_versions(self):
+        self.assertEqual(portal.event_year("SQL Saturday Houston Nov 2025", "SQL Server 2025 AI-ready.pptx"), "2025")
+        self.assertEqual(portal.event_year("Ignite_2015", "Deck.pptx"), "2015")
+        self.assertIsNone(portal.event_year("SQL2017", "Experience SQL Server 2017.pptx"))
+        self.assertIsNone(portal.event_year("SQL Server Internals", "Debugging SQL 2005 Toughest Problems.pptx"))
+
+    def test_newest_version_of_each_talk_from_cutoff_with_overrides(self):
+        decks = [inventory_item(1, "Hyperscale Deep Dive.pptx", "PASS Summit 2024", "2024-11-01T00:00:00Z"),
+                 inventory_item(2, "Hyperscale deep-dive.pptx", "SQLBits 2026", "2026-04-01T00:00:00Z"),
+                 inventory_item(3, "Inside Tempdb.pptx", "SQL Server Internals", "2025-06-10T00:00:00Z"),
+                 inventory_item(4, "Debugging SQL 2005.pptx", "SQL Server Internals", "2025-06-10T00:00:00Z"),
+                 inventory_item(5, "Old Talk.pptx", "PASS Summit 2014", "2014-11-01T00:00:00Z"),
+                 inventory_item(6, "Skip Me.pptx", "SQLBits 2026", "2026-04-01T00:00:00Z")]
+        inventory = {"presentations": decks}
+        annotations = {decks[4]["id"]: {"download": True}, decks[5]["id"]: {"download": False}}
+        self.assertEqual(portal.select_downloads(inventory, annotations), {
+            decks[1]["id"]: "hyperscale-deep-dive.pptx", decks[2]["id"]: "inside-tempdb.pptx",
+            decks[4]["id"]: "old-talk.pptx"})
+        with self.assertRaises(ValueError):
+            portal.select_downloads(inventory, {decks[0]["id"]: {"download": "yes"}})
+
+    def test_only_published_assets_become_download_links(self):
+        deck = inventory_item(1, "Deck.pptx", "SQLBits 2026", "2026-04-01T00:00:00Z")
+        manifest = {"repository": "rgward/bobsql", "tag": "decks",
+                    "assets": {"deck.pptx": {"id": deck["id"], "revision": "r1", "size": 1000},
+                               "removed.pptx": {"id": "gone", "revision": "r9", "size": 5}}}
+        links = portal.download_links(manifest, {"presentations": [deck]})
+        self.assertEqual(links, {deck["id"]: {
+            "url": "https://github.com/rgward/bobsql/releases/download/decks/deck.pptx", "size": 1000}})
+        manifest["assets"] = {"../evil.pptx": {"id": deck["id"], "revision": "r1", "size": 1}}
+        with self.assertRaises(ValueError):
+            portal.download_links(manifest, {"presentations": [deck]})
 
 
 def search_record(number, title, slides, technologies=(), conference="SQLBits 2026"):

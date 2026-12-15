@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: windows-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -38,11 +38,17 @@ jobs:
           }
           gitleaks dir --config .gitleaks.toml --redact=100 --no-banner presentations
           if ($LASTEXITCODE -ne 0) { throw "Presentation secret scan failed; no refresh branch will be published" }
+      - name: Copy current decks to the download release (reads OneDrive only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts\presentations\publish.cjs --max-minutes=20
+          if ($LASTEXITCODE -ne 0) { throw "Deck release publish failed" }
       - name: Propose changes for owner review
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add presentations/catalog.json presentations/inventory.json
+          git add presentations/catalog.json presentations/inventory.json presentations/downloads.json
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 0) { exit 0 }
           if ($LASTEXITCODE -ne 1) { throw "Unable to compare catalog changes" }
@@ -54,5 +60,5 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Catalog commit failed" }
           git push origin $branch
           if ($LASTEXITCODE -ne 0) { throw "Catalog push failed" }
-          gh pr create --base bw --head $branch --title "Review public presentation catalog refresh" --body "Review added, changed, and removed public slide text before merging. Originals, notes, hidden slides, comments, and temporary download links are excluded. This workflow does not publish to Pages."
+          gh pr create --base bw --head $branch --title "Review public presentation catalog refresh" --body "Review added, changed, and removed public slide text before merging. Originals, notes, hidden slides, comments, and temporary download links are excluded. Current decks (2019 onward) were copied to the decks release; merging links them on the portal. This workflow does not publish to Pages."
           if ($LASTEXITCODE -ne 0) { throw "Unable to open review pull request; check Actions pull-request permissions" }

@@ -33,6 +33,9 @@
 .deck-match { font-style: italic; }
 .deck-location { font-size: .7rem; overflow-wrap: anywhere; }
 .deck-location p { margin: .2rem 0 0; white-space: pre-line; }
+.deck-access { font-size: .7rem; }
+.md-typeset .deck-download { font-weight: 700; }
+.md-typeset .deck-archive { color: var(--md-default-fg-color--light); text-decoration: underline; }
 .deck-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1rem; }
 .deck-actions button { border: 1px solid var(--md-default-fg-color--lighter); border-radius: .4rem; padding: .6rem 1rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); font: inherit; font-weight: 650; cursor: pointer; }
 .deck-actions button:hover { background: var(--md-code-bg-color); }

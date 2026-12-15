@@ -1,0 +1,31 @@
+{
+  "repository": "rgward/bobsql",
+  "tag": "decks",
+  "assets": {
+    "04-becoming-azure-sql-dba-new-opportunities-copilot.pptx": {
+      "id": "22cbd248-b031-203b-8023-ecf303000000",
+      "revision": "\"{22CBD248-B031-203B-8023-ECF303000000},5\"",
+      "size": 237561170
+    },
+    "2-pass-marathon-performance-monitoring-bob-ward.pptx": {
+      "id": "22cbd248-b031-203b-8023-2ee003000000",
+      "revision": "\"{22CBD248-B031-203B-8023-2EE003000000},2\"",
+      "size": 5169038
+    },
+    "2025-fabcon-eu-core-the-roadmap-for-microsoft-sql-ground-to-cloud-to-fabric.pptx": {
+      "id": "84f64945-aace-4efa-aa1e-0cd92dea2725",
+      "revision": "\"{84F64945-AACE-4EFA-AA1E-0CD92DEA2725},2\"",
+      "size": 357713070
+    },
+    "2025-jun-26-developing-ai-applications-with-sql-ai-ground-to-cloud-to-fabric.pptx": {
+      "id": "98bff72d-f471-4362-b9c7-dbc3e72a0623",
+      "revision": "\"{98BFF72D-F471-4362-B9C7-DBC3E72A0623},5\"",
+      "size": 355513661
+    },
+    "a-deep-dive-into-sql-db-in-fabric.pptx": {
+      "id": "491f7c25-8185-4c08-be16-7e947c5099c0",
+      "revision": "\"{491F7C25-8185-4C08-BE16-7E947C5099C0},3\"",
+      "size": 295875445
+    }
+  }
+}

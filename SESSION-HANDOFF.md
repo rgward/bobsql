@@ -19,9 +19,13 @@ Saved December 12, 2026. Continue on branch `bw` in `rgward/bobsql`.
   catalog contains titles, short descriptions, and metadata only, not slides.
   Keyword search matches deck metadata and the words of visible slide text,
   but lists decks only. Category/event/year filters combine; Reset clears all.
-- Title links open the public OneDrive collection. Each result
-  shows categories and event, and a **Find original** disclosure with
-  the exact folder and filename. Default descriptions are metadata-derived,
+- Current decks (2019 onward, newest version of each talk; `DOWNLOAD_SINCE`
+  in `build.py`, per-deck `download` overrides in `annotations.json`) are
+  copied to the GitHub release `decks` by `scripts/presentations/publish.cjs`
+  and their titles download directly. Older decks link to the OneDrive
+  archive, which stays the untouched master (user: do not remove anything from
+  OneDrive). Each result shows categories, event, and a disclosure with the
+  exact OneDrive folder and filename. Default descriptions are metadata-derived,
   not prose summaries of the slides; reviewed overrides belong in
   `presentations/annotations.json`.
 - Light mode remains the homepage default. Desktop quadrants are Fix SQL
@@ -104,14 +108,17 @@ successfully enumerated 326 PPTX files. Anonymous original download and
 slide-XML byte-range retrieval were verified. Do not mistake direct HTTP
 failures for a claim that the collection is private. Direct file links reset
 to the shared collection or request sign-in, so the portal honestly links to
-the public collection with exact folder/file instructions rather than claiming
-one-click downloads. Stable anonymous per-file links remain unresolved.
+the public collection with exact folder/file instructions. Current decks
+(2019 onward) are therefore copied to the GitHub release `decks` for direct
+downloads; older decks stay archive-only in OneDrive.
 
 ### User requirements
 
 - Use the existing personal `rgward/bobsql` repository, not a new repository
   or Microsoft's corporate GitHub infrastructure.
-- Keep original PPTX files in OneDrive; commit no PPTX files to GitHub.
+- Keep original PPTX files in OneDrive; commit no PPTX files to Git. Current
+  decks may be copied to the `decks` release (user approved, Dec 2026); never
+  move, delete, or re-share anything in OneDrive.
 - Use GitHub Pages with MkDocs Material for the presentation portal.
 - Extract slide text and approved metadata automatically.
 - Organize by technology, conference, and year.
@@ -119,8 +126,8 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
   slide words, results list decks only). Earlier semantic/vector search,
   most-viewed, chat, and slide-citation proposals are superseded for the
   public UI and are not active requirements.
-- Link downloads to the original OneDrive files; visitors must not need to
-  sign in.
+- Current decks download directly from the `decks` release; older decks link
+  to the OneDrive archive. Visitors must not need to sign in.
 - Use GitHub Actions for indexing and publishing.
 - Minimize maintenance and hosting costs.
 - Never expose private OneDrive content.
@@ -141,8 +148,8 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
    slides, embedded files, and incidental metadata by default.
    Review extracted content changes before publication.
 5. The published catalog now lists titles and short descriptions with metadata
-   filters. Do not generate slide pages or publish slide records. Original
-   collection navigation is verified; stable per-file links remain unresolved.
+   filters. Do not generate slide pages or publish slide records. Current
+   decks download from the `decks` release; older decks link to OneDrive.
 6. Phase two: automate approved-source change detection and reviewed index
    updates. Keep temporary PPTX downloads out of Git, logs, caches, and
    published artifacts. Add a CI guard against PPTX commits.
@@ -179,9 +186,11 @@ Machine-specific `bobsql.code-workspace` changes are intentionally excluded.
 
 ## Remaining limitations, not current tasks
 
-- Stable anonymous per-deck links are unresolved: deep links reset to the
-  collection, while standalone document links request sign-in. Keep the
-  truthful collection link and folder/file instructions.
+- OneDrive itself cannot give anonymous per-deck links (deep links reset to
+  the collection; document links request sign-in), so archive decks keep the
+  collection link plus folder/file instructions. Until the refresh workflow
+  reaches `main`, run `collect.cjs`, then `publish.cjs`, then commit
+  `presentations/downloads.json` to publish new current decks.
 - Reviewed refresh automation exists in
   `.github/workflows/presentation-refresh.yml`, but GitHub discovers manual
   and scheduled workflows from default branch `main`; this work is on `bw`.

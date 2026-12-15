@@ -31,28 +31,63 @@ Microsoft account, Graph app registration, or access to the rest of OneDrive.
   This is a conservative filter, not a guarantee of detecting every possible
   secret; publication still requires review and the repository's secret scan.
 - Technology labels inferred from deck text, event/collection labels inferred
-  from source folders, and years inferred from folder/file names. A year is
+  from source folders, and years inferred from folder/file names (product
+  versions such as "SQL Server 2019" are not treated as years). A year is
   `Undated` when unavailable. These labels are aids, not authoritative metadata.
   `annotations.json`, keyed by stable item GUID, can override `title`,
-  `conference`, `year`, `technologies`, and `description`.
+  `conference`, `year`, `technologies`, and `description`, and set `download`
+  (see [Downloads](#downloads)).
+- `downloads.json`: release asset name, deck GUID, source revision, and size
+  for each deck copied to the `decks` release.
+- The `decks` release: original PPTX copies of current decks (see
+  [Downloads](#downloads)).
 
-Every deck title opens the public OneDrive collection. Each result row has a
-Find original disclosure with its exact folder and filename. Descriptions can be
+Titles of current decks download the PPTX directly; older decks link to the
+OneDrive archive. Each result row has a disclosure with the deck's exact
+OneDrive folder and filename. Descriptions can be
 edited in `annotations.json`; the default sentence uses inferred technology
 labels and the collection name, not copied slide content. Search, category,
 conference/collection, and year combine; Reset clears them all. Decks without
 an inferred technology appear under **SQL and data**.
 Without JavaScript, the full presentation-link list still works.
 
-**Original-file limitation:** the collection is accessible without sign-in,
-and anonymous original downloads were verified through its public browser
-session. Fresh-browser deep links with the collection's `redeem` parameter
-reset to the collection; standalone document URLs request sign-in.
-Consequently, the portal links to the **public collection**, shows the exact
-folder and filename, and tells the visitor to select the file and Download.
-It does not advertise an unverified one-click file download. Inventory
-`sourceUrl` values identify OneDrive app locations, not verified direct-download
-URLs. Resolving stable anonymous per-file links remains a follow-up.
+## Downloads
+
+OneDrive (<https://aka.ms/bobwardms>) stays the master copy and the full
+archive; nothing is ever moved, deleted, or re-shared there. Anonymous
+OneDrive links to individual files inside the shared folder do not work
+(deep links reset to the collection or ask for sign-in), so current decks are
+copied to the GitHub release
+[`decks`](https://github.com/rgward/bobsql/releases/tag/decks), which gives
+each one a stable, sign-in-free download URL. Release assets are not part of
+Git history or clones.
+
+- **Which decks:** the newest version of each talk (same file name, ignoring
+  case and punctuation) whose year is 2019 or later (`DOWNLOAD_SINCE` in
+  `build.py`). The year comes from the event or collection named in the folder
+  or file, ignoring product versions such as "SQL Server 2019" or "SQL2017".
+  Without an event year, the OneDrive modified year is used, capped at one year
+  after any product version in the name, so a re-saved SQL Server 2005 deck
+  stays in the archive. Every deck remains searchable either way.
+- **Overrides:** in `annotations.json`, `"download": true` adds an older deck
+  and `"download": false` keeps a deck archive-only.
+- **Publishing:** `scripts/presentations/publish.cjs` reads the same signed-out
+  public OneDrive view as the collector, downloads each selected deck to a
+  temporary file, and uploads it with `gh release upload --clobber` under a
+  readable asset name such as `inside-tempdb.pptx`. A newer version of a talk
+  replaces the older asset under the same name, and decks that leave the
+  selection are removed from the release. It records each upload in the
+  release's `manifest.json` and in `presentations/downloads.json`; the portal
+  links only decks listed there. Reruns skip assets that already match the
+  OneDrive revision, and `--limit=N`, `--max-minutes=N`, and `--dry-run` bound
+  a run. It needs `gh` signed in (or `GH_TOKEN`) with write access.
+
+```powershell
+node scripts\presentations\collect.cjs
+node scripts\presentations\publish.cjs --dry-run
+node scripts\presentations\publish.cjs
+python scripts\presentations\build.py
+```
 
 ## Build and preview
 
@@ -101,8 +136,12 @@ Public-source approval does not authorize exposing notes or broadening sharing
 permissions. No sharing permissions are changed by collection.
 
 `presentation-refresh.yml` supplies a manual/weekly refresh job on a disposable
-Windows runner. It pushes changes to a new branch and opens a pull request;
-it never merges or publishes. Enable repository permission for GitHub Actions
+Windows runner. After the secret scan passes, it runs `publish.cjs` (capped at
+20 minutes per run) so new or changed current decks reach the release, then
+pushes the catalog, inventory, and download-manifest changes to a new branch
+and opens a pull request; it never merges or publishes Pages. Release assets
+are public as soon as they upload; the portal links them only after the pull
+request merges. Enable repository permission for GitHub Actions
 to create pull requests before using it. GitHub only discovers scheduled and
 manual workflows from the default branch. The current default is `main`, while
 this website work is on `bw`; the new refresh workflow must reach `main` before
@@ -113,11 +152,13 @@ The refresh job also runs the repository's Gitleaks configuration before
 creating a public branch; a detected credential blocks the proposal.
 
 The presentation check rejects tracked PPTX originals and checks extraction,
-scope boundaries, and a strict portal build. `.gitignore` also excludes PPTX.
+scope boundaries, and a strict portal build. `.gitignore` also excludes PPTX;
+deck copies live only as release assets.
 Do not upload browser profiles, download URLs, PPTX files, or extraction scratch
 data as workflow artifacts or caches.
 
-Removing a source deck removes it from the next reviewed site/search build.
+Removing a source deck removes it from the next reviewed site/search build and
+from the release on the next publish run.
 Git history, browser caches, and already-downloaded copies cannot be retracted.
 
 ## Keyword search
