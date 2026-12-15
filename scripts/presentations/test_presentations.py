@@ -1,8 +1,8 @@
-import base64
-import hashlib
 import io
 import json
 from pathlib import Path
+import shutil
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -99,14 +99,6 @@ class CatalogTests(unittest.TestCase):
     def records(self):
         return catalog_records({"presentations": [self.item]}, {"presentations": [self.deck]}, self.source, {})
 
-    def embeddings(self, **changes):
-        records = self.records()
-        texts = portal.embedding_documents(records, {"presentations": [self.deck]})
-        vectors = {id: {"sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
-                        "vector": base64.b64encode(bytes(portal.EMBEDDING_MODEL["dimensions"])).decode()}
-                   for id, text in texts.items()}
-        return {**portal.EMBEDDING_MODEL, "scale": 127, "vectors": vectors, **changes}
-
     def test_categories_without_published_slides_and_removal(self):
         record = self.records()[0]
         self.assertEqual(record["year"], "2026")
@@ -136,23 +128,6 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.records()
 
-    def test_embeddings_must_match_current_text_and_model(self):
-        catalog = {"presentations": [self.deck]}
-        vectors = portal.verified_vectors(self.records(), catalog, self.embeddings())
-        self.assertEqual(list(vectors), [self.item["id"]])
-        stale = self.embeddings()
-        stale["vectors"][self.item["id"]]["sha256"] = "0" * 64
-        with self.assertRaises(ValueError):
-            portal.verified_vectors(self.records(), catalog, stale)
-        with self.assertRaises(ValueError):
-            portal.verified_vectors(self.records(), catalog, self.embeddings(model="another/model"))
-        with self.assertRaises(ValueError):
-            portal.verified_vectors(self.records(), catalog, self.embeddings(vectors={}))
-        short = self.embeddings()
-        short["vectors"][self.item["id"]]["vector"] = base64.b64encode(b"\0").decode()
-        with self.assertRaises(ValueError):
-            portal.verified_vectors(self.records(), catalog, short)
-
     def test_stale_content_and_out_of_scope_sources_fail(self):
         self.deck["revision"] = "old"
         with self.assertRaises(ValueError):
@@ -172,15 +147,15 @@ class CatalogTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             data = Path(temporary)
             (data / "assets").mkdir()
-            for name in ("catalog.css", "catalog.js"):
+            for name in ("catalog.css", "deck-search.js", "catalog.js"):
                 (data / "assets" / name).write_text("", encoding="utf-8")
             for name, value in (("source.json", self.source), ("inventory.json", {"presentations": [self.item]}),
-                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {}),
-                                ("embeddings.json", self.embeddings())):
+                                ("catalog.json", {"presentations": [self.deck]}), ("annotations.json", {})):
                 (data / name).write_text(json.dumps(value), encoding="utf-8")
             with patch.object(portal, "DATA", data), patch.object(portal, "GENERATED", data / "generated"):
                 portal.build()
             page = (data / "generated" / "index.md").read_text(encoding="utf-8")
+            self.assertIn('data-index="assets/search-index.json"', page)
             self.assertNotIn("<script>", page)
             self.assertNotIn("<img", page)
             self.assertIn("&lt;script&gt;title", page)
@@ -188,9 +163,133 @@ class CatalogTests(unittest.TestCase):
             self.assertFalse((data / "generated" / "decks").exists())
             published = json.loads((data / "generated" / "assets" / "catalog.json").read_text(encoding="utf-8"))
             self.assertNotIn("slides", published[0])
-            vectors = (data / "generated" / "assets" / "vectors.json").read_text(encoding="utf-8")
-            self.assertIn(self.item["id"], vectors)
-            self.assertNotIn("secret slide title", vectors + json.dumps(published))
+            index = json.loads((data / "generated" / "assets" / "search-index.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["ids"], [self.item["id"]])
+            self.assertIn("secret", index["terms"])
+            self.assertNotIn("secret slide title", json.dumps(index) + json.dumps(published))
+
+
+def search_record(number, title, slides, technologies=(), conference="SQLBits 2026"):
+    deck_id = f"{number:08d}-1234-1234-1234-123456789abc"
+    record = {"id": deck_id, "title": title, "conference": conference, "year": "2026",
+              "sourceFolder": conference, "technologies": list(technologies), "filename": f"{title}.pptx",
+              "description": f"Presentation from {conference}."}
+    return record, {"id": deck_id, "slides": [{"number": i, "text": text} for i, text in enumerate(slides, 1)]}
+
+
+class SearchIndexTests(unittest.TestCase):
+    def test_fields_are_masked_and_only_words_and_pairs_are_stored(self):
+        record, deck = search_record(1, "Inside Tempdb", ["Version store\ntempdb holds the secret slide title"],
+                                     technologies=["SQL Server"])
+        index = portal.search_index([record], {"presentations": [deck]})
+        mask = lambda term: index["terms"][term][2]
+        self.assertEqual(mask("tempdb"), 1 | 8 | 64)
+        self.assertEqual(mask("version"), 32)
+        self.assertEqual(mask("server"), 4)
+        self.assertEqual(mask("sqlbits"), 2 | 16)
+        self.assertGreater(index["terms"]["tempdb"][1], index["terms"]["holds"][1])
+        self.assertIn("version store", index["pairs"])
+        self.assertTrue(all(" " not in term for term in index["terms"]))
+        self.assertTrue(all(pair.count(" ") == 1 for pair in index["pairs"]))
+        self.assertNotIn("secret slide title", json.dumps(index))
+
+    def test_joined_identifiers_also_index_compounds(self):
+        self.assertEqual(portal.analyze("T-SQL sys.dm_exec_requests k8s"),
+                         (["sql", "tsql", "sys", "dm", "exec", "requests", "sysdmexecrequests", "8", "k8s"],
+                          ["sql", "sys", "dm", "exec", "requests", "8"]))
+
+
+ENGINE_SCRIPT = r"""
+const fs = require("fs");
+const DeckSearch = require(process.argv[2]);
+const input = JSON.parse(fs.readFileSync(process.argv[3], "utf8"));
+const engine = DeckSearch.createEngine(input.index);
+const output = { analyze: input.samples.map(text => DeckSearch.analyze(text)), queries: {} };
+for (const text of input.queries) {
+  const result = engine.search(text);
+  output.queries[text] = {
+    clauses: result.clauses, notes: result.notes,
+    hits: result.hits.map(hit => ({ id: hit.id, matched: hit.matched, mask: hit.mask, terms: [...hit.terms].sort() }))
+  };
+}
+output.segments = DeckSearch.segments("Inside Tempdb for T-SQL", term => term === "tempdb" || term === "tsql");
+process.stdout.write(JSON.stringify(output));
+"""
+
+
+@unittest.skipUnless(shutil.which("node"), "Node.js is required to test deck-search.js")
+class EngineTests(unittest.TestCase):
+    SAMPLES = ["SQL Server 2025 \u2014 T-SQL's sys.dm_exec_requests", "k8s Caf\u00e9 NA\u00cfVE \uff34\uff25\uff2d\uff30DB",
+               "1234567 123456 a I'm tempdb_123 x.y.z", "http://www.example.com/path?id=42 20% don\u2019t",
+               "ISTANBUL \u0130stanbul stra\u00dfe \u03a3\u039f\u03a3"]
+
+    @classmethod
+    def setUpClass(cls):
+        decks = [
+            search_record(1, "Inside Tempdb", ["Tempdb internals\nversion store and temp tables"]),
+            search_record(2, "Query Store deep dive", ["Query Store\nplans captured by the query store"]),
+            search_record(3, "Concurrency", ["Isolation\nread committed snapshot isolation avoids blocking"]),
+            search_record(4, "Azure SQL Hyperscale", ["Architecture\npage servers and tempdb in Azure; a deadlock is rare"],
+                          technologies=["Azure SQL", "Hyperscale"]),
+            search_record(5, "Data store", ["Results\nstore query results with RCSI"]),
+            search_record(6, "Troubleshooting deadlocks", ["Deadlock graphs\nwhich session was chosen"]),
+        ]
+        cls.ids = {record["title"]: record["id"] for record, _ in decks}
+        index = portal.search_index([record for record, _ in decks], {"presentations": [deck for _, deck in decks]})
+        queries = ["deadlock", "deadlocks", "deadlok", "rcsi", '"query store"', "store query", "tempdb", "tempdb -azure",
+                   "temp db", "hyper", "xyzzy tempdb", "the", "-azure"]
+        with tempfile.TemporaryDirectory() as temporary:
+            script, data = Path(temporary) / "engine.cjs", Path(temporary) / "input.json"
+            script.write_text(ENGINE_SCRIPT, encoding="utf-8")
+            data.write_text(json.dumps({"index": index, "samples": cls.SAMPLES, "queries": queries}), encoding="utf-8")
+            engine = portal.DATA / "assets" / "deck-search.js"
+            completed = subprocess.run(["node", str(script), str(engine), str(data)], capture_output=True,
+                                       text=True, encoding="utf-8", check=True, timeout=60)
+        cls.output = json.loads(completed.stdout)
+
+    def titles(self, query, matched_all=True):
+        result = self.output["queries"][query]
+        by_id = {value: key for key, value in self.ids.items()}
+        return [by_id[hit["id"]] for hit in result["hits"] if not matched_all or hit["matched"] == result["clauses"]]
+
+    def test_tokenizer_matches_python(self):
+        for text, actual in zip(self.SAMPLES, self.output["analyze"]):
+            with self.subTest(text=text):
+                self.assertEqual((actual["terms"], actual["parts"]), portal.analyze(text))
+
+    def test_title_matches_rank_above_slide_text_and_plurals_match(self):
+        self.assertEqual(self.titles("deadlock"), ["Troubleshooting deadlocks", "Azure SQL Hyperscale"])
+        self.assertEqual(self.titles("deadlocks"), ["Troubleshooting deadlocks", "Azure SQL Hyperscale"])
+
+    def test_misspelling_uses_close_spellings_and_their_plurals(self):
+        self.assertEqual(sorted(self.titles("deadlok")), ["Azure SQL Hyperscale", "Troubleshooting deadlocks"])
+        self.assertEqual(self.output["queries"]["deadlok"]["notes"]["fuzzy"][0][0], "deadlok")
+
+    def test_acronyms_match_spelled_out_phrases(self):
+        self.assertEqual(sorted(self.titles("rcsi")), ["Concurrency", "Data store"])
+
+    def test_quoted_phrase_requires_word_order(self):
+        self.assertEqual(self.titles('"query store"'), ["Query Store deep dive"])
+        self.assertEqual(sorted(self.titles("store query")), ["Data store", "Query Store deep dive"])
+
+    def test_exclusion_joined_words_and_prefixes(self):
+        self.assertEqual(sorted(self.titles("tempdb")), ["Azure SQL Hyperscale", "Inside Tempdb"])
+        self.assertEqual(self.titles("tempdb -azure"), ["Inside Tempdb"])
+        self.assertEqual(self.titles("temp db")[0], "Inside Tempdb")
+        self.assertEqual(self.titles("hyper"), ["Azure SQL Hyperscale"])
+        self.assertNotIn("Azure SQL Hyperscale", self.titles("-azure"))
+        self.assertEqual(len(self.titles("-azure")), 5)
+
+    def test_all_words_must_match_with_partial_fallback(self):
+        result = self.output["queries"]["xyzzy tempdb"]
+        self.assertEqual(self.titles("xyzzy tempdb"), [])
+        self.assertEqual(result["notes"]["missing"], ["xyzzy"])
+        self.assertEqual(sorted(self.titles("xyzzy tempdb", matched_all=False)), ["Azure SQL Hyperscale", "Inside Tempdb"])
+        self.assertEqual(self.output["queries"]["the"]["notes"]["ignored"], ["the"])
+
+    def test_title_highlights_cover_matching_words_only(self):
+        self.assertEqual(self.output["segments"], [{"text": "Inside ", "mark": False}, {"text": "Tempdb", "mark": True},
+                                                   {"text": " for ", "mark": False}, {"text": "T-SQL", "mark": True}])
 
 
 if __name__ == "__main__":

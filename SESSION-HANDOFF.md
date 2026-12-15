@@ -12,14 +12,15 @@ Saved December 12, 2026. Continue on branch `bw` in `rgward/bobsql`.
 - The latest user direction is: **"I don't need the presentation search to
   show slides. We just need to list the deck titles and maybe short sentence."**
   Preserve that simplification. Do not restore slide excerpts, citations,
-  slide pages, or grounded chat without a new request. (Update: the user later
-  asked for a recent-10 list and vector search; both are now implemented.)
+  slide pages, or grounded chat without a new request. (Update: the public
+  scope is now categories, the 10 most recent decks, and keyword search; see
+  "Active effort" below.)
 - All 326 public decks have repository-side extracted records. The published
   catalog contains titles, short descriptions, and metadata only, not slides.
-  Search matches title, filename, description, folder, technology, event, and
-  year. Technology/event/year filters combine; Reset clears all.
-- Uniform title buttons link to the public OneDrive collection. Each result
-  has a short topic/event sentence and a **Find original** disclosure with
+  Keyword search matches deck metadata and the words of visible slide text,
+  but lists decks only. Category/event/year filters combine; Reset clears all.
+- Title links open the public OneDrive collection. Each result
+  shows categories and event, and a **Find original** disclosure with
   the exact folder and filename. Default descriptions are metadata-derived,
   not prose summaries of the slides; reviewed overrides belong in
   `presentations/annotations.json`.
@@ -78,13 +79,18 @@ The MkDocs Material portal, public collection inventory, visible-slide keyword
 index, four-quadrant homepage, and reviewed-refresh/build workflows are
 implemented. The user subsequently simplified the public portal: show deck
 titles and short descriptions only, no slide excerpts or slide-text pages.
-Published JSON excludes slide records; search matches deck metadata.
-See `presentations/readme.md` for current setup, scope, and
-limitations. The portal now opens on the 10 most recently updated decks
-and has opt-in in-browser vector search (precomputed presentations/embeddings.json,
-refreshed by the refresh workflow). Grounded chat is not implemented. The user also
-suggested a 'top 10 most viewed' list from site stats; it needs a counter service
-(for example GoatCounter) and a privacy disclosure, and has not been started.
+Published JSON excludes slide records. See `presentations/readme.md` for
+current setup, scope, and limitations. The user then settled the public scope:
+**category buttons, the 10 most recently updated decks, and keyword search**,
+sorted by best match or newest first, never by clicks or views. The keyword
+search is a static BM25F index (`assets/search-index.json`, built by
+`scripts/presentations/build.py`) of deck metadata plus the words and adjacent
+word pairs of visible slide text, queried in the browser by
+`presentations/assets/deck-search.js`. Results show deck titles, categories,
+and events, not slide text. Vector search, most-viewed lists, click counting,
+and any server-side API were removed from this public repository at the user's
+request; do not add them back here without new direction. Grounded chat is not
+implemented.
 
 The existing deck library is <https://aka.ms/bobwardms>.
 The user explicitly confirmed:
@@ -109,10 +115,10 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 - Use GitHub Pages with MkDocs Material for the presentation portal.
 - Extract slide text and approved metadata automatically.
 - Organize by technology, conference, and year.
-- Current scope is recent-10, keyword, and opt-in vector search over deck titles
-  and metadata, with short
-  descriptions. Earlier semantic search/chat and slide-citation proposals
-  are superseded for the public UI and are not active requirements.
+- Current scope is categories, recent-10, and keyword search (metadata plus
+  slide words, results list decks only). Earlier semantic/vector search,
+  most-viewed, chat, and slide-citation proposals are superseded for the
+  public UI and are not active requirements.
 - Link downloads to the original OneDrive files; visitors must not need to
   sign in.
 - Use GitHub Actions for indexing and publishing.
@@ -140,8 +146,9 @@ one-click downloads. Stable anonymous per-file links remain unresolved.
 6. Phase two: automate approved-source change detection and reviewed index
    updates. Keep temporary PPTX downloads out of Git, logs, caches, and
    published artifacts. Add a CI guard against PPTX commits.
-7. Grounded chat remains a deferred idea, not an authorized next step. Vector
-   search is implemented; a most-viewed list awaits a decision on a counter service.
+7. Grounded chat remains a deferred idea, not an authorized next step. Keyword
+   search is the public search; vector search and a most-viewed list were
+   dropped from the public site.
 8. Support removal from the site and future AI index; previously published
    copies cannot be guaranteed retractable.
 

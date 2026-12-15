@@ -1,13 +1,12 @@
 """Generate MkDocs sources only from the reviewed presentation catalog."""
 
-import base64
-import hashlib
+from collections import Counter, defaultdict
 import html
 import json
 from pathlib import Path
 import re
 import shutil
-import sys
+import unicodedata
 from urllib.parse import parse_qs, urlparse
 from extract import redact
 
@@ -15,8 +14,19 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "presentations"
 GENERATED = DATA / "generated"
 RECENT_COUNT = 10
-EMBEDDING_MODEL = {"model": "Xenova/all-MiniLM-L6-v2", "dtype": "q8", "dimensions": 384}
-EMBEDDING_COMMAND = "npm ci --prefix scripts/presentations && node scripts/presentations/embed.mjs"
+SEARCH_INDEX_VERSION = 1
+# (field, bit in each posting's mask, BM25F weight, length normalization b)
+SEARCH_FIELDS = (("title", 1, 6.0, 0.3), ("event", 2, 3.0, 0.3), ("category", 4, 4.0, 0.0),
+                 ("file", 8, 1.5, 0.3), ("description", 16, 1.0, 0.5), ("heading", 32, 2.5, 0.75),
+                 ("body", 64, 1.0, 0.75))
+BM25_K1 = 1.2
+# deck-search.js must use the same stopwords, chunk and part patterns, and folding.
+STOPWORDS = frozenset("""a about after all also am an and any are as at be been but by can could did do does
+for from had has have how i if in into is it its just me more my no not of on or our out so than that the their
+them then there these they this those to too us was we were what when where which while who why will with would
+you your http https www com""".split())
+TOKEN_CHUNK = re.compile(r"[a-z0-9]+(?:[._'\u2019-][a-z0-9]+)*")
+TOKEN_PART = re.compile(r"[a-z]+|[0-9]+")
 TECHNOLOGIES = {
     "SQL Server": r"\bsql server\b",
     "Azure SQL": r"\bazure sql\b",
@@ -91,44 +101,102 @@ def catalog_records(inventory, catalog, source, annotations):
     return [record for _, record in records]
 
 
-def embedding_text(record, slides):
-    """Text embedded for meaning-based search; slide titles are never published."""
-    heads, seen = [], set()
-    for slide in slides[1:]:
-        line = slide["text"].strip().split("\n", 1)[0].strip()
-        key = line.casefold()
-        if len(line) < 6 or "aka.ms" in key or "http" in key or key in seen:
-            continue
-        seen.add(key)
-        heads.append(line)
-    parts = [record["title"], record["description"], record["conference"],
-             "" if record["year"] == "Undated" else record["year"],
-             ", ".join(record["technologies"]), "Slide titles: " + "; ".join(heads) if heads else ""]
-    return ". ".join(part for part in parts if part)[:2000]
+def fold(text):
+    """Lowercase and strip accents exactly like DeckSearch.fold in deck-search.js."""
+    text = unicodedata.normalize("NFKD", unicodedata.normalize("NFKC", text).lower())
+    return re.sub(r"[\u0300-\u036f]", "", text)
 
 
-def embedding_documents(records, catalog):
+def keep_part(part):
+    return part not in STOPWORDS and not (len(part) == 1 and part.isalpha()) and not (
+        part.isdigit() and len(part) > 6)
+
+
+def analyze(text):
+    """Return (terms, parts) for one line: indexed words, and the word sequence used for word pairs.
+
+    Joined identifiers also index their compound form, so T-SQL, sys.dm_exec_requests and SQL2022
+    match tsql, sysdmexecrequests and sql2022 as well as their separate parts.
+    """
+    terms, parts = [], []
+    for chunk in TOKEN_CHUNK.findall(fold(text)):
+        pieces = TOKEN_PART.findall(chunk)
+        kept = [piece for piece in pieces if keep_part(piece)]
+        terms.extend(kept)
+        parts.extend(kept)
+        joined = "".join(pieces)
+        if len(pieces) > 1 and re.search(r"[a-z]", joined) and len(joined) <= 40:
+            terms.append(joined)
+    return terms, parts
+
+
+def search_fields(record, slides):
+    lines = [slide["text"].split("\n") for slide in slides]
+    year = record["year"]
+    event = [record["conference"], *record["sourceFolder"].split("/")[1:]]
+    if year != "Undated" and year not in record["conference"]:
+        event.append(year)
+    return {
+        "title": [record["title"]],
+        "event": [" ".join(event)],
+        "category": record["technologies"],
+        "file": [re.sub(r"\.pptx$", "", record["filename"], flags=re.I)],
+        "description": [record["description"]],
+        "heading": [slide[0] for slide in lines],
+        "body": [line for slide in lines for line in slide[1:]],
+    }
+
+
+def search_index(records, catalog):
+    """Build a field-weighted keyword index; it holds words and word pairs, never slide sentences.
+
+    Each term posting is (deck delta, BM25F score x 100, field mask). Each word-pair posting is
+    (deck delta, field mask); pairs make quoted phrases and adjacent-word ranking possible.
+    """
     slides = {deck["id"]: deck["slides"] for deck in catalog["presentations"]}
-    return {record["id"]: embedding_text(record, slides.get(record["id"], [])) for record in records}
+    documents, lengths = [], defaultdict(list)
+    pairs = defaultdict(dict)
+    for doc, record in enumerate(records):
+        fields = {}
+        for name, bit, _, _ in SEARCH_FIELDS:
+            counts, length = Counter(), 0
+            for line in search_fields(record, slides.get(record["id"], []))[name]:
+                terms, parts = analyze(line)
+                counts.update(terms)
+                length += len(terms)
+                for pair in zip(parts, parts[1:]):
+                    key = " ".join(pair)
+                    pairs[key][doc] = pairs[key].get(doc, 0) | bit
+            fields[name] = (counts, length)
+            if length:
+                lengths[name].append(length)
+        documents.append(fields)
+    average = {name: sum(values) / len(values) for name, values in lengths.items()}
+    postings = defaultdict(list)
+    for doc, fields in enumerate(documents):
+        scores, masks = defaultdict(float), defaultdict(int)
+        for name, bit, weight, b in SEARCH_FIELDS:
+            counts, length = fields[name]
+            norm = BM25_K1 * (1 - b + b * length / average[name]) if length else 0
+            for term, count in counts.items():
+                scores[term] += weight * count / (norm + count)
+                masks[term] |= bit
+        for term, score in scores.items():
+            postings[term].append((doc, max(1, round(score * 100)), masks[term]))
 
+    def encode(entries):
+        flat, previous = [], 0
+        for doc, *values in entries:
+            flat.extend((doc - previous, *values))
+            previous = doc
+        return flat
 
-def verified_vectors(records, catalog, embeddings):
-    """Return one base64 int8 vector per deck, rejecting stale or missing embeddings."""
-    for key, value in EMBEDDING_MODEL.items():
-        if embeddings.get(key) != value:
-            raise ValueError(f"Embeddings were built with a different {key}; run: {EMBEDDING_COMMAND}")
-    stored = embeddings.get("vectors", {})
-    vectors = {}
-    for record in records:
-        text = embedding_documents([record], catalog)[record["id"]]
-        entry = stored.get(record["id"])
-        digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
-        if not entry or entry.get("sha256") != digest:
-            raise ValueError(f"Stale or missing embedding: {record['filename']}; run: {EMBEDDING_COMMAND}")
-        if len(base64.b64decode(entry["vector"], validate=True)) != EMBEDDING_MODEL["dimensions"]:
-            raise ValueError(f"Invalid embedding length: {record['filename']}")
-        vectors[record["id"]] = entry["vector"]
-    return vectors
+    return {
+        "version": SEARCH_INDEX_VERSION,
+        "ids": [record["id"] for record in records],
+        "terms": {term: encode(postings[term]) for term in sorted(postings)},
+        "pairs": {pair: encode(sorted(pairs[pair].items())) for pair in sorted(pairs)},
+    }
 
 
 def build():
@@ -136,40 +204,51 @@ def build():
     inventory = json.loads((DATA / "inventory.json").read_text(encoding="utf-8"))
     catalog = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
     annotations = json.loads((DATA / "annotations.json").read_text(encoding="utf-8"))
-    embeddings = json.loads((DATA / "embeddings.json").read_text(encoding="utf-8"))
     records = catalog_records(inventory, catalog, source, annotations)
     if not records:
         raise ValueError("Refusing to build an empty catalog")
-    vectors = verified_vectors(records, catalog, embeddings)
     if GENERATED.exists():
         shutil.rmtree(GENERATED)
     assets = GENERATED / "assets"
     assets.mkdir(parents=True)
-    for filename in ("catalog.css", "catalog.js"):
+    for filename in ("catalog.css", "deck-search.js", "catalog.js"):
         shutil.copyfile(DATA / "assets" / filename, assets / filename)
     (assets / "catalog.json").write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
-    (assets / "vectors.json").write_text(json.dumps({**EMBEDDING_MODEL, "scale": 127, "vectors": vectors}),
-                                         encoding="utf-8")
+    (assets / "search-index.json").write_text(json.dumps(search_index(records, catalog), separators=(",", ":")),
+                                              encoding="utf-8")
     lines = [
         "# Presentations\n",
-        "Find Bob Ward's public decks by title, topic, conference, or year, or search by meaning.\n",
+        "Find Bob Ward's public decks by keyword, category, conference, or year.\n",
         f"**{len(records)} presentations.** Titles link to the public OneDrive collection; "
         "use the folder and filename shown to find the original. OneDrive does not preserve individual deck links.\n",
-        f'<div id="deck-search" data-catalog="assets/catalog.json" data-vectors="assets/vectors.json" '
-        f'data-recent="{RECENT_COUNT}" data-model="{EMBEDDING_MODEL["model"]}" data-dtype="{EMBEDDING_MODEL["dtype"]}">',
-        '<div class="deck-tools">',
-        '<label>Search presentations<input id="deck-query" type="search" placeholder="Try blocking, Hyperscale, or why is my query slow"></label>',
-        '<label class="deck-semantic"><input id="deck-semantic" type="checkbox"> Search by meaning (vector search)</label>',
-        '<p id="deck-semantic-note" class="deck-note">Runs a small language model in your browser, so nothing you type '
-        'leaves your device. The first use downloads about 25 MB from jsDelivr and Hugging Face, then caches it.</p>',
-        '<p id="deck-semantic-status" class="deck-note" role="status" aria-live="polite"></p>',
-        '<label>Technology<select id="deck-technology"><option value="">All technologies</option></select></label>',
-        '<label>Conference / collection<select id="deck-conference"><option value="">All events and collections</option></select></label>',
+        f'<div id="deck-search" data-catalog="assets/catalog.json" data-index="assets/search-index.json" '
+        f'data-recent="{RECENT_COUNT}">',
+        '<div class="deck-tools" role="search">',
+        '<label class="deck-query">Search presentations<input id="deck-query" type="search" autocomplete="off" '
+        'spellcheck="false" placeholder="Try deadlocks, &quot;query store&quot;, or tempdb -azure" '
+        'aria-describedby="deck-search-status"></label>',
+        '<label>Conference / collection<select id="deck-conference"><option value="">All events and collections'
+        '</option></select></label>',
         '<label>Year<select id="deck-year"><option value="">All years</option></select></label>',
-        '</div><button id="deck-reset" type="button">Reset filters</button>',
+        '<label>Sort<select id="deck-sort"><option value="">Best match</option>'
+        '<option value="newest">Newest first</option></select></label>',
+        '</div>',
+        '<p id="deck-search-status" class="deck-note" role="status" aria-live="polite"></p>',
+        '<details class="deck-tips"><summary>Search tips</summary><ul>'
+        '<li>All words must match: <code>deadlock hyperscale</code>.</li>'
+        '<li>Quotes match an exact phrase: <code>"query store"</code>.</li>'
+        '<li>A minus sign excludes a word: <code>tempdb -azure</code>.</li>'
+        '<li>Plurals, close spellings, and common acronyms such as RCSI, ADR, AG, and DMV are matched.</li>'
+        '<li>Search covers titles, categories, events, file names, and the visible words on each slide. '
+        'Results list decks only; slide text is not shown.</li>'
+        '<li>Press <kbd>/</kbd> to jump to the search box.</li></ul></details>',
+        '<div class="deck-category-row"><span id="deck-category-label">Categories</span>'
+        '<div id="deck-categories" class="deck-categories" role="group" aria-labelledby="deck-category-label"></div>'
+        '</div>',
+        '<button id="deck-reset" type="button">Reset</button>',
         '<h2 id="deck-heading" class="deck-heading">Presentations</h2>',
         '<p id="deck-count" role="status" aria-live="polite">Loading presentation catalog...</p>',
-        '<div id="deck-results" class="deck-grid"></div>',
+        '<ol id="deck-results" class="deck-list"></ol>',
         '<div class="deck-actions"><button id="deck-more" type="button" hidden>Show more</button>'
         '<button id="deck-browse" type="button" hidden>Browse all presentations</button></div></div>',
         "<noscript>JavaScript is off. Browse the full list below.</noscript>\n",
@@ -187,16 +266,6 @@ def build():
     print(f"Generated catalog of {len(records)} presentations (no slide pages)")
 
 
-def documents_for_embedding():
-    source = json.loads((DATA / "source.json").read_text(encoding="utf-8"))
-    inventory = json.loads((DATA / "inventory.json").read_text(encoding="utf-8"))
-    catalog = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
-    annotations = json.loads((DATA / "annotations.json").read_text(encoding="utf-8"))
-    return embedding_documents(catalog_records(inventory, catalog, source, annotations), catalog)
-
 
 if __name__ == "__main__":
-    if "--embedding-documents" in sys.argv[1:]:
-        sys.stdout.buffer.write(json.dumps(documents_for_embedding(), ensure_ascii=False).encode("utf-8"))
-    else:
-        build()
+    build()

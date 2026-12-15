@@ -13,6 +13,7 @@
 *.userosscache
 *.sln.docstates
 *.env
+.copilot-azure/
 
 # Obtain these demo dependencies from their official installers.
 examples/debugging_sql/2_av/crash/winnt.h
