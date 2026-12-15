@@ -307,18 +307,31 @@ def build():
     (assets / "catalog.json").write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
     (assets / "search-index.json").write_text(json.dumps(search_index(records, catalog), separators=(",", ":")),
                                               encoding="utf-8")
+    downloads = sum("download" in record for record in records)
+    events = len({record["conference"] for record in records})
+    years = sorted(record["year"] for record in records if record["year"].isdigit())
     lines = [
-        "# Presentations\n",
-        "Find Bob Ward's public decks by keyword, category, conference, or year.\n",
-        f"**{len(records)} presentations.** Decks from {DOWNLOAD_SINCE} onward download directly. "
-        "Older decks and earlier versions of a talk are in the [OneDrive archive](https://aka.ms/bobwardms); "
-        "use the folder and filename shown to find them.\n",
+        "---\ntitle: Presentations\nhide:\n  - navigation\n  - toc\n---\n",
+        '<section class="deck-hero" aria-labelledby="deck-hero-title">'
+        '<p class="deck-eyebrow"><a href="https://rgward.github.io/bobsql/">BobSQL</a>'
+        '<span aria-hidden="true"> / </span>Presentations</p>'
+        '<h1 id="deck-hero-title">Bob Ward\'s presentation library</h1>'
+        '<p class="deck-lede">Conference decks on SQL Server, Azure SQL, Hyperscale, Fabric, and AI. '
+        'Search every slide, browse by topic, and download the latest version of a talk.</p>'
+        '<ul class="deck-stats">'
+        f'<li><strong>{len(records)}</strong><span>presentations</span></li>'
+        f'<li><strong>{downloads}</strong><span>direct downloads</span></li>'
+        f'<li><strong>{events}</strong><span>events and collections</span></li>'
+        + (f'<li><strong>{years[0]}&ndash;{years[-1]}</strong><span>years of talks</span></li>' if years else "")
+        + '</ul></section>',
         f'<div id="deck-search" data-catalog="assets/catalog.json" data-index="assets/search-index.json" '
         f'data-recent="{RECENT_COUNT}">',
+        '<div class="deck-panel">',
         '<div class="deck-tools" role="search">',
-        '<label class="deck-query">Search presentations<input id="deck-query" type="search" autocomplete="off" '
-        'spellcheck="false" placeholder="Try deadlocks, &quot;query store&quot;, or tempdb -azure" '
-        'aria-describedby="deck-search-status"></label>',
+        '<label class="deck-query"><span class="deck-sr">Search presentations</span>'
+        '<input id="deck-query" type="search" autocomplete="off" '
+        'spellcheck="false" placeholder="Search titles and slides: deadlocks, &quot;query store&quot;, tempdb -azure" '
+        'aria-describedby="deck-search-status"><kbd class="deck-kbd" aria-hidden="true">/</kbd></label>',
         '<label>Conference / collection<select id="deck-conference"><option value="">All events and collections'
         '</option></select></label>',
         '<label>Year<select id="deck-year"><option value="">All years</option></select></label>',
@@ -326,6 +339,10 @@ def build():
         '<option value="newest">Newest first</option></select></label>',
         '</div>',
         '<p id="deck-search-status" class="deck-note" role="status" aria-live="polite"></p>',
+        '<div class="deck-category-row"><span id="deck-category-label">Categories</span>'
+        '<div id="deck-categories" class="deck-categories" role="group" aria-labelledby="deck-category-label"></div>'
+        '</div>',
+        '<div class="deck-panel-foot">',
         '<details class="deck-tips"><summary>Search tips</summary><ul>'
         '<li>All words must match: <code>deadlock hyperscale</code>.</li>'
         '<li>Quotes match an exact phrase: <code>"query store"</code>.</li>'
@@ -334,12 +351,12 @@ def build():
         '<li>Search covers titles, categories, events, file names, and the visible words on each slide. '
         'Results list decks only; slide text is not shown.</li>'
         '<li>Press <kbd>/</kbd> to jump to the search box.</li></ul></details>',
-        '<div class="deck-category-row"><span id="deck-category-label">Categories</span>'
-        '<div id="deck-categories" class="deck-categories" role="group" aria-labelledby="deck-category-label"></div>'
-        '</div>',
+        f'<p class="deck-archive-note">Decks from {DOWNLOAD_SINCE} onward download directly. Older decks and '
+        'earlier versions of a talk are in the <a href="https://aka.ms/bobwardms">OneDrive archive</a>.</p>',
         '<button id="deck-reset" type="button">Reset</button>',
-        '<h2 id="deck-heading" class="deck-heading">Presentations</h2>',
-        '<p id="deck-count" role="status" aria-live="polite">Loading presentation catalog...</p>',
+        '</div></div>',
+        '<div class="deck-results-head"><h2 id="deck-heading" class="deck-heading">Presentations</h2>'
+        '<p id="deck-count" role="status" aria-live="polite">Loading presentation catalog...</p></div>',
         '<ol id="deck-results" class="deck-list"></ol>',
         '<div class="deck-actions"><button id="deck-more" type="button" hidden>Show more</button>'
         '<button id="deck-browse" type="button" hidden>Browse all presentations</button></div></div>',
