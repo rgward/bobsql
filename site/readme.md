@@ -60,7 +60,7 @@ the site moves to `main`.
 
 The site separates troubleshooting, example browsing, and book material.
 The repository catalog links to nine standalone reproduction labs for Azure SQL
-Database and SQL Server and the `fix-sql-labs` skill, separately from production-diagnosis guidance.
+Database and SQL Server 2025 and the `fix-sql-labs` skill, separately from production-diagnosis guidance.
 Lab scripts require disposable targets and explicit approval; no database-agent
 or monitoring-preview dependency is carried into the standalone collection.
 The Backup and recovery category adds general log truncation diagnosis,

@@ -1,6 +1,6 @@
 ---
 name: fix-sql-labs
-description: "Reproduce and fix deliberate Azure SQL Database and SQL Server performance problems in standalone disposable labs: missing indexes, parameter conversions, CPU capacity, blocking, deadlocks, memory grants, read IO, buffer churn, and a healthy-cache control. Use for reproductions under troubleshoot/performance, not production incidents."
+description: "Reproduce and fix deliberate Azure SQL Database and SQL Server 2025 performance problems in standalone disposable labs: missing indexes, parameter conversions, CPU capacity, blocking, deadlocks, memory grants, read IO, buffer churn, and a healthy-cache control. Use for reproductions under troubleshoot/performance, not production incidents."
 ---
 
 # Standalone SQL reproduction labs
@@ -22,7 +22,8 @@ description: "Reproduce and fix deliberate Azure SQL Database and SQL Server per
    and obtain mutation approval separately. Compare the same workload and distinct
    time windows before/after. Do not promise that memory percentages, session
    counts or missing-index suggestions prove a diagnosis.
-5. Report observations versus assumptions honestly. On SQL Server, follow the
+5. Report observations versus assumptions honestly. SQL Server must be 2025;
+   decline older versions. On SQL Server, follow the
    guide's Platforms section: use Windows auth (`-Authentication Windows` in the
    runner) and never change `max server memory`, cores or other instance-wide
    settings except on a dedicated test instance the user owns and approves.

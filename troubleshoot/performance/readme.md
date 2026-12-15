@@ -8,7 +8,7 @@ experience, not a claim that every possible cause is covered.
 ## Learn with Fix SQL with Bob
 
 The [standalone performance labs](reproduce.md) for Azure SQL Database and SQL
-Server let you reproduce these nine scenarios in disposable databases, diagnose the cause, evaluate a suggested
+Server 2025 let you reproduce these nine scenarios in disposable databases, diagnose the cause, evaluate a suggested
 solution, compare the same workload, and clean up. They are adapted from
 database-agent testing scenarios but require no database agent or monitoring
 preview. The [fix-sql-labs skill](../../.github/skills/fix-sql-labs/SKILL.md)

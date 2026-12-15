@@ -8,7 +8,7 @@ compute and storage are billable.
 
 ## Performance labs
 
-These nine labs run on **Azure SQL Database** and **SQL Server** (on-premises,
+These nine labs run on **Azure SQL Database** and **SQL Server 2025** (on-premises,
 VM, or container). Read the
 [shared setup, permissions, sizing, and cleanup requirements](performance/reproduce.md);
 the larger memory and IO labs use roughly 9-20 GB. On SQL Server, the CPU,

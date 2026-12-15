@@ -3,8 +3,9 @@
 These are **deliberately unhealthy, disposable lab databases**, adapted from the
 database-agent test workloads in `databaseagents\systemagents`. No database agent,
 monitoring setup, sqlsim, private server, subscription, or deployment is required.
-Scope: **Azure SQL Database** (the original baseline) and **SQL Server 2016 SP1
-or later** (tested on SQL Server 2025), on-premises, in a VM, or in a container.
+Scope: **Azure SQL Database** (the original baseline) and **SQL Server 2025**
+(on-premises, in a VM, or in a container). Earlier SQL Server versions are not
+supported.
 The lab T-SQL is the same on both; see [Platforms](#platforms) for what differs. Azure SQL Managed Instance
 should behave like SQL Server but has not been tested.
 Use the existing `perf-*` skills for real incidents, not these reproductions.
@@ -25,12 +26,12 @@ Use the existing `perf-*` skills for real incidents, not these reproductions.
 
 ## Platforms
 
-| | Azure SQL Database | SQL Server (on-premises, VM, container) |
+| | Azure SQL Database | SQL Server 2025 (on-premises, VM, container) |
 |---|---|---|
 | Create the lab database | Azure portal or your approved process, in an isolated logical server | `CREATE DATABASE [perf_lab_missing_index];` (exact lab name) on a dedicated test instance; `SIMPLE` recovery is fine |
 | Connect | Microsoft Entra (`-G`) | Windows authentication (`-E`), or Entra if the instance is Entra-enabled |
 | [diagnose.sql](diagnose.sql) | `sys.dm_db_resource_stats` CPU/IO and database wait stats | Scheduler-monitor CPU per minute and **instance-wide** wait stats |
-| Diagnostic permissions | `VIEW DATABASE STATE` / `VIEW DATABASE PERFORMANCE STATE` | `VIEW SERVER STATE` (2019 and earlier) or `VIEW SERVER PERFORMANCE STATE` (2022+) |
+| Diagnostic permissions | `VIEW DATABASE STATE` / `VIEW DATABASE PERFORMANCE STATE` | `VIEW SERVER PERFORMANCE STATE` |
 | Clean up | Delete the database to stop billing | `DROP DATABASE` after [cleanup.sql](cleanup.sql) |
 
 The signals some labs depend on come from the **size of the target**, not the
