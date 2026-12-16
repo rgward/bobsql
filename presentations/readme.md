@@ -151,12 +151,10 @@ pushes the catalog, inventory, and download-manifest changes to a new branch
 and opens a pull request; it never merges or publishes Pages. Release assets
 are public as soon as they upload; the portal links them only after the pull
 request merges. Enable repository permission for GitHub Actions
-to create pull requests before using it. GitHub only discovers scheduled and
-manual workflows from the default branch. The current default is `main`, while
-this website work is on `bw`; the new refresh workflow must reach `main` before
-its schedule/manual entry is available. Until then, run the commands above
-locally and review/commit changes to `bw`. Do not change the default branch or
-merge unrelated work just to enable the schedule.
+to create pull requests before using it. The workflow is on the default
+branch `main`, so its weekly schedule and manual run are available. Its review
+pull request targets `bw`; the refreshed catalog goes live only after `bw` is
+merged into `main`, because Pages publishes from `main`.
 The refresh job also runs the repository's Gitleaks configuration before
 creating a public branch; a detected credential blocks the proposal.
 

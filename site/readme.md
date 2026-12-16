@@ -51,12 +51,13 @@ or [examples.html](examples.html) for the searchable catalog.
 The [previous design](previous-design.html) is retained for comparison.
 The published output remains static HTML, CSS, and JavaScript.
 
-GitHub Pages publishes this folder from `bw` through
+GitHub Pages publishes this folder from `main` through
 [pages.yml](../.github/workflows/pages.yml). The workflow runs when `site/**`
-or the presentation sources/build scripts change on `bw`, or manually. It
-builds the reviewed presentation catalog into `site/presentations/`, then
-uploads the complete site as one Pages artifact. Change its branch filter when
-the site moves to `main`.
+or the presentation sources/build scripts change on `main` (normally by merging
+a reviewed pull request from `bw`), or manually; manual runs also check out
+`main`. It builds the reviewed presentation catalog into `site/presentations/`,
+then uploads the complete site as one Pages artifact. Pushes to `bw` do not
+change the live site.
 
 The site separates troubleshooting, example browsing, and book material.
 The repository catalog links to nine standalone reproduction labs for Azure SQL
