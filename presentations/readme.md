@@ -2,7 +2,11 @@
 
 The public portal is published at
 <https://rgward.github.io/bobsql/presentations/> alongside the existing BobSQL
-homepage and examples. It uses MkDocs Material. The page opens on the **10 most recently updated decks**
+homepage and examples. It uses MkDocs Material, restyled in the BobSQL navy
+brand (`assets/catalog.css`): a hero with library stats, a floating search
+panel, color-coded categories, and a responsive card grid with light and dark
+modes. The page opens on the **10 most recently updated decks**, with the newest
+as a featured card
 (title, category chips, event, and the OneDrive modified date; earlier copies of
 a talk whose newest version is downloadable are left out of this view) and offers
 category buttons, conference/collection and year filters, and

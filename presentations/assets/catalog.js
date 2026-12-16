@@ -27,6 +27,8 @@
     return node;
   };
   const categoriesOf = deck => deck.technologies.length ? deck.technologies : [OTHER];
+  const categorySlug = name => fold(name || "all").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const NEW_DAYS = 45;
   const formatDate = value => new Date(`${value}T00:00:00Z`)
     .toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
   const formatSize = bytes => bytes >= 1024 ** 3 ? `${(bytes / 1024 ** 3).toFixed(1)} GB`
@@ -104,6 +106,20 @@
 
   const row = ({ deck, hit }) => {
     const item = element("li", null, "deck-item");
+    const categories = categoriesOf(deck);
+    item.dataset.category = categorySlug(categories[0]);
+    const showYear = deck.year !== "Undated" && !deck.conference.includes(deck.year);
+    const event = [deck.conference, showYear ? deck.year : ""].filter(Boolean).join(" ");
+    const top = element("div", null, "deck-card-top");
+    top.append(element("span", event, "deck-event"));
+    if (deck.updated) {
+      const when = element("time", formatDate(deck.updated), "deck-date");
+      when.dateTime = deck.updated;
+      top.append(when);
+    }
+    if (deck.updated && Date.now() - Date.parse(`${deck.updated}T00:00:00Z`) < NEW_DAYS * 864e5) {
+      top.append(element("span", "New", "deck-new"));
+    }
     const link = element("a", null, "deck-title");
     link.href = deck.download ? deck.download.url : deck.collectionUrl;
     if (hit && hit.terms.size) {
@@ -114,32 +130,35 @@
       link.textContent = deck.title;
     }
     const tags = element("span", null, "deck-chips");
-    for (const name of categoriesOf(deck)) tags.append(element("span", name, "deck-chip"));
-    const showYear = deck.year !== "Undated" && !deck.conference.includes(deck.year);
-    const event = [deck.conference, showYear ? deck.year : ""].filter(Boolean).join(" ");
-    const updated = deck.updated ? `updated ${formatDate(deck.updated)}` : "";
-    item.append(link, tags, element("span", [event, updated].filter(Boolean).join(" \u00b7 "), "deck-event"));
-    if (hit && hit.mask) item.append(element("span", `Matched in ${Search.fieldNames(hit.mask).join(", ")}`, "deck-match"));
-    const access = element("span", null, "deck-access");
-    if (deck.download) {
-      const download = element("a", `Download PPTX \u00b7 ${formatSize(deck.download.size)}`, "deck-download");
-      download.href = deck.download.url;
-      access.append(download);
-    } else if (deck.newerVersion) {
-      const newer = element("a", `Download the newest version (${deck.newerVersion.conference}) \u00b7 ` +
-        formatSize(deck.newerVersion.size), "deck-download");
-      newer.href = deck.newerVersion.url;
-      access.append(element("span", "Earlier version \u00b7 ", "deck-earlier"), newer);
-    } else {
-      const archive = element("a", "OneDrive archive", "deck-archive");
-      archive.href = deck.collectionUrl;
-      access.append(archive);
+    for (const name of categories) {
+      const tag = element("span", name, "deck-chip");
+      tag.dataset.category = categorySlug(name);
+      tags.append(tag);
     }
-    item.append(access);
+    item.append(top, link, tags);
+    if (hit && hit.mask) item.append(element("span", `Matched in ${Search.fieldNames(hit.mask).join(", ")}`, "deck-match"));
+    const foot = element("div", null, "deck-card-foot");
+    const button = (url, label, size, className) => {
+      const anchor = element("a", null, className);
+      anchor.href = url;
+      anchor.append(element("span", label));
+      if (size) anchor.append(element("span", formatSize(size), "deck-size"));
+      return anchor;
+    };
+    if (deck.download) {
+      foot.append(button(deck.download.url, "Download PPTX", deck.download.size, "deck-download"));
+    } else if (deck.newerVersion) {
+      foot.append(element("span", "Earlier version", "deck-earlier"),
+        button(deck.newerVersion.url, `Get newest (${deck.newerVersion.conference})`, deck.newerVersion.size,
+          "deck-download"));
+    } else {
+      foot.append(button(deck.collectionUrl, "Open OneDrive archive", 0, "deck-archive"));
+    }
     const place = element("details", null, "deck-location");
     place.append(element("summary", "Where is this in OneDrive?"),
       element("p", `Folder: ${deck.sourceFolder || "Main collection"}\nFile: ${deck.filename}`));
-    item.append(place);
+    foot.append(place);
+    item.append(foot);
     return item;
   };
 
@@ -151,6 +170,7 @@
     for (const name of ["", ...names]) {
       const button = element("button", null, "deck-category");
       button.type = "button";
+      button.dataset.category = categorySlug(name);
       const label = element("span", name || "All");
       const number = element("span", null, "deck-category-count");
       button.append(label, number);
@@ -205,6 +225,7 @@
       number.textContent = String(name ? view.counts.get(name) || 0 : view.total);
     }
     results.replaceChildren();
+    results.classList.toggle("deck-recent", Boolean(recent));
     more.hidden = true;
     browse.hidden = !recent;
     if (recent) {
