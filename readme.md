@@ -4,7 +4,7 @@ SQL Server and Azure SQL examples, book companion scripts, and hands-on
 troubleshooting guides. Browse and search them on the
 [BobSQL website](https://rgward.github.io/bobsql/).
 
-[![Tour of the BobSQL website and presentation library](site/assets/bobsql-launch.gif)](https://rgward.github.io/bobsql/)
+[![Tour of the BobSQL website: labs, skills, examples, and the presentation library](site/assets/bobsql-launch.gif)](https://rgward.github.io/bobsql/)
 
 ## Start here
 
