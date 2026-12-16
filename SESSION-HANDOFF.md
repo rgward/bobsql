@@ -40,7 +40,8 @@ Saved December 12, 2026. Continue on branch `bw` in `rgward/bobsql`.
 ## Current website and troubleshooting
 
 - The live site is <https://rgward.github.io/bobsql/>. GitHub Actions publishes
-  `site/` when its content changes on `bw`; see
+  `site/` when its content changes on `main` (merge reviewed PRs from `bw`;
+  pushes to `bw` do not change the live site); see
   [.github/workflows/pages.yml](.github/workflows/pages.yml).
 - Keep the Cowboys-themed homepage, existing examples, original demo paths,
   search/filter behavior, and bevelled clickable controls.
@@ -191,11 +192,11 @@ Machine-specific `bobsql.code-workspace` changes are intentionally excluded.
   collection link plus folder/file instructions. Until the refresh workflow
   reaches `main`, run `collect.cjs`, then `publish.cjs`, then commit
   `presentations/downloads.json` to publish new current decks.
-- Reviewed refresh automation exists in
-  `.github/workflows/presentation-refresh.yml`, but GitHub discovers manual
-  and scheduled workflows from default branch `main`; this work is on `bw`.
-  It must reach `main` before that automation is available. Do not change the
-  default branch or merge unrelated changes automatically.
+- Reviewed refresh automation in
+  `.github/workflows/presentation-refresh.yml` is on `main` (weekly and
+  manual). It opens a review PR against `bw`; merge `bw` into `main` to
+  publish. Enable "Allow GitHub Actions to create and approve pull requests"
+  before its first run.
 - Source access uses a disposable unsigned-in Chrome profile, Node 22+ and
   Python 3.11+. Collector reads bounded ZIP/slide XML byte ranges and reuses
   unchanged revisions; never save or commit PPTX originals, browser tokens,
