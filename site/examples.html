@@ -39,11 +39,11 @@
       <div class="catalog" id="cards"></div>
       <aside class="example-notes" id="example-notes" aria-label="Compatibility notes" hidden></aside>
       <div class="empty" id="empty" hidden><h3>No matching examples.</h3><p>Try a broader search or reset your filters to explore the full collection.</p></div>
-      <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/bw/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
+      <noscript><p>Enable JavaScript for the searchable catalog, or <a href="https://github.com/rgward/bobsql/blob/main/examples/readme.md">browse all examples on GitHub</a>.</p></noscript>
     </section>
     <aside class="safety"><strong>Before you run:</strong> Use a test environment, not production. Read the example's setup and cleanup instructions, check the required SQL version, and review any warnings about service interruptions, preview features, or Azure costs. Results vary by environment.</aside>
   </main>
-  <div class="wrap"><footer><span><strong>BobSQL.</strong> Learn the query. Understand the engine.</span><div><a href="https://github.com/rgward/bobsql/blob/bw/LICENSE">MIT License</a><a href="https://github.com/rgward/bobsql/blob/bw/SECURITY.md">Security</a></div></footer></div>
+  <div class="wrap"><footer><span><strong>BobSQL.</strong> Learn the query. Understand the engine.</span><div><a href="https://github.com/rgward/bobsql/blob/main/LICENSE">MIT License</a><a href="https://github.com/rgward/bobsql/blob/main/SECURITY.md">Security</a></div></footer></div>
   <script>
     const examples = [
       { title: "AdventureWorks sample database", path: "adventureworks/readme.md", platform: "SQL Server / Azure SQL", category: "Deployment & data integration", tags: ["BACPAC", "sample data"], description: "Prepare the AdventureWorksLT2025 sample database for your next SQL experiment." },
@@ -142,7 +142,7 @@
         article.textContent = example.title;
         const repositoryPath = example.repositoryPath || "examples/" + example.path;
         const route = repositoryPath.endsWith("/") ? "tree" : "blob";
-        article.href = "https://github.com/rgward/bobsql/" + route + "/bw/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
+        article.href = "https://github.com/rgward/bobsql/" + route + "/main/" + repositoryPath.split("/").map(encodeURIComponent).join("/");
         return article;
     }
     search.addEventListener("input", render);
